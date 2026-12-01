@@ -17,7 +17,7 @@ Draft notes were seeded on 2026-12-01 from Claude memory + MATTHEW OS project do
 | OUTPACE-APPAREL | `projects/outpace/` | ✅ | [ ] | [ ] |
 | PROGREZ | `work/progrez/` | ✅ | [ ] | [ ] |
 | BRI Life | `clients/bri-life/` | ✅ | ✅ 2026-12-01 | [ ] |
-| Protelindo | `clients/protelindo/` | ✅ | [ ] | [ ] |
+| Protelindo | `clients/protelindo/` | ✅ | ✅ 2026-12-01 | [ ] |
 | AI Research | `research/ai/` | — (nothing in memory) | [ ] | [ ] |
 
 ## Other
