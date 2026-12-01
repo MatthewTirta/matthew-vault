@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## Work
 - [[work/progrez/_overview|Progrez]]
-- Clients: [[clients/bri-life/_overview|BRI Life]] · [[clients/protelindo/_overview|Protelindo]] · [[clients/ifg-life/_overview|IFG Life]] · [[clients/bank-saqu/_overview|Bank Saqu]]
+- Clients: [[clients/bri-life/_overview|BRI Life]] ([[clients/bri-life/dashboard-serde-sla|SLA dashboards]]) · [[clients/protelindo/_overview|Protelindo]] · [[clients/ifg-life/_overview|IFG Life]] · [[clients/bank-saqu/_overview|Bank Saqu]]
 
 ## Areas
 - [[areas/training|Training]] · [[areas/career|Career]] · [[areas/salesforce-admin-cert|Salesforce cert]] · [[areas/finance|Finance]] · [[areas/life-and-gear|Life & gear]]

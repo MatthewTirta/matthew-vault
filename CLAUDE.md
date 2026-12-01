@@ -47,7 +47,7 @@ Matthew Tirtasaputra ("Matt" / "Tirta"), West Jakarta, WIB (UTC+7). Atlassian co
 - Client personal data beyond names + roles (no NIK, phone numbers of individuals, salaries, customer records).
 - Raw exports from client Jira sites.
 
-## Dashboards (live artifacts in Claude, notes here)
-- [[projects/coach-tirta/dashboard-daily|Coach Tirta — Daily Dashboard]]
-- [[projects/creative-os/dashboard-ig-tiktok|Matt — IG & TikTok Dashboard]]
-- [[clients/bri-life/dashboard-serde-sla|SERDE · SLA Kendala Aplikasi per Assignee]]
+## Dashboards (notes here, dashboards live elsewhere)
+- [[projects/coach-tirta/dashboard-daily|Coach Tirta — Daily Dashboard]] (Claude artifact)
+- [[projects/creative-os/dashboard-ig-tiktok|Matt — IG & TikTok Dashboard]] (Claude artifact)
+- [[clients/bri-life/dashboard-serde-sla|SERDE · SLA dashboards]] (inside BRI Life's Jira: eazyBI "SLA Perangkat" + Jira dashboard 13618; the Claude artifact is empty)
