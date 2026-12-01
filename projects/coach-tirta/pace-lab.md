@@ -2,7 +2,7 @@
 type: project
 status: live
 updated: 2026-12-01
-tags: [project, data, coros, supabase]
+tags: [project, data, coros, supabase, coach-tirta]
 ---
 # Pace Lab + COROS snapshot pipeline
 
@@ -18,3 +18,6 @@ tags: [project, data, coros, supabase]
 - `data.json` removed → fails visibly if Supabase is unreachable instead of showing stale data.
 - Gotcha: strip the "Sleep HRV Time Series" section from sleepHrv or the parser silently truncates.
 - HR zones copied verbatim from the COROS app (6 zones, Recovery → Anaerobic Power), not computed from LTHR. Bounds in one `ZONES` array in `index.html`.
+
+## Log
+- 2026-12-01: checked in Coach Tirta export, no changes. Dashboard reads Intervals.icu + COROS directly; Pace Lab stays the long-term archive.

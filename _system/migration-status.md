@@ -11,7 +11,7 @@ Draft notes were seeded on 2026-12-01 from Claude memory + MATTHEW OS project do
 | MATTHEW OS | `me/`, `areas/`, `research/` | ✅ | ✅ 2026-12-01 | [ ] |
 
 > Export prompt works from other Claude Projects: the BRI Life session attached the repo and pushed directly (2026-12-01).
-| Coach Tirta | `projects/coach-tirta/` | ✅ | [ ] | [ ] |
+| Coach Tirta | `projects/coach-tirta/` | ✅ | ✅ 2026-12-01 | [ ] |
 | SELENA | `projects/selena/` | ✅ | [ ] | [ ] |
 | CREATIVE OS | `projects/creative-os/` | ✅ | [ ] | [ ] |
 | OUTPACE-APPAREL | `projects/outpace/` | ✅ | [ ] | [ ] |
