@@ -1,0 +1,5 @@
+# Keep LF line endings so Windows PCs and Claude's Linux sessions don't fight
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary

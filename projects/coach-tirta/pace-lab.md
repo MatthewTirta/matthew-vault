@@ -1,0 +1,20 @@
+---
+type: project
+status: live
+updated: 2026-12-01
+tags: [project, data, coros, supabase]
+---
+# Pace Lab + COROS snapshot pipeline
+
+## Pipeline
+- Cloud scheduled task, 06:00 WIB daily, works with laptop off. Never touches local disk, doesn't deploy.
+- Pulls COROS data via the COROS connector → one JSON snapshot per day in Supabase.
+- Supabase project `ycwdhccwqcfakrxowmny`, table `public.coros_snapshots` (`snapshot_date`, `snapshot_taken_at`, `payload jsonb`), upsert on `snapshot_date`.
+- Each run pulls the widest window the API allows (28-day HRV via 4×7-day calls, 28d training load, 30d daily health, 90d sport records) so missed runs self-heal.
+
+## Dashboard
+- Vercel project `pace-lab` → pace-lab-plum.vercel.app. Deployed from local via CLI, no GitHub repo connected.
+- Reads Supabase client-side at page load and parses the raw COROS text itself (snapshots stored verbatim). New snapshots show on refresh, no redeploy.
+- `data.json` removed → fails visibly if Supabase is unreachable instead of showing stale data.
+- Gotcha: strip the "Sleep HRV Time Series" section from sleepHrv or the parser silently truncates.
+- HR zones copied verbatim from the COROS app (6 zones, Recovery → Anaerobic Power), not computed from LTHR. Bounds in one `ZONES` array in `index.html`.

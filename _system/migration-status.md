@@ -1,0 +1,23 @@
+---
+type: system
+updated: 2026-12-01
+---
+# Migration status
+
+Draft notes were seeded on 2026-12-01 from Claude memory + MATTHEW OS project docs. Memory is a summary, so every project below still needs its own export (see [[export-prompt]]) to bring in full docs.
+
+| Claude Project | Folder | Seeded from memory | Full export done | Instructions updated |
+|---|---|---|---|---|
+| MATTHEW OS | `me/`, `areas/`, `research/` | ✅ | ✅ 2026-12-01 | [ ] |
+| Coach Tirta | `projects/coach-tirta/` | ✅ | [ ] | [ ] |
+| SELENA | `projects/selena/` | ✅ | [ ] | [ ] |
+| CREATIVE OS | `projects/creative-os/` | ✅ | [ ] | [ ] |
+| OUTPACE-APPAREL | `projects/outpace/` | ✅ | [ ] | [ ] |
+| PROGREZ | `work/progrez/` | ✅ | [ ] | [ ] |
+| BRI Life | `clients/bri-life/` | ✅ | [ ] | [ ] |
+| Protelindo | `clients/protelindo/` | ✅ | [ ] | [ ] |
+| AI Research | `research/ai/` | — (nothing in memory) | [ ] | [ ] |
+
+## Other
+- [ ] Notion Life OS: check the expenses database, move it to a Sheet, then archive Notion.
+- [ ] IFG Life and Bank Saqu have no Claude Project listed. Seeded from memory only.
