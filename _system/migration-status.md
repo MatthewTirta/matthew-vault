@@ -14,7 +14,7 @@ Draft notes were seeded on 2026-12-01 from Claude memory + MATTHEW OS project do
 | Coach Tirta | `projects/coach-tirta/` | ✅ | ✅ 2026-12-01 | [ ] |
 | SELENA | `projects/selena/` | ✅ | ✅ 2026-12-01 | [ ] |
 | CREATIVE OS | `projects/creative-os/` | ✅ | ✅ 2026-12-01 | [ ] |
-| OUTPACE-APPAREL | `projects/outpace/` | ✅ | [ ] | [ ] |
+| OUTPACE-APPAREL | `projects/outpace/` | ✅ | ✅ 2026-12-01 | [ ] |
 | PROGREZ | `work/progrez/` | ✅ | ✅ 2026-12-01 | [ ] |
 | BRI Life | `clients/bri-life/` | ✅ | ✅ 2026-12-01 | [ ] |
 | Protelindo | `clients/protelindo/` | ✅ | ✅ 2026-12-01 | [ ] |
