@@ -18,7 +18,7 @@ Draft notes were seeded on 2026-12-01 from Claude memory + MATTHEW OS project do
 | PROGREZ | `work/progrez/` | ✅ | ✅ 2026-12-01 | [ ] |
 | BRI Life | `clients/bri-life/` | ✅ | ✅ 2026-12-01 | [ ] |
 | Protelindo | `clients/protelindo/` | ✅ | ✅ 2026-12-01 | [ ] |
-| AI Research | `research/ai/` | — (nothing in memory) | [ ] | [ ] |
+| AI Research | `research/ai/` | — (nothing in memory) | ✅ 2026-12-01 | [ ] |
 
 ## Other
 - [ ] Notion Life OS: check the expenses database, move it to a Sheet, then archive Notion.

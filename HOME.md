@@ -19,7 +19,7 @@ updated: 2026-12-01
 - [[areas/training|Training]] · [[areas/career|Career]] · [[areas/salesforce-admin-cert|Salesforce cert]] · [[areas/finance|Finance]] · [[areas/life-and-gear|Life & gear]]
 
 ## Research
-- [[research/_index|Research index]] · [[research/ai/README|AI Research]]
+- [[research/_index|Research index]] · [[research/ai/_overview|AI Research]]
 
 ## System
 - [[_system/migration-status|Migration status]] · [[_system/export-prompt|Export prompt]] · [[CLAUDE|Rules for Claude]]
