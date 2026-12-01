@@ -7,30 +7,62 @@ tags: [project, content]
 ---
 # CREATIVE OS
 
-> Seeded from memory + MATTHEW OS context doc. Full method (creative-os-system.md) comes with the CREATIVE OS export.
-
 ## What it is
-Matt's content system. claude.ai project set up 13 Nov 2026 from his creative-os-system.md agency method, with separate chats for editing, strategy, photo editing and an Instagram dashboard.
+Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 Nov 2026). Vertical videos + photo posts for IG @matthewtirta_ and TikTok @metiutirta, same export to both, Matt uploads natively. Method: [[creative-os-system]]. Instructions: [[project-instructions]].
 
-## Accounts
-- IG @matthewtirta_ (main, professional account) mirrored to TikTok @metiutirta (Personal). Same video posted to both at the same time.
-- @mattization: old gamer tag, thinking of reviving under a new name (Nov 2026).
-- YouTube = later, long game. Focus Reels + TikTok.
+## Current status
+- **Brand Bible:** positioning, voice, palette, grade recipe, frame rate DECIDED (13 Nov). Typography, captions, layout, pacing, audio, covers, growth, photos, signature still empty in the project file. → [[brand-bible]]
+- **Videos done:** 5 (14–23 Nov), latest = Indomaret Run 10K recap v6. → [[production-log]]
+- **Launch:** only Step 0 positioning ticked. Handle/photo, posting time, Production Log sheet, baseline still open. → [[plans/launch-plan]]
+- **Two-week test:** template only, not started. → [[plans/two-week-test-plan]]
+- **Dashboard:** built 13 Nov, baseline from public profiles only. → [[dashboard-ig-tiktok]]
+- **Footage folder:** `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS` (RAW / INSPO&SOUNDEFFECT / FINISH_PRODUCT). Was OneDrive `Desktop\Matt OS\CREATIVE-OS`. Reached via the desktop app (device tools); PC must be on.
 
-## Content pillars
-- Race/training journey, Outpace community recaps, talking-head consulting, food, dating/couple content, self-taught math journey (as a learner).
-- Paid brand work: MIZONE SOW (Duo Dash event at TMII, Nov 2026). CapCut AI clipper kept failing, edit moved to Claude Code.
+## Decisions
+- Positioning: 9-5 consultant chasing Ironman (Olympic → 70.3 → Ironman), for Jakarta runners already racing. Promise + sign-off "Outpace yourself." Bio: `Outpace yourself. 9-5 consultant chasing Ironman. Jakarta`.
+- Data-nerd angle: one real number per post, only from Matt's own screenshots/data.
+- 5 lanes: race-day/journey · training around a 9-5 · Outpace community/collabs · number reels (COROS) · tips for working runners. → [[content-pillars]]
+- Voice: playful teaser by default, race-day storytelling on race days. "gw/lo", running terms in English, max 1 emoji, no "bro/sis", no corporate jargon.
+- Palette "Mono + yellow": #0B0B0B / #FFFFFF / accent #FFD23F / highlight #E63B2E / #9A9A9A.
+- Grade: one house grade "muted film". Night/subuh/race drama = high-contrast B&W (in Bible; see open items).
+- Record 4K60 (slo-mo 1080p240) on iPhone 15 Pro, deliver fixed 30 fps. Blackmagic/Apple Log setup = revisit after one test clip.
+- Audio: short reels = natural sound + SFX, song added in-app by Matt (original 100%, song ~25–30%). No copyrighted music baked in.
+- Roles per chat: EDIT / STRATEGY / PHOTO / DASHBOARD.
 
-## Posting
-- Claude prepares the package (final MP4, IG + TikTok captions, cover, time). Matt uploads natively. IG "Upload at highest quality", TikTok "Upload HD".
-- Cadence: 1 video/week → 2–3/week later. Claude proposes the angle each week.
-- Captions: hook + one concrete data point, written like search queries, Indonesian viral formats.
-- Briefs (content morning brief / training compile) are run manually, not daily on a schedule: [[hermes-brief]].
+### Decided in edits, not in Brand Bible yet (Editor 1, 14–23 Nov)
+Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok log" found, so the project Bible is still empty there.
+- Text: TikTok Sans Medium, small, lowercase, white, centred, tight shadow only. No dark blur/bands behind text. Text never covers a face.
+- No zooms, slow-mo, speed ramps, timelapse. Real-time cuts on the beat only.
+- No VO unless unscripted; his real voice from clips beats a recorded script.
+- Captions: short, nonchalant, lowercase, "Outpace yourself." sign-off. Recent posts went English (Bible still says Indo-English mix).
+- Hook that creates curiosity. SFX with restraint (one FAAAH, fewer effects). Every video ends on OUTPACE YOURSELF.
+- Stills checked at every cut. On-screen numbers from his own screenshots/data (COROS via Intervals.icu, Strava).
 
-## Pieces
-- [[reel-kit]] — editing kit + style system
-- [[dashboard-ig-tiktok]] — IG & TikTok dashboard artifact
+## Open items
+- [ ] Log the edit decisions above into the Brand Bible (§5, §6, §8) or reject them.
+- [ ] Night footage: keep Bible rule (B&W) or switch to colour? Peloton reel went colour.
+- [ ] Captions: English permanently or keep Indo-English mix?
+- [ ] Launch Step 0: handle/photo, posting time, Production Log sheet, 30-day baseline.
+- [ ] Start the two-week test (pick formats F1–F4, dates).
+- [ ] Shoot one Apple Log test clip → decide on Log + build house .cube LUT.
+- [ ] Add the vault block to the project instructions.
+- [ ] Older open asks from reel-kit era (Oct, may be stale): 3 links of his own reels for voice.md, 6–12 accounts for ig-viral, confirm IG is Creator.
+
+## Links
+- [[creative-os-system]] · [[project-instructions]] · [[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[content-pillars]] · [[reference-library]] · [[line-bank]] · [[production-log]]
+- [[dashboard-ig-tiktok]] · [[reel-kit]] · [[hermes-brief]]
 - Claude skills: `matt-reel-editor`, `matt-ig-growth`, `konten-harian`
+- Chats: STRATEGY https://claude.ai/chat/98af4d7a-da5d-46f1-8fd5-9d5277750c88 · Editor 1 https://claude.ai/chat/4db7e3a1-b7cb-4e60-a9b7-8fa48ca79b46 · Brief https://claude.ai/chat/ac2316ec-1873-4109-9675-f12a25892fbd
 
-## Waiting on Matt (as of Oct 2026, may be stale)
-- 3 links of his own reels for voice.md, 6–12 accounts for ig-viral, confirm IG is Creator, Drive inbox back to Restricted.
+## Ideas / not decided
+- @mattization: old gamer tag, thinking of reviving under a new name (Nov 2026).
+- YouTube later. Cadence idea from earlier: 1 video/week → 2–3/week.
+- Paid brand work: MIZONE SOW (Duo Dash event at TMII, Nov 2026); CapCut AI clipper kept failing, edit moved to Claude Code. (From memory draft, not seen in this project's chats.)
+- CapCut ↔ Claude Code via VectCutAPI: requirement list given in STRATEGY (Nov), not set up.
+
+## Log
+- 2026-12-01: full export from Claude Project. Replaced memory draft. Changes vs draft: content pillars are now the 5 Brand Bible lanes (was race/training, Outpace, consulting talking-head, food, dating/couple, math journey); captions now nonchalant lowercase (was "hook + data point, written like search queries"); footage folder is Desktop `Matt OS\CREATIVE-OS` (was OneDrive / Drive inbox); added Brand Bible decisions, 5 videos, open items.
+- 2026-11-22: Indomaret Run 10K recap v6 final.
+- ~2026-11-18: first peloton reel (colour).
+- 2026-11-14: folder structure → RAW / INSPO&SOUNDEFFECT / FINISH_PRODUCT. First video (friends brick).
+- 2026-11-13: project set up; Brand Bible §1–4 decided; dashboard built.
