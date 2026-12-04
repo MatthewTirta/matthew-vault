@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-updated: 2026-12-01
+updated: 2026-12-04
 source: Claude Project "CREATIVE OS" → knowledge/brand-bible.md (exported 2026-12-01, full text)
 tags: [creative-os, brand-bible, content]
 ---
@@ -147,6 +147,28 @@ Rejected copy lines also count as Do-not. They are logged in line-bank.md with s
 | Where it appears | — | empty |
 | How often | — | empty |
 
+## 14A. Series templates
+Layer 2 of the style system: a series has a locked template, free one-off reels (funny, recap, etc.) pick their own look per video. Anything a template does not set falls back to sections 1 to 14.
+
+### TRI-OUT with Matt
+| Field | Value | Status |
+| --- | --- | --- |
+| Series name / lockup | TRI + OUT + "with Matt" (intro words enter one by one: TRI, -OUT, WITH, MATT) | DECIDED (2026-12-04) |
+| Concept | Triathlon journey of a 9-5 worker, focused on the nearest race (Olympic distance). The word "Ironman" is not used in episodes or captions until Matt says so. The bio in section 1 keeps "Ironman". | DECIDED (2026-12-04) |
+| Font TRI | Rammetto One, white | DECIDED (2026-12-04) |
+| Lockup OUT | Outpace logo, white version, PACE removed. A hyphen bar before it, drawn to match the logo stroke (hyphen is ours, not part of the logo). | DECIDED (2026-12-04) |
+| Font WITH | Permanent Marker, white, tilted 5 degrees | DECIDED (2026-12-04) |
+| Font MATT | DM Serif Display Italic, white | DECIDED (2026-12-04) |
+| Ending + cover | "Outpace yourself." (fixed) | DECIDED (2026-12-04) |
+| Audio | Set per episode (daily or weekly training recap decides). Not part of the template. | DECIDED (2026-12-04) |
+| Intro placement | Each word sits over a live clip, not a black card (first-frame rule: movement or a face, text visible, no black start) | DRAFT |
+| Intro cut style | Hard cuts, about 14 frames per word at 30 fps, last word held longer (mockup used 14/14/14/23 frames) | DRAFT |
+| Text size / case for the series | — | empty (waiting for research + recommendation) |
+| Grade | — | empty |
+| Caption pattern | — | empty (waiting for research) |
+
+Assets (transparent PNG, white): TRI (5 fonts were compared, Rammetto One chosen), -OUT, WITH, MATT. Not yet saved in the shared brand folder; Matt to place them in CREATIVE-OS/INSPO&SOUNDEFFECT/brand/. The OUT logo is a 780x336 PNG; a vector version (SVG/AI/PDF) is still wanted.
+
 ## 15. Change log
 | Date | Section | Change | Approved by |
 | --- | --- | --- | --- |
@@ -173,3 +195,7 @@ Rejected copy lines also count as Do-not. They are logged in line-bank.md with s
 | 2026-11-13 | 4 Recipe | DECIDED: one house grade, muted film | Matt |
 | 2026-11-13 | 4 Night adjustment | DECIDED: night, subuh and race drama in high-contrast B&W | Matt |
 | 2026-11-14 | 4 LUT, 9 Audio | Asset paths moved to CREATIVE-OS/INSPO&SOUNDEFFECT/ (folder structure change) | Matt |
+| 2026-12-04 | 14A Series templates | New section: series get a locked template, one-off reels choose per video (layer approach) | Matt |
+| 2026-12-04 | 14A TRI-OUT | DECIDED: series name TRI-OUT with Matt; ending/cover "Outpace yourself."; audio per episode; Ironman not mentioned in the series (nearest race is Olympic distance) | Matt |
+| 2026-12-04 | 14A TRI-OUT | DECIDED: lockup fonts TRI Rammetto One, OUT = Outpace logo white without PACE, WITH Permanent Marker (5 deg tilt), MATT DM Serif Display Italic | Matt |
+| 2026-12-04 | 14A TRI-OUT | DRAFT: intro words over live clips (first-frame rule); hard cuts about 14 frames per word; text size/case, grade, caption pattern still open | Matt |
