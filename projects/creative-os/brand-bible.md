@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-updated: 2026-12-04
+updated: 2026-12-06
 source: Claude Project "CREATIVE OS" → knowledge/brand-bible.md (exported 2026-12-01, full text)
 tags: [creative-os, brand-bible, content]
 ---
@@ -163,9 +163,11 @@ Layer 2 of the style system: a series has a locked template, free one-off reels 
 | Audio | Set per episode (daily or weekly training recap decides). Not part of the template. | DECIDED (2026-12-04) |
 | Intro placement | Each word sits over a live clip, not a black card (first-frame rule: movement or a face, text visible, no black start) | DRAFT |
 | Intro cut style | Hard cuts, about 14 frames per word at 30 fps, last word held longer (mockup used 14/14/14/23 frames) | DRAFT |
-| Text size / case for the series | — | empty (waiting for research + recommendation) |
-| Grade | — | empty |
-| Caption pattern | — | empty (waiting for research) |
+| Intro size / case | Intro word size is chosen per episode from the opening footage: compact (about 50 to 65% of safe-zone width) when the first frame is tight or close-up, large (about 75 to 85%) when there is open space. Case follows the assets (all four words UPPER). Never over a face, no blur or band, tight shadow only. | DECIDED (2026-12-06) |
+| Text after the intro | Editor 1 baseline: TikTok Sans Medium, small, lowercase, white, centred, tight shadow, no blur or band, never covers a face. Safe zones: bottom 20%, right 12%, top 10%. | DECIDED (2026-12-06) |
+| Grade | Series-specific grade "punchy" (option B2): blacks pushed to Base #0B0B0B, contrast raised, other colours held back so the yellow accent (#FFD23F) stands out. Separate from the house muted film. Exact values / LUT not built yet. Anything not set here (night B&W rule, frame rate) falls back to section 4. | DECIDED (2026-12-06) |
+| Caption pattern | Two modes, chosen per episode by length and story depth. Mode 1 Minimalist Numbered Log: 1 to 2 lowercase lines, episode tag, one real number, one 9-5 line, closes with "Outpace yourself." Mode 2 Short Diary + Question Hook: numbered teaser line, 2 to 3 short lowercase lines with one real number, one light question, closes with "Outpace yourself." Olympic distance focus only; no "Ironman", no emoji spam, no "bro/sis". Examples: inbox/2026-12-04_trout-research.md section E (numbers there are fictional). | DECIDED (2026-12-06) |
+| Hashtags | Series tag #TRIOUT (backup #TRIOUTwithMatt, because #triout is also used by an Indonesian band and a poultry product). Niche tags seen on Indonesian triathlon accounts: #TriathlonIndonesia #TriathlonJakarta #JakartaTriathlon #SwimBikeRun. Tag volumes not checked. | DECIDED (2026-12-06) |
 
 Assets (transparent PNG, white): TRI (5 fonts were compared, Rammetto One chosen), -OUT, WITH, MATT. Not yet saved in the shared brand folder; Matt to place them in CREATIVE-OS/INSPO&SOUNDEFFECT/brand/. The OUT logo is a 780x336 PNG; a vector version (SVG/AI/PDF) is still wanted.
 
@@ -199,3 +201,7 @@ Assets (transparent PNG, white): TRI (5 fonts were compared, Rammetto One chosen
 | 2026-12-04 | 14A TRI-OUT | DECIDED: series name TRI-OUT with Matt; ending/cover "Outpace yourself."; audio per episode; Ironman not mentioned in the series (nearest race is Olympic distance) | Matt |
 | 2026-12-04 | 14A TRI-OUT | DECIDED: lockup fonts TRI Rammetto One, OUT = Outpace logo white without PACE, WITH Permanent Marker (5 deg tilt), MATT DM Serif Display Italic | Matt |
 | 2026-12-04 | 14A TRI-OUT | DRAFT: intro words over live clips (first-frame rule); hard cuts about 14 frames per word; text size/case, grade, caption pattern still open | Matt |
+| 2026-12-06 | 14A TRI-OUT | DECIDED: intro size picked per episode (compact vs large), case follows assets (all UPPER); text after intro follows Editor 1 baseline | Matt |
+| 2026-12-06 | 14A TRI-OUT | DECIDED: series grade = "punchy" (option B2), separate from the house grade; exact values still to build | Matt |
+| 2026-12-06 | 14A TRI-OUT | DECIDED: two caption modes (Minimalist Numbered Log, Short Diary + Question Hook) chosen per episode | Matt |
+| 2026-12-06 | 14A TRI-OUT | DECIDED: hashtags #TRIOUT (+ #TRIOUTwithMatt backup) and four niche tags; volumes unchecked | Matt |
