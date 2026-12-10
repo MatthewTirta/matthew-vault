@@ -1,7 +1,7 @@
 ---
 type: log
 status: active
-updated: 2026-12-01
+updated: 2026-12-10
 claude_project: CREATIVE OS
 tags: [creative-os, production-log, video]
 ---
@@ -17,5 +17,8 @@ Stand-in for the Production Log sheet, which was never created. Built from the E
 | 4 | heart-rate meme | COROS HR card meme | version A | "she broke my heart / so i made it work overtime" | |
 | 5 | `2026-11-22_indomaret-run-recap` | 1:13 recap vlog of Indomaret Run 10K | v6 (final) | IG: "PR'd my 10k. then ended up in the medical tent. still got the medal tho." · TikTok: "PR'd my 10k. then ended up in the medical tent." | No VO, Matt's real voice from clips. Hook text "km 1: 4:35 / km 10: medical tent". COROS splits km 1–10 (via Intervals.icu), Strava PR badge from his screenshot, medical-tent beat (overheated), medal. SFX: vine boom, record scratch, FAAAH. Song in-app: "G.T.A. – Grand Trance Audio" (Tahara), backup "Flower In A Hurricane"; original sound 100%, song 25–30%. |
 
+| 6 | TRI-OUT EP.02 (folder di RAW) | "Week 1": Day 1 Sel 8 Des swim, Day 2 Rab 9 Des lari pagi → kerja 8–5 → gym malam, timestamp di layar | rough cut v1 diminta 10 Des | — | Prompt di [[editor-prompter]]. VO vs teks+SFX belum diputusin. Angka dari Intervals.icu. 1–6 Des = Week 0. |
+
 ## Log
+- 2026-12-10: + EP.02 TRI-OUT (in progress).
 - 2026-12-01: note created from CREATIVE OS export.

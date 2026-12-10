@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-01
+updated: 2026-12-10
 claude_project: CREATIVE OS
 tags: [project, content]
 ---
@@ -12,7 +12,8 @@ Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 N
 
 ## Current status
 - **Brand Bible:** positioning, voice, palette, grade recipe, frame rate DECIDED (13 Nov). Typography, captions, layout, pacing, audio, covers, growth, photos, signature still empty in the project file. → [[brand-bible]]
-- **Videos done:** 5 (14–23 Nov), latest = Indomaret Run 10K recap v6. → [[production-log]]
+- **Videos done:** 5 (14–23 Nov), latest = Indomaret Run 10K recap v6. In progress: TRI-OUT EP.02 "Week 1" rough cut (10 Des). → [[production-log]]
+- **Editor Prompter:** chat baru (10 Des) yang nerjemahin maksud Matt jadi prompt buat EDIT chat. Aturan, template, mistakes log: [[editor-prompter]]
 - **Launch:** only Step 0 positioning ticked. Handle/photo, posting time, Production Log sheet, baseline still open. → [[plans/launch-plan]]
 - **Two-week test:** template only, not started. → [[plans/two-week-test-plan]]
 - **Dashboard:** built 13 Nov, baseline from public profiles only. → [[dashboard-ig-tiktok]]
@@ -27,7 +28,8 @@ Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 N
 - Grade: one house grade "muted film". Night/subuh/race drama = high-contrast B&W (in Bible; see open items).
 - Record 4K60 (slo-mo 1080p240) on iPhone 15 Pro, deliver fixed 30 fps. Blackmagic/Apple Log setup = revisit after one test clip.
 - Audio: short reels = natural sound + SFX, song added in-app by Matt (original 100%, song ~25–30%). No copyrighted music baked in.
-- Roles per chat: EDIT / STRATEGY / PHOTO / DASHBOARD.
+- Roles per chat: EDIT / STRATEGY / PHOTO / DASHBOARD / Editor Prompter.
+- TRI-OUT week numbering: 1–6 Des 2026 = Week 0, Week 1 mulai Sel 8 Des 2026.
 
 ### Decided in edits, not in Brand Bible yet (Editor 1, 14–23 Nov)
 Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok log" found, so the project Bible is still empty there.
@@ -39,6 +41,8 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 - Stills checked at every cut. On-screen numbers from his own screenshots/data (COROS via Intervals.icu, Strava).
 
 ## Open items
+- [ ] TRI-OUT warna: Brand Bible §14A = grade punchy + accent kuning, tapi chat lain nyatet "no yellow" + cut ke phonk. Pilih satu.
+- [ ] EP.02: VO pakai script atau teks + SFX? (Editor 1 dulu: "No VO unless unscripted".)
 - [ ] Log the edit decisions above into the Brand Bible (§5, §6, §8) or reject them.
 - [ ] Night footage: keep Bible rule (B&W) or switch to colour? Peloton reel went colour.
 - [ ] Captions: English permanently or keep Indo-English mix?
@@ -50,7 +54,7 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 
 ## Links
 - [[creative-os-system]] · [[project-instructions]] · [[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[content-pillars]] · [[reference-library]] · [[line-bank]] · [[production-log]]
-- [[dashboard-ig-tiktok]] · [[reel-kit]] · [[hermes-brief]]
+- [[dashboard-ig-tiktok]] · [[reel-kit]] · [[hermes-brief]] · [[editor-prompter]]
 - Claude skills: `matt-reel-editor`, `matt-ig-growth`, `konten-harian`
 - Chats: STRATEGY https://claude.ai/chat/98af4d7a-da5d-46f1-8fd5-9d5277750c88 · Editor 1 https://claude.ai/chat/4db7e3a1-b7cb-4e60-a9b7-8fa48ca79b46 · Brief https://claude.ai/chat/ac2316ec-1873-4109-9675-f12a25892fbd
 
@@ -61,6 +65,7 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 - CapCut ↔ Claude Code via VectCutAPI: requirement list given in STRATEGY (Nov), not set up.
 
 ## Log
+- 2026-12-10: Editor Prompter dibuat ([[editor-prompter]]). EP.02 rough cut di-brief. Week 0 = 1–6 Des. 2 konflik dibuka (kuning, VO).
 - 2026-12-01: full export from Claude Project. Replaced memory draft. Changes vs draft: content pillars are now the 5 Brand Bible lanes (was race/training, Outpace, consulting talking-head, food, dating/couple, math journey); captions now nonchalant lowercase (was "hook + data point, written like search queries"); footage folder is Desktop `Matt OS\CREATIVE-OS` (was OneDrive / Drive inbox); added Brand Bible decisions, 5 videos, open items.
 - 2026-11-22: Indomaret Run 10K recap v6 final.
 - ~2026-11-18: first peloton reel (colour).
