@@ -94,6 +94,9 @@ PBE Workflow (ICP, id `2af88cfd-94ec-40e1-9d19-4c62e0d867ec`, live v97 on 18 Dec
    - Block C: extra JQL condition `"Category Request" is EMPTY OR "Category Request" != Rotation` (no duplicate PBD from a Rotation ICP).
    - Block E (new, last else-if): JQL `"Category Request" = Termination` → branch linked work items → JQL `project = PBD` → edit labels ADDREMOVE add `pbe-terminating` (no status or field change).
    - Portal Termination/Rotation ICPs are linked to the PBD manually by people (Matt's decision), so Block E only works when that link exists.
+   - `pbe-terminating` map (rechecked live 18 Dec): written by handler v6/v7 (PBD; v7 also ICP) and by Create Database PBD Block E (PBD). Read by Create Database PBD Block A guard (PBD), Rule B "PBD - Terminating to INACTIVE at End Date" (first run 19 Dec 10:30, matches End Date < today, so INACTIVE the morning after End Date), and the T32 condition (ICP label). Automation API returned 121 of 124 global rules, so 3 were not scanned.
+   - Block C's "no linked PBD" check uses link type "relates to". Manual links for portal Termination/Rotation ICPs should use that type, otherwise an ICP that reaches Agreement Signing → Done could still create a duplicate PBD.
+   - Open: PBD-2572 (AUDYNA PRAMESTI BANOWATI, Need Renewal, End Date 2026-12-31) still carries the test label; Rule B would make it INACTIVE on 1 Jan 2027 unless the label is removed.
 4. Tests still to run on real tickets (nothing was transitioned by Claude): ICP-594 renewal (PBD ACTIVE, Renewal Count +1, Job Position updated); renewal + termination comment → Cancel → CWV → Done (PBD stays Need Renewal and labelled, ICP labelled); portal Termination ICP linked to a PBD → Done (PBD gets label, stays Need Renewal); portal Rotation ICP → Done (no duplicate PBD).
 
 ## Ideas / not decided
