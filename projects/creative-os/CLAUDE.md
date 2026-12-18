@@ -1,0 +1,102 @@
+---
+type: guide
+status: active
+updated: 2026-12-18
+tags: [creative-os, claude-code, render]
+---
+# CREATIVE OS: render brief for Claude Code
+
+Matt's own short-form "agency": vertical videos and photo posts for IG @matthewtirta_ and TikTok @metiutirta. One export goes to both, Matt uploads natively.
+
+**Split of work.** The claude.ai chats (STRATEGY, Editor Prompter, etc.) are for ideas, strategy, captions and the Brand Bible. **This session renders.** Do the edit, the render, the stills check and the handover. Do not redo strategy and do not decide taste.
+
+Precedence when things disagree: Matt's current brief > `brand-bible.md` (vault) > this file > older docs. The vault wins over the old Claude Project docs.
+
+## 1. Start of every job
+1. `git pull` in the vault first (Matt works on 2 PCs).
+2. Read the brief Matt pasted. Format is at the bottom (section 12). He only writes what differs from the defaults here, so everything else = these defaults.
+3. Read only what the job needs: `brand-bible.md` section 14A for a TRI-OUT episode, sections 3 to 8 for a one-off. `qa-checklist.md` at the end. `export-specs.md` only if something below is unclear.
+4. If the Brand Bible is empty or DRAFT on a point the edit depends on: propose 2 options and ask. Never decide taste alone.
+5. Check the weekday of every date with a script (`python -c "import datetime;print(datetime.date(2026,12,8).strftime('%A'))"`). Never guess it. TRI-OUT: 1 to 6 Dec 2026 = Week 0, Week 1 started Tue 8 Dec 2026.
+
+## 2. Paths
+- Footage root (PC 1): `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS` with `RAW/`, `INSPO&SOUNDEFFECT/`, `FINISH_PRODUCT/`, `_work/`. Start Claude Code with `--add-dir` on it. On another PC the path may differ: ask Matt once.
+- `RAW/YYYY-MM-DD_slug/` = originals, **never edited or moved**. Work on copies in `_work/<slug>/` (ask Matt what else lives in `_work/` before writing there the first time).
+- `INSPO&SOUNDEFFECT/` = SFX, royalty-free music, LUTs, fonts, brand PNGs. Inspo videos there are study only, never used in an edit.
+- Output: `FINISH_PRODUCT/YYYY-MM-DD_slug/`.
+- Vault (this folder) = notes and rules. Do not put footage here.
+
+## 3. Edit flow
+Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet** (you cannot watch video: extract about 1 still per second or at scene changes before choosing cuts or a grade), then **plan** (structure, length, audio route, grade), then **wait for "ok"** unless the brief says RENDER NOW. Render with FFmpeg. Speech: faster-whisper. No speech: cut to beats and scene changes. After the render check stills at **every cut** and across the **first 3 seconds** (`-ss` before `-i`, a few stills, encode once). Then QA, deliver, log.
+
+## 4. Hard rules
+- **Video:** 1080x1920, 30 fps fixed (record is 4K60, convert by dropping frames, no blending, never mix rates), H.264 High yuv420p, BT.709 tags, CRF 18 preset slow, AAC 48 kHz 192k stereo, .mp4 faststart.
+  `-c:v libx264 -profile:v high -pix_fmt yuv420p -crf 18 -preset slow -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -ar 48000 -b:a 192k -ac 2 -movflags +faststart`
+  If a clip is HDR (HLG / bt2020, check with ffprobe), tone-map to BT.709 before grading.
+- **First frame:** movement or a face, on-screen text already visible. No black, no logo card, no slow fade-in.
+- **Safe zones:** no text or faces in the bottom 20%, right 12%, top 10%. Text never covers a face (mouth and chin included).
+- **Audio:** short reels = natural sound + light SFX, Matt adds the trending song in-app. Long pieces = royalty-free music mixed in. Never bake copyrighted music, never burn lyrics. Voice above music. Peak at or below -2 dB (loudnorm, stricter than the -1 dB in export-specs).
+- **Numbers on screen** only from Matt's own data or screenshots (COROS via Intervals.icu, Strava). Never estimate. If a number differs from the screenshot in RAW, use the screenshot and flag it.
+- **No reposts:** ideas and structures travel, other people's footage never does.
+- Photos: 4:5 1080x1350 or 9:16 1080x1920, JPEG q92, sRGB, metadata stripped (no GPS), one grade per carousel.
+- Say plainly when something cannot be done (file too big, no speech, footage missing).
+
+## 5. Style defaults (Matt's own corrections in Editor 1, not yet in the Brand Bible)
+- Text: TikTok Sans Medium, small, lowercase, white, centred, tight shadow only. No blur, no dark band behind text.
+- No zooms, no slow-mo, no speed ramps, no timelapse. Real-time cuts, on the beat.
+- No voice-over unless unscripted: his real voice from the clips beats a recorded script.
+- SFX with restraint. Every video ends on OUTPACE YOURSELF.
+- Palette "Mono + yellow": Base #0B0B0B, Ink #FFFFFF, Accent #FFD23F, Highlight #E63B2E, Neutral #9A9A9A. Grade: house "muted film", night / subuh / race drama in high-contrast B&W (but see section 9).
+
+## 6. Series: TRI-OUT with Matt (template locked in `brand-bible.md` 14A)
+- Concept: a 9-5 worker's triathlon journey, nearest race = Olympic distance. **Never write "Ironman"** in episodes or captions.
+- **Intro:** four words enter one by one: TRI, -OUT, WITH, MATT (DECIDED). Placement over a live clip, never a black card, and hard cuts of about 14 frames per word with MATT held about 23 are still **DRAFT** in 14A; use them as the default and mention it in the plan so Matt can confirm.
+  - TRI = Rammetto One. -OUT = Outpace logo, white, PACE removed (780x336 PNG) with a hyphen bar drawn to match the stroke. WITH = Permanent Marker, tilted 5 degrees. MATT = DM Serif Display Italic. All white.
+  - Size per episode from the opening footage: compact (about 475 to 615 px wide) for tight or close-up framing, large (about 710 to 810 px) when there is open space. Case stays as the assets (all UPPER).
+  - Assets expected in `INSPO&SOUNDEFFECT/brand/` (transparent PNGs, white). If missing, ask Matt to re-save them. Do not recreate the OUT logo from a font.
+  - Episode name under the lockup is only a **proposal** (not approved). Offer it in the plan, do not add it silently.
+- **Text after the intro:** the section 5 baseline. Timestamps per cut only when the brief asks for them (e.g. `DAY 2 · 06:12 · RUN`), small, centred, off faces.
+- **Ending + cover:** "Outpace yourself." (fixed). Audio is per episode, not part of the template.
+- **Grade:** "punchy" per 14A (blacks to #0B0B0B, contrast up, other colours held back). **Exact values are not built yet.** On the first TRI-OUT render, show 2 grade variants as before/after stills and wait for Matt's pick.
+- **Caption (2 modes, chosen per episode):** Mode 1 = 1 to 2 lowercase lines, episode tag, one real number, one 9-5 line. Mode 2 = numbered teaser line, 2 to 3 short lines with one real number, one light question. Both end "Outpace yourself." Tags: #TRIOUT (backup #TRIOUTwithMatt) + #TriathlonIndonesia #TriathlonJakarta #JakartaTriathlon #SwimBikeRun. Voice: "gw/lo", running terms in English, max 1 emoji, no "bro/sis", no corporate jargon.
+
+## 7. Deliver (every video)
+In `FINISH_PRODUCT/YYYY-MM-DD_slug/`:
+- `YYYY-MM-DD_slug_v1.mp4` (then `_v2`, `_v3`)
+- `..._v1_grade-before.jpg` and `..._v1_grade-after.jpg`
+- `..._caption.txt` with the IG and the TikTok caption + hashtags
+- one-line change log in the reply
+Then: QA checklist (`qa-checklist.md`), ffprobe the file against section 4, add a row to `production-log.md`, quote any newly approved style line so it can go into the Brand Bible.
+
+## 8. Revisions
+Matt sends all feedback in one message, with timecodes, "sisanya keep". Re-render only what changed and keep the earlier version. Check stills at the changed cuts.
+
+## 9. Open conflicts: ask, do not resolve
+1. TRI-OUT colour: Brand Bible 14A says punchy grade + yellow accent #FFD23F; another chat noted "no yellow, darker, cut to phonk". Follow the brief; if the brief is silent, ask.
+2. VO vs on-screen text + SFX for TRI-OUT EP.02: undecided (Editor 1 rule is "no VO unless unscripted").
+3. Night footage: Brand Bible says B&W, the peloton reel went colour. Ask per video until decided.
+4. Caption language: Bible says Indo-English mix, recent posts went English. Follow the brief.
+
+## 10. Writing back
+- Free to write: `FINISH_PRODUCT/`, `_work/`, and a new row in `production-log.md`.
+- **Never edit** `brand-bible.md`, `export-specs.md`, `content-pillars.md`, `line-bank.md`, `qa-checklist.md`, `reference-library.md` without Matt's ok. With ok: add a change-log row (date, change, approved by).
+- End of a session with new decisions: ask once "Save ke vault?". On yes: update notes, commit, push.
+
+## 11. Talking to Matt
+Indo-English, casual, mobile-first. Lead with the deliverable or the question, reasoning after. No filler, no recap. Ask before any decision that changes the look or the message; otherwise propose a plan and wait for "ok". Max 2 questions at a time.
+
+## 12. Brief format Matt pastes
+```
+Edit: YYYY-MM-DD_slug
+Footage: RAW/YYYY-MM-DD_slug | Inspo: INSPO&SOUNDEFFECT/YYYY-MM-DD_slug
+Tipe: series TRI-OUT EP.xx (template tetap) / one-off
+Mode: plan dulu / RENDER NOW
+Goal · Hook frame 1 · Alur · Durasi · Audio · Look · Teks layar · Wajib · Jangan · Deliver
+```
+Revision: `Rev v1→v2 (slug)` + timecode list + "Sisanya keep. Render now."
+
+## 13. Tools
+FFmpeg, faster-whisper, Pillow, Python. Matt's earlier local setup: `Desktop\Non Work\AI Editor` (.venv, FFmpeg, faster-whisper, yt-dlp, Remotion, HyperFrames). Check what is installed before installing anything. Install nothing into the footage folder.
+
+## Links
+[[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[production-log]] · [[editor-prompter]] · [[reference-library]] · [[_overview]]
