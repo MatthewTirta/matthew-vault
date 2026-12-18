@@ -63,7 +63,7 @@ Note: the guard only checks link type **relates to**. Older ICPs using "Amandeme
 
 ## Approval flow + termination (state 18 Dec 2026)
 
-PBE Workflow (ICP, id `2af88cfd-94ec-40e1-9d19-4c62e0d867ec`, live v96 on 18 Dec). Transition IDs: T28 AU0, T2 AU1, T3 AU2, T4 AU3, T29 Approval Report 2 (skip to AU2), T30 Resend Approval, T8 Check & Verify, T13 Approval HR, T25 Need Confirmation, T26 Confirmed, T24 Rotation/Termination (CWV → Done), T23 Cancel (global), T32 Termination/Not Extend (Cancel → CWV). Admin-only globals T17/18/19/27: don't touch.
+PBE Workflow (ICP, id `2af88cfd-94ec-40e1-9d19-4c62e0d867ec`, live v97 on 18 Dec). Transition IDs: T28 AU0, T2 AU1, T3 AU2, T4 AU3, T29 Approval Report 2 (skip to AU2), T30 Resend Approval, T8 Check & Verify, T13 Approval HR, T25 Need Confirmation, T26 Confirmed, T24 Rotation/Termination (CWV → Done), T23 Cancel (global), T32 Termination/Not Extend (Cancel → CWV). Admin-only globals T17/18/19/27: don't touch.
 
 **Approval levels (live)**
 - Report 0 = `customfield_16237`, Report 1/2/3 = 14942/14943/14944. Approval User n ↔ Report n.
@@ -76,7 +76,7 @@ PBE Workflow (ICP, id `2af88cfd-94ec-40e1-9d19-4c62e0d867ec`, live v96 on 18 Dec
 **Termination flow (live)**
 - NAB comments "termination" (no reject/approve/cancel word) → Comment Handler **v6** (ScriptRunner listener "ICP - Approval by Comment PBE") cancels ICP (T23) and labels linked PBD `pbe-terminating`.
 - Rule "PBD - Terminating to INACTIVE at End Date" (`01a28704-f808-7358-9511-debae552404c`, daily 10:30, **ENABLED** as of 18 Dec): `project = PBD AND labels = "pbe-terminating" AND status = "Need Renewal" AND cf[10146] < startOfDay()` → INACTIVE.
-- New (Matt, v94): Cancel → Coordinate With Vendor via T32, then Done via T24. Anyone can press it (agents move tickets). T32 has no condition yet.
+- New (Matt, v94): Cancel → Coordinate With Vendor via T32, then Done via T24. Anyone can press it (agents move tickets). T32 got a condition in v97 (see Applied below).
 - Decided: Termination ICP Done → PBD stays Need Renewal until End Date, then INACTIVE (Rule B). Mid-contract Rotation: PBD changed manually, no automation. Renewal with a new job position: the ICP stays linked to the PBD and Renewal Count still +1.
 - Checked 18 Dec: Reminder Ladder (PBD only ACTIVE; ICP only Open/Need Confirmation/AU1) and Notifikasi Approval (to AU0-AU3, Approve PBE Proposal, APPROVAL HR) are not affected by Cancel/CWV.
 
@@ -86,13 +86,15 @@ PBE Workflow (ICP, id `2af88cfd-94ec-40e1-9d19-4c62e0d867ec`, live v96 on 18 Dec
 - Block C: same JQL + no linked PBD, **no Category condition** → create PBD (fallback).
 - So: Category = Termination ICP via CWV → Done hits no block. A Renewal Contract ICP cancelled by a termination comment and then Done via CWV **does hit Block A** → PBD would turn ACTIVE. Needs a guard. A Rotation ICP through Agreement Signing → Done with no linked PBD hits Block C → duplicate PBD.
 
-**Planned, decided but NOT applied yet (18 Dec 15:10)**
-1. Handler **v7** (`pbe_comment_handler_v7.groovy`, delivered, not pasted yet): also label the ICP `pbe-terminating`.
-2. T32 condition: ICP label `pbe-terminating` OR Category = Termination → workflow v97, publish only with Matt's OK.
-3. Create Database PBD Block A: skip when `pbe-terminating` (PBD or ICP); copy Job Position, Department, Directorate, Division when not empty.
-4. Block C: exclude Category = Rotation.
-5. Block E (blocked on a question): Category = Termination ICP Done + linked PBD → label PBD `pbe-terminating`, no status change. Needs to know if portal Termination/Rotation ICPs are linked to a PBD (link or Employee ID).
-6. Test: ICP-594 renewal (ACTIVE, count +1, Job Position); renewal + termination comment → Cancel → CWV → Done (PBD stays Need Renewal, labelled); portal Termination ICP; portal Rotation ICP (no duplicate PBD).
+**Applied 18 Dec (evening)**
+1. Handler **v7** (`pbe_comment_handler_v7.groovy`): also labels the ICP `pbe-terminating`. Matt pasted it into the listener "ICP - Approval by Comment PBE"; not re-verified by Claude in the listener UI.
+2. Workflow **v97**: T32 Termination/Not Extend has a Jira Expression Condition (WBB): `issue.labels.includes('pbe-terminating') || (issue.customfield_14936 != null && issue.customfield_14936.value == 'Termination')`. Tester: ICP-594 (Renewal) false, ICP-358 (Termination) true. T24 stays unconditional, T28 untouched.
+3. Rule **Create Database PBD** (published, ENABLED):
+   - Block A: inside the linked-PBD branch, JQL guard `labels is EMPTY OR labels != "pbe-terminating"` before the edit + ACTIVE. Edit JSON now also copies Job Position (14933) when not empty. Department, Directorate, Division are NOT copied (select option mismatch could fail the whole edit and block ACTIVE).
+   - Block C: extra JQL condition `"Category Request" is EMPTY OR "Category Request" != Rotation` (no duplicate PBD from a Rotation ICP).
+   - Block E (new, last else-if): JQL `"Category Request" = Termination` → branch linked work items → JQL `project = PBD` → edit labels ADDREMOVE add `pbe-terminating` (no status or field change).
+   - Portal Termination/Rotation ICPs are linked to the PBD manually by people (Matt's decision), so Block E only works when that link exists.
+4. Tests still to run on real tickets (nothing was transitioned by Claude): ICP-594 renewal (PBD ACTIVE, Renewal Count +1, Job Position updated); renewal + termination comment → Cancel → CWV → Done (PBD stays Need Renewal and labelled, ICP labelled); portal Termination ICP linked to a PBD → Done (PBD gets label, stays Need Renewal); portal Rotation ICP → Done (no duplicate PBD).
 
 ## Ideas / not decided
 - Hide T25 Need Confirmation for Renewal Contract now that T28 allows AU0.
@@ -146,8 +148,9 @@ project = PBD AND labels = pbe-renewal-pending
 - Confluence KB page "01. PBE Automation" — see [[confluence-kb]].
 
 ## Log
-- 2026-12-18: approval levels with Report 0 live (workflow v89 → v96), HR step manual, termination flow (handler v6, Rule B enabled, T32 added). Planned: handler v7, T32 condition, Create Database PBD guards. Was: Termination → PBD INACTIVE undecided.
+- 2026-12-18: approval levels with Report 0 live (workflow v89 → v96), HR step manual, termination flow (handler v6, Rule B enabled, T32 added). Was: Termination → PBD INACTIVE undecided.
 - 2026-12-01: replaced the memory draft with the full project doc. Was: 3 bullets only.
 - 2026-11-16: ICP-286 fix (JQL CHANGED FROM + no-linked-PBD guard). Retest + backfill pending.
 - 2026-11-06: rework into 3 rules. Reminder Ladder now also creates the ICP from PBD (replaced the separate H-30 rule). Email recipient now Rizka + CC OD&HR — **was** "Need Approval By" field (Oct), before that "Report 1".
 - 2026-10-16: first version: H-25/20/15 emails + auto-terminate (ICP → CANCEL, PBD → INACTIVE), separate H-30 creation rule.
+- 2026-12-18 (evening): applied handler v7 (Matt), workflow v97 (T32 condition), Create Database PBD guards (Block A label guard + Job Position, Block C excludes Rotation, new Block E). Tests on real tickets pending.

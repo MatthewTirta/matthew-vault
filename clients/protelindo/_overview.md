@@ -22,8 +22,8 @@ tags: [client, protelindo]
 |---|---|---|---|
 | PBE Contract Reminder Ladder | ICP + PBD | Live | [[pbe-pbd]] |
 | PBE Sync Comment ICP → PBD | ICP + PBD | Live | [[pbe-pbd]] |
-| Create Database PBD | ICP → PBD | Fixed 16 Nov (fromStatus bug). **Retest ICP-286 + backfill not confirmed.** Guards for termination/rotation planned 18 Dec | [[pbe-pbd]] |
-| PBE approval levels (Report 0) + termination flow | ICP + PBD | Live 18 Dec (workflow v96, handler v6, Rule B enabled). v7 + T32 condition + rule guards pending | [[pbe-pbd]] |
+| Create Database PBD | ICP → PBD | Fixed 16 Nov (fromStatus bug). **Retest ICP-286 + backfill not confirmed.** Termination/rotation guards live 18 Dec (Block A label guard, Block C no Rotation, Block E) | [[pbe-pbd]] |
+| PBE approval levels (Report 0) + termination flow | ICP + PBD | Live 18 Dec (workflow v97 with T32 condition, handler v7, Rule B enabled, Create Database PBD guards). Real-ticket tests pending | [[pbe-pbd]] |
 | License Management H-30 + daily reminder | Asset Tracking | Live. Renewal PIC ID + test-filter check open | [[license-renewal-reminder]] |
 | Gift Acceptance email automation | JSM (space TBD) | Not started | [[gift-acceptance]] |
 | Head of Division approver group | org Admin API | Pilot / bulk load status unknown | [[gift-acceptance]] |
@@ -51,7 +51,7 @@ tags: [client, protelindo]
 - [ ] Delete disabled leftover rules (old Reminder Ladder 01a11f91-…, Reminder End Contract PBE H-30 01a19a22-…).
 - [ ] Project instructions' "Active workstreams" is stale (no PBE / LM). Replace with the table above.
 
-- [ ] 18 Dec: paste handler v7, publish T32 condition (workflow v97), edit Create Database PBD (Block A guard + Job Position, Block C exclude Rotation, Block E), then run the tests in [[pbe-pbd]].
+- [ ] 18 Dec: run the 4 tests in [[pbe-pbd]] (ICP-594 renewal, renewal + termination comment, portal Termination ICP, portal Rotation ICP).
 - [ ] Do portal Termination/Rotation ICPs link to a PBD (link or Employee ID)? Blocks Block E.
 
 ## Knowledge docs
@@ -82,3 +82,4 @@ tags: [client, protelindo]
 - 2026-10 (end): LM ScriptRunner daily reminder.
 - 2026-10-16: PBE reminder ladder (H-25/20/15 + auto-terminate), License Management build.
 - 2026-09: Gift Acceptance form inventory, HoD approver group design, Admin API decision.
+- 2026-12-18 (evening): handler v7, workflow v97 (T32 condition) and Create Database PBD guards applied. Tests pending.
