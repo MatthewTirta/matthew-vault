@@ -1,7 +1,7 @@
 ---
 type: client
 status: active
-updated: 2026-12-01
+updated: 2026-12-18
 claude_project: Protelindo
 platform: Jira Cloud + JSM + ScriptRunner, pti-group.atlassian.net
 tags: [client, protelindo]
@@ -22,7 +22,8 @@ tags: [client, protelindo]
 |---|---|---|---|
 | PBE Contract Reminder Ladder | ICP + PBD | Live | [[pbe-pbd]] |
 | PBE Sync Comment ICP → PBD | ICP + PBD | Live | [[pbe-pbd]] |
-| Create Database PBD | ICP → PBD | Fixed 16 Nov (fromStatus bug). **Retest ICP-286 + backfill not confirmed** | [[pbe-pbd]] |
+| Create Database PBD | ICP → PBD | Fixed 16 Nov (fromStatus bug). **Retest ICP-286 + backfill not confirmed.** Guards for termination/rotation planned 18 Dec | [[pbe-pbd]] |
+| PBE approval levels (Report 0) + termination flow | ICP + PBD | Live 18 Dec (workflow v96, handler v6, Rule B enabled). v7 + T32 condition + rule guards pending | [[pbe-pbd]] |
 | License Management H-30 + daily reminder | Asset Tracking | Live. Renewal PIC ID + test-filter check open | [[license-renewal-reminder]] |
 | Gift Acceptance email automation | JSM (space TBD) | Not started | [[gift-acceptance]] |
 | Head of Division approver group | org Admin API | Pilot / bulk load status unknown | [[gift-acceptance]] |
@@ -50,6 +51,9 @@ tags: [client, protelindo]
 - [ ] Delete disabled leftover rules (old Reminder Ladder 01a11f91-…, Reminder End Contract PBE H-30 01a19a22-…).
 - [ ] Project instructions' "Active workstreams" is stale (no PBE / LM). Replace with the table above.
 
+- [ ] 18 Dec: paste handler v7, publish T32 condition (workflow v97), edit Create Database PBD (Block A guard + Job Position, Block C exclude Rotation, Block E), then run the tests in [[pbe-pbd]].
+- [ ] Do portal Termination/Rotation ICPs link to a PBD (link or Employee ID)? Blocks Block E.
+
 ## Knowledge docs
 - [[pbe-pbd]] — PBE/PBD automation reference (rules, UUIDs, field IDs, incidents)
 - [[license-renewal-reminder]] — License Management reference
@@ -69,6 +73,7 @@ tags: [client, protelindo]
 "Auto create database search PBE", "Scriptrunner reminder automation Protelindo", "Form submission conditional routing", "ICP JSM ke PB Database koneksi", "Dongs kelarin". Open them on claude.ai if a detail is missing.
 
 ## Log
+- 2026-12-18: approval levels with Report 0 live, termination flow (Rule B enabled, T32 Cancel → CWV added), Create Database PBD gating documented, guards planned. Details in [[pbe-pbd]].
 - 2026-12-01: full export from Claude Project Protelindo (replaces the memory-seeded draft). Workstream statuses updated, contacts + links + open items added.
 - 2026-11-25: searched Gmail/Calendar for Protelindo tasks/meetings, nothing found (only "PDF User Guide" email to Bu Rizka, 6 Nov). Tasks come via client Jira / WA.
 - 2026-11-16: ICP-286 root cause (`{{fromStatus}}` empty after Re-fetch), Create Database PBD fixed. Matt's account found inactive on the site. Project docs rewritten.
