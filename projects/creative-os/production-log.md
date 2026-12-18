@@ -1,7 +1,7 @@
 ---
 type: log
 status: active
-updated: 2026-12-10
+updated: 2026-12-18
 claude_project: CREATIVE OS
 tags: [creative-os, production-log, video]
 ---
@@ -18,7 +18,19 @@ Stand-in for the Production Log sheet, which was never created. Built from the E
 | 5 | `2026-11-22_indomaret-run-recap` | 1:13 recap vlog of Indomaret Run 10K | v6 (final) | IG: "PR'd my 10k. then ended up in the medical tent. still got the medal tho." · TikTok: "PR'd my 10k. then ended up in the medical tent." | No VO, Matt's real voice from clips. Hook text "km 1: 4:35 / km 10: medical tent". COROS splits km 1–10 (via Intervals.icu), Strava PR badge from his screenshot, medical-tent beat (overheated), medal. SFX: vine boom, record scratch, FAAAH. Song in-app: "G.T.A. – Grand Trance Audio" (Tahara), backup "Flower In A Hurricane"; original sound 100%, song 25–30%. |
 
 | 6 | TRI-OUT EP.02 (folder di RAW) | "Week 1": Day 1 Sel 8 Des swim, Day 2 Rab 9 Des lari pagi → kerja 8–5 → gym malam, timestamp di layar | rough cut v1 diminta 10 Des | — | Prompt di [[editor-prompter]]. VO vs teks+SFX belum diputusin. Angka dari Intervals.icu. 1–6 Des = Week 0. |
+| 7 | `2026-12-18_meme-brenang` | meme renang "vs", struktur dari reel @bocconi.swimming: renang santai lalu race underwater | v9 (IG tayang 18 Des; TikTok diposting 18 Des, masih under review) | On screen: "me swimming alone, so peaceful" (v1–v4: "easy swim, no ego") + "vs" → "when a random 70 year old grandpa joins the lane next to me" (v4–v5: "when grandpa joins the next lane"; v1–v3: "a stranger takes the next lane") · IG: "grandpa started it. Outpace yourself." (was "not a race. still won.") · TikTok: "it was supposed to be an easy swim. Outpace yourself." · #swimming #competition #outpacerunning #outpaceyourself #trioutwithmatt | v9: 10 dtk (5,5 + 4,5). Bagian 2 = footage pihak ketiga (Rio 2016 4x100 free relay underwater, YouTube eOjloDn8spI 1:26–1:30) dan teriakan komentator dari audio reel, dipilih Matt; risiko klaim hak cipta di IG/TikTok. v2: font TikTok Sans Medium (v1 pakai Segoe UI), font disimpan di `INSPO&SOUNDEFFECT/brand/fonts/`. |
 
 ## Log
+- 2026-12-18: meme-brenang v9 diposting ke TikTok; status "Content under review", privasi sementara "Only me" (dipilih "Everyone").
+- 2026-12-18: meme-brenang v9 diposting ke IG @matthewtirta_ (lewat Chrome, salinan upload 8,5 MB). TikTok belum: Chrome belum login.
+- 2026-12-18: meme-brenang v9, "vs" dinaikin ke tengah layar (was di ~76% tinggi layar). Upload v8 ke IG dibatalkan sebelum Share.
+- 2026-12-18: meme-brenang v8, punchline dipanjangin jadi 4,5 dtk (was 3,5), total 10 dtk.
+- 2026-12-18: meme-brenang v7, bagian 1 dipendekin jadi 5,5 dtk (was 7,5), total 9 dtk.
+- 2026-12-18: meme-brenang v6, 11 dtk: bagian 1 jadi 7,5 dtk (Blue Danube music box bikinan sendiri, public domain), bagian 2 jadi 3,5 dtk dengan teriakan komentator dari audio reel (detik 6,8–10,3).
+- 2026-12-18: meme-brenang v5, teks pertama diganti; audio dari reel referensi (@bocconi.swimming, audio pihak ketiga, diminta Matt) dibakar ke file, suara penonton pelan di bawahnya, vine boom dicabut. Risiko klaim/mute di IG/TikTok.
+- 2026-12-18: meme-brenang v4, Matt pilih zoom versi A; teks setelah "vs" diganti becandain grandpa (was "a stranger takes the next lane").
+- 2026-12-18: meme-brenang v3, klip underwater full screen + zoom (A perenang kanan, B perenang kiri), pakai suara penonton asli klip (sebelumnya suara kolam Matt, frame letterbox).
+- 2026-12-18: meme-brenang v2, ganti font ke TikTok Sans Medium.
+- 2026-12-18: + meme-brenang v1.
 - 2026-12-10: + EP.02 TRI-OUT (in progress).
 - 2026-12-01: note created from CREATIVE OS export.
