@@ -1,0 +1,30 @@
+---
+type: plan
+status: active
+updated: 2026-12-21
+block: 2026-12-22 → 2027-01-31
+source: Claude Project "Coach Tirta" chat 21 Dec 2026 (block pushed to Intervals.icu)
+tags: [coach-tirta, training, month-plan]
+---
+# Block 22 Dec 2026 – 31 Jan 2027 · first monthly plan
+
+Pushed to Intervals.icu as 45 events (44 workouts + 1 flex note), syncs to COROS. Monday always rest. ★ = core session (do these first if the week falls apart).
+Why this shape: CTL flat ~23 since mid-Nov, last week only 3.3 of 5.9 h done, Matt wants monthly plans + visible progress + more strength variety. Bible v1.2 rules R-VOL-08 (monthly progression), R-RUN-10 (uphill treadmill), R-STR-10 (A/B/C rotation).
+
+| Week | Type | Planned h | Key sessions |
+|---|---|---|---|
+| 22–27 Dec | deload / holiday | 3.7 | 25–26 Dec off · ★ Outpace ≤6.2 km |
+| 28 Dec – 3 Jan | normal | 5.7 | 1 Jan off · ★ 2 h ride Sat 2 Jan (HR ≤145, 40–60 g/h) · ★ Outpace ≤6.8 km |
+| 4–10 Jan | event | 7.3 | ★ 100 km ride Sat 9 Jan · Outpace optional ≤5 km |
+| 11–17 Jan | tests | 4.8 (+ flex) | ★ CSS test Thu 14 Jan · flex sport Sat 16 · ★ Outpace ≤7.5 km |
+| 18–24 Jan | loading peak | 6.2 | ★ run TT Tue 19 Jan · SWM-C · first brick Sat 23 · ★ Outpace ≤8.2 km |
+| 25–31 Jan | deload | 4.4 | Outpace ≤8.2 km held |
+
+- Long-run ladder 6.2 → 6.8 → 7.5 → 8.2 km (longest of last 30 days +10%). Longest recorded run in Dec was 5.6 km; 20 Dec Outpace recorded only 0.4 km.
+- Tuesday easy runs = uphill treadmill 4–6%, belt speed so HR ≤150, + 4×20 s strides.
+- Strength 2×/week rotating STR-A (lower + push) / STR-B (single-leg + pull) / STR-C (power + overhead + core); MOB-10 2–3×/week.
+- Targets: January loading-week avg ~6.1 h vs Dec completed avg 4.5 h. CTL 22.8 → ~26–27 by 24 Jan.
+- Recap: scheduled task "Coach Tirta rekap bulanan", 1st of each month 06:35 WIB (first 1 Jan). Weekly check = `review:`.
+
+## Log
+- 2026-12-21: block planned and pushed (45 events). First session Tue 22 Dec.
