@@ -1,7 +1,7 @@
 ---
 type: plan
 status: active
-updated: 2026-12-21
+updated: 2026-12-22
 block: 2026-12-22 → 2027-01-31
 source: Claude Project "Coach Tirta" chat 21 Dec 2026 (block pushed to Intervals.icu)
 tags: [coach-tirta, training, month-plan]
@@ -27,4 +27,5 @@ Why this shape: CTL flat ~23 since mid-Nov, last week only 3.3 of 5.9 h done, Ma
 - Recap: scheduled task "Coach Tirta rekap bulanan", 1st of each month 06:35 WIB (first 1 Jan). Weekly check = `review:`.
 
 ## Log
+- 2026-12-22: Tue run done: uphill treadmill 36 min, 4.0 km, avg HR 152 (cap 150, 90% of time <161), +202 m, strides done. Gym skipped. Moves this week: STR-A → Thu 24 after BIK-E; SWM-B Wed 23 evening (no morning swim); STR-C → Sat 26 midday/evening (Matt can train on 26 after all). Strength still 2× this week.
 - 2026-12-21: block planned and pushed (45 events). First session Tue 22 Dec.

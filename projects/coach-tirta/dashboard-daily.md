@@ -1,23 +1,23 @@
 ---
 type: dashboard
 status: live
-updated: 2026-12-01
+updated: 2026-12-22
 artifact_url: https://claude.ai/artifact/3XAC5NBX5Qg4b5tXPtxt7c
 claude_project: Coach Tirta
 tags: [dashboard, training, coach-tirta]
 ---
 # Coach Tirta — Daily Dashboard
 
-**Open:** https://claude.ai/artifact/3XAC5NBX5Qg4b5tXPtxt7c (Claude artifact, Data type, pinned). Read mode: **public** (anyone with the link).
+**Open:** https://claude.ai/artifact/3XAC5NBX5Qg4b5tXPtxt7c (Claude artifact, Data type, pinned). Read mode: **private** (owner only; was public until 13 Dec).
 
 ## What it shows
-- Today's readiness (sleep, HRV, RHR, load) and today's planned workout.
+- Today's readiness per G5 v1.3: GO, or EASY when sleep <5 h or <6 h two nights running. RHR/HRV shown as info only. Plus today's planned workout.
 - Recent activities (9 weeks), next 7 days of planned events, wellness trend (CTL/ATL).
 - Manual log: knee 0–10, soreness, energy, RPE.
-- Rules applied: readiness check + R-INT-04 (first sync). Knee rule still the old one (>3/10 = no run).
+- Rules applied: guardrails v1.3 / bible v1.2 — G5 red flags, knee bands G2(a) (4–5 amber, >5 no run), R-INT-04 hard count, 14-night sleep average vs 6.5 h (R-VOL-08), monthly loop card, research progress M1–M9.
 
 ## Data sources
-- **activities:** Intervals.icu `list_activities`, 9 weeks, limit 300 (no `full:true` yet).
+- **activities:** Intervals.icu `list_activities`, 9 weeks, limit 300 with `full:true`.
 - **events:** Intervals.icu, today + 7 days.
 - **wellness:** Intervals.icu (RHR, HRV, sleep, CTL, ATL).
 - **hrv:** COROS `querySleepHrv`, 7 days.
@@ -30,10 +30,10 @@ tags: [dashboard, training, coach-tirta]
 - Rules change only via `sync dashboard:` in the Coach Tirta project.
 
 ## Known issues
-- Sync v2 (vs bible v1.0 / guardrails v1.2) found 10 diffs: knee bands, test exclusions, hard-session names, illness rules. Waiting for Matt's "ya".
-- `full:true` for activities: Matt approved it; first try was blocked by a permission check. Goes in with sync v2.
-- Public read mode: decide if it should go private.
+- Sleep dataset covers 14 nights; the monthly recap does the real monthly average.
 
 ## Log
+- 2026-12-22: synced to guardrails v1.3 / bible v1.2 (readiness = G5 red flags only; was RHR/HRV/sleep<6 h/soreness flags with REST verdict). Sleep warning 6.5 h (was 7 h). Loop card weekly → monthly. M9 in modules.
+- 2026-12-13: sync v2 done: knee bands, `full:true`, CT config block, countdowns; made private.
 - 2026-12-01: export filled data sources and sync status (was "to fill from export").
 - 2026-11-26: first sync: readiness + R-INT-04 applied.

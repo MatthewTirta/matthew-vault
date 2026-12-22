@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-21
+updated: 2026-12-22
 claude_project: Coach Tirta
 tags: [project, training, triathlon]
 ---
@@ -59,6 +59,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Training facts and gear: [[areas/training]]
 
 ## Log
+- 2026-12-22: dashboard synced to guardrails v1.3 / bible v1.2: readiness now G5 red flags only (sleep <5 h or 2 nights <6 h → EASY; was RHR ≥53 / HRV low / sleep <6 h / soreness flags with GO-EASY-REST), sleep-average warning at 6.5 h (R-VOL-08, was 7 h), "Loop bulanan" card, M9 added to research progress. Week 1 sessions moved (see block note).
 - 2026-12-21: switched to monthly planning (Matt). Guardrails v1.3 (G4 monthly progression, G5 red flags only), bible v1.2 (R-VOL-08/09, R-INT-09/10/11, R-RUN-10, R-STR-10/11; deload moved to 21–27 Dec holiday week), research M9 (SWAP free posts + 10%-rule evidence + Couzens ramp rates). Block 22 Dec–31 Jan pushed (45 events). Monthly recap scheduled task created.
 - 2026-12-02: CSS test done: T400 8:40, T200 3:56, CSS 2:22/100 m (was TBD). Bible v1.1: swim paces from CSS; knee score only when the knee gives a signal (was `knee X / Y / Z` after every session). Removed the knee line from STR-A, STR-B and BIK-L in Intervals. Lesson: a timed rest written as a plain step counts as training on COROS; SWM-B Fri 4 Dec uses `intensity=rest` as a test.
 - 2026-12-01: full export from Claude Project. Replaced memory draft. Changes vs draft: open question on strength is answered by M2 + bible (was "why tri athletes post little strength work"); research order done, all 8 modules finished (was "fundamentals first, strength after"); added race targets, current docs, week plan, open items.
