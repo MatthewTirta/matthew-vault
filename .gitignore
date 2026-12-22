@@ -13,3 +13,6 @@ desktop.ini
 .env
 *.key
 *.pem
+
+# Per-PC paths for Claude Code
+CLAUDE.local.md

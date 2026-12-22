@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-updated: 2026-12-01
+updated: 2026-12-22
 source: Claude Project "CREATIVE OS" → knowledge/qa-checklist.md (exported 2026-12-01, full text)
 tags: [creative-os, qa, checklist]
 ---
@@ -14,7 +14,8 @@ Checked by / date:
 
 ## Technical
 - [ ] 1080x1920, H.264 + AAC, BT.709 tags, faststart (checked with ffprobe)
-- [ ] Frame rate fixed at 30 fps (Brand Bible §4); no mixed rates
+- [ ] Frame rate fixed at 60 fps, or 30 if the main clips are 30 (Brand Bible §4); no mixed rates
+- [ ] Bitrate not squeezed by a tool's cap (cutvideo `maxrate` 60M)
 - [ ] Length within target for its format
 - [ ] No black frames at start; movement or a face in frame 1
 - [ ] No audio pops at cuts; no clipping (peak below -1 dB)
@@ -58,3 +59,4 @@ Checked by / date:
 | --- | --- | --- |
 | 2026-11-13 | File created from creative-os-system.md section 9 | Matt (setup request) |
 | 2026-11-14 | Folder names updated to RAW / INSPO&SOUNDEFFECT / FINISH_PRODUCT; fixed 30 fps check | Matt |
+| 2026-12-22 | Frame rate check 60 fps, 30 when the main clips are 30 (was 30); bitrate cap check added | Matt |

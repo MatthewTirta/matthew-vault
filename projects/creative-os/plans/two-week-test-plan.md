@@ -1,7 +1,7 @@
 ---
 type: plan
 status: active
-updated: 2026-12-01
+updated: 2026-12-22
 source: Claude Project "CREATIVE OS" → plans/two-week-test-plan.md (exported 2026-12-01, full text)
 tags: [creative-os, test, plan]
 ---
@@ -83,7 +83,7 @@ From creative-os-system.md section 15.
 
 Log clips need Apple's official Apple Log → Rec.709 LUT (.cube) in INSPO&SOUNDEFFECT/ (client downloads it). Native ProRes Log on 15 Pro is capped at 4K 30 internally and needs an external SSD for 4K 60 (Apple Support, About Apple ProRes on iPhone).
 
-Delivery: every video exported at a fixed 30 fps (Brand Bible §4) into FINISH_PRODUCT/YYYY-MM-DD_slug/.
+Delivery: every video exported at a fixed 60 fps, or 30 if the main clips are 30 (Brand Bible §4) into FINISH_PRODUCT/YYYY-MM-DD_slug/.
 
 ## 4. Measurement
 Client sends insights screenshots at **2 days** and **7 days** after each post. Analyst logs only what the screenshots show.

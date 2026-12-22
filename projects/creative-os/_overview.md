@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-10
+updated: 2026-12-22
 claude_project: CREATIVE OS
 tags: [project, content]
 ---
@@ -26,7 +26,7 @@ Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 N
 - Voice: playful teaser by default, race-day storytelling on race days. "gw/lo", running terms in English, max 1 emoji, no "bro/sis", no corporate jargon.
 - Palette "Mono + yellow": #0B0B0B / #FFFFFF / accent #FFD23F / highlight #E63B2E / #9A9A9A.
 - Grade: one house grade "muted film". Night/subuh/race drama = high-contrast B&W (in Bible; see open items).
-- Record 4K60 (slo-mo 1080p240) on iPhone 15 Pro, deliver fixed 30 fps. Blackmagic/Apple Log setup = revisit after one test clip.
+- Record 4K60 (slo-mo 1080p240) on iPhone 15 Pro, deliver fixed 60 fps (30 if the main clips are 30). Blackmagic/Apple Log setup = revisit after one test clip.
 - Audio: short reels = natural sound + SFX, song added in-app by Matt (original 100%, song ~25–30%). No copyrighted music baked in.
 - Roles per chat: EDIT / STRATEGY / PHOTO / DASHBOARD / Editor Prompter.
 - TRI-OUT week numbering: 1–6 Des 2026 = Week 0, Week 1 mulai Sel 8 Des 2026.
@@ -65,6 +65,8 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 - CapCut ↔ Claude Code via VectCutAPI: requirement list given in STRATEGY (Nov), not set up.
 
 ## Log
+- 2026-12-22: export jadi 60 fps fixed, atau 30 kalau klip utamanya 30 (was fixed 30 fps). Batas bitrate cutvideo dinaikin ke 60 Mbps biar detail nggak kebuang.
+- 2026-12-22: laptop disiapin buat render. Tool dibagi per jenis video (cutvideo, MakeMyClip, HyperFrames, ffmpeg-skill), render di folder lokal, hasil final ke FINISH_PRODUCT di Drive. Intro TRI-OUT pakai 4 PNG brand. Aturan: [[projects/creative-os/CLAUDE|CLAUDE.md]].
 - 2026-12-10: Editor Prompter dibuat ([[editor-prompter]]). EP.02 rough cut di-brief. Week 0 = 1–6 Des. 2 konflik dibuka (kuning, VO).
 - 2026-12-01: full export from Claude Project. Replaced memory draft. Changes vs draft: content pillars are now the 5 Brand Bible lanes (was race/training, Outpace, consulting talking-head, food, dating/couple, math journey); captions now nonchalant lowercase (was "hook + data point, written like search queries"); footage folder is Desktop `Matt OS\CREATIVE-OS` (was OneDrive / Drive inbox); added Brand Bible decisions, 5 videos, open items.
 - 2026-11-22: Indomaret Run 10K recap v6 final.

@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-updated: 2026-12-01
+updated: 2026-12-22
 source: Claude Project "CREATIVE OS" → knowledge/export-specs.md (exported 2026-12-01, full text)
 tags: [creative-os, export, video]
 ---
@@ -17,8 +17,8 @@ Source of truth #2. Technical and taste-free. From creative-os-system.md section
 | Frame | 1080x1920, 9:16 |
 | Codec | H.264 High profile, yuv420p |
 | Color tags | BT.709 (primaries, transfer, matrix) |
-| Frame rate | Keep the source rate. Never mix rates in one video. Conform to the main clip (the Brand Bible may fix one rate; it fixes 30 fps) |
-| Quality | CRF 18, preset slow |
+| Frame rate | 60 fps fixed (Brand Bible §4). If the main clips are 30 fps, deliver at 30. Never mix rates in one video, no made-up frames |
+| Quality | CRF 18, preset slow. If a tool caps the bitrate, set the cap to 60 Mbps |
 | Container | .mp4 with faststart |
 | Audio | AAC, 48 kHz, 192 kbps, stereo |
 | Ambient-only videos | Keep natural sound; 0.2 s fade in, 0.8 s fade out |
@@ -87,3 +87,4 @@ Two routes:
 | --- | --- | --- |
 | 2026-11-13 | File created from creative-os-system.md sections 7 + 8 | Matt (setup request) |
 | 2026-11-14 | Folder structure changed to RAW / INSPO&SOUNDEFFECT / FINISH_PRODUCT; naming and audio paths updated; fixed 30 fps noted | Matt |
+| 2026-12-22 | Frame rate 60 fps, 30 when the main clips are 30 (was fixed 30); bitrate cap 60 Mbps for tools that set one | Matt |

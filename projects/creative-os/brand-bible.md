@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-updated: 2026-12-06
+updated: 2026-12-22
 source: Claude Project "CREATIVE OS" → knowledge/brand-bible.md (exported 2026-12-01, full text)
 tags: [creative-os, brand-bible, content]
 ---
@@ -57,7 +57,7 @@ Direction: "Mono + yellow" (from @bimoanindya, @mattli._; @noahanderson.14 suppo
 | --- | --- | --- |
 | LUT | Log clips: Apple's official Apple Log → Rec.709 LUT first, then the house recipe. House .cube to be built from the recipe after the first test clip; LUT files live in INSPO&SOUNDEFFECT/. | empty |
 | Recipe (contrast, saturation, temperature, skin) | One house grade, "muted film" (refs G5 Brock Kelly, G2 Davin): soft contrast, slightly lifted blacks, warm skin and practical lights, greens pulled down, highlights rolled off. | DECIDED (2026-11-13) |
-| Frame rate (fixed rate or keep source) | Record 4K 60 fps (slow-mo 1080p 240 on iPhone 15 Pro). Deliver every video at a fixed 30 fps; 60 fps clips double as 2x slow motion. Capture settings in plans/two-week-test-plan.md §3. | DECIDED (2026-11-13) |
+| Frame rate (fixed rate or keep source) | Record 4K 60 fps (slow-mo 1080p 240 on iPhone 15 Pro). Deliver at a fixed 60 fps. If the main clips are 30 fps, deliver that video at 30. One rate per video, no made-up frames. Capture settings in plans/two-week-test-plan.md §3. | DECIDED (2026-12-22) |
 | Indoor adjustment | — | empty |
 | Outdoor / daylight adjustment | — | empty |
 | Night adjustment | Night, subuh and race-drama clips go high-contrast black and white (ref G1 Bimo). | DECIDED (2026-11-13) |
@@ -162,7 +162,7 @@ Layer 2 of the style system: a series has a locked template, free one-off reels 
 | Ending + cover | "Outpace yourself." (fixed) | DECIDED (2026-12-04) |
 | Audio | Set per episode (daily or weekly training recap decides). Not part of the template. | DECIDED (2026-12-04) |
 | Intro placement | Each word sits over a live clip, not a black card (first-frame rule: movement or a face, text visible, no black start) | DRAFT |
-| Intro cut style | Hard cuts, about 14 frames per word at 30 fps, last word held longer (mockup used 14/14/14/23 frames) | DRAFT |
+| Intro cut style | Hard cuts, about 0.47 s per word (28 frames at 60 fps), last word held longer (mockup at 30 fps used 14/14/14/23 frames = 28/28/28/46 at 60) | DRAFT |
 | Intro size / case | Intro word size is chosen per episode from the opening footage: compact (about 50 to 65% of safe-zone width) when the first frame is tight or close-up, large (about 75 to 85%) when there is open space. Case follows the assets (all four words UPPER). Never over a face, no blur or band, tight shadow only. | DECIDED (2026-12-06) |
 | Text after the intro | Editor 1 baseline: TikTok Sans Medium, small, lowercase, white, centred, tight shadow, no blur or band, never covers a face. Safe zones: bottom 20%, right 12%, top 10%. | DECIDED (2026-12-06) |
 | Grade | Series-specific grade "punchy" (option B2): blacks pushed to Base #0B0B0B, contrast raised, other colours held back so the yellow accent (#FFD23F) stands out. Separate from the house muted film. Exact values / LUT not built yet. Anything not set here (night B&W rule, frame rate) falls back to section 4. | DECIDED (2026-12-06) |
@@ -205,3 +205,4 @@ Assets (transparent PNG, white): TRI (5 fonts were compared, Rammetto One chosen
 | 2026-12-06 | 14A TRI-OUT | DECIDED: series grade = "punchy" (option B2), separate from the house grade; exact values still to build | Matt |
 | 2026-12-06 | 14A TRI-OUT | DECIDED: two caption modes (Minimalist Numbered Log, Short Diary + Question Hook) chosen per episode | Matt |
 | 2026-12-06 | 14A TRI-OUT | DECIDED: hashtags #TRIOUT (+ #TRIOUTwithMatt backup) and four niche tags; volumes unchecked | Matt |
+| 2026-12-22 | 4 Frame rate | DECIDED: deliver fixed 60 fps, 30 when the main clips are 30 (was fixed 30 fps). 14A intro timing now also given in seconds, same duration | Matt |

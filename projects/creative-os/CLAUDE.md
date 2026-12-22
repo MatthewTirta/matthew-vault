@@ -1,7 +1,7 @@
 ---
 type: guide
 status: active
-updated: 2026-12-18
+updated: 2026-12-22
 tags: [creative-os, claude-code, render]
 ---
 # CREATIVE OS: render brief for Claude Code
@@ -20,18 +20,22 @@ Precedence when things disagree: Matt's current brief > `brand-bible.md` (vault)
 5. Check the weekday of every date with a script (`python -c "import datetime;print(datetime.date(2026,12,8).strftime('%A'))"`). Never guess it. TRI-OUT: 1 to 6 Dec 2026 = Week 0, Week 1 started Tue 8 Dec 2026.
 
 ## 2. Paths
-- Footage root (PC 1): `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS` with `RAW/`, `INSPO&SOUNDEFFECT/`, `FINISH_PRODUCT/`, `_work/`. Start Claude Code with `--add-dir` on it. On another PC the path may differ: ask Matt once.
-- `RAW/YYYY-MM-DD_slug/` = originals, **never edited or moved**. Work on copies in `_work/<slug>/` (ask Matt what else lives in `_work/` before writing there the first time).
+- Paths differ per PC. Read `CLAUDE.local.md` in this folder first (gitignored, one per PC): it holds the footage root and the local work folder. If it is missing, ask Matt for both once and create it.
+- Footage root on PC 1: `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS`. Every footage root has `RAW/`, `INSPO&SOUNDEFFECT/`, `FINISH_PRODUCT/`. Start Claude Code with `--add-dir` on it.
+- `RAW/YYYY-MM-DD_slug/` = originals. **Never edit, move or delete anything in RAW.**
+- **Local work folder:** copy the clips to `<work folder>/<slug>/` before rendering. Work files, transcripts, drafts and renders stay there, never in Drive or the vault. Copy only the final files to `FINISH_PRODUCT/`.
 - `INSPO&SOUNDEFFECT/` = SFX, royalty-free music, LUTs, fonts, brand PNGs. Inspo videos there are study only, never used in an edit.
-- Output: `FINISH_PRODUCT/YYYY-MM-DD_slug/`.
+- Final output: `FINISH_PRODUCT/YYYY-MM-DD_slug/`.
 - Vault (this folder) = notes and rules. Do not put footage here.
 
 ## 3. Edit flow
-Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet** (you cannot watch video: extract about 1 still per second or at scene changes before choosing cuts or a grade), then **plan** (structure, length, audio route, grade), then **wait for "ok"** unless the brief says RENDER NOW. Render with FFmpeg. Speech: faster-whisper. No speech: cut to beats and scene changes. After the render check stills at **every cut** and across the **first 3 seconds** (`-ss` before `-i`, a few stills, encode once). Then QA, deliver, log.
+Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet** (you cannot watch video: extract about 1 still per second or at scene changes before choosing cuts or a grade), then **plan** (structure, length, audio route, grade), then **wait for "ok"** unless the brief says RENDER NOW. Pick the tool from section 13. No speech: cut to beats and scene changes. After the render check stills at **every cut** and across the **first 3 seconds** (`-ss` before `-i`, a few stills, encode once). Then QA, deliver, log.
 
 ## 4. Hard rules
-- **Video:** 1080x1920, 30 fps fixed (record is 4K60, convert by dropping frames, no blending, never mix rates), H.264 High yuv420p, BT.709 tags, CRF 18 preset slow, AAC 48 kHz 192k stereo, .mp4 faststart.
+- **Video:** 1080x1920, 60 fps fixed, H.264 High yuv420p, BT.709 tags, CRF 18 preset slow, AAC 48 kHz 192k stereo, .mp4 faststart.
   `-c:v libx264 -profile:v high -pix_fmt yuv420p -crf 18 -preset slow -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -ar 48000 -b:a 192k -ac 2 -movflags +faststart`
+  **Frame rate:** 60 fps when the main clips are 60. If the main clips are 30, deliver the whole video at 30 (drop frames from 60 fps clips). One rate per video, no blending, no made-up in-between frames. A 30 fps clip inside a 60 fps video will look less smooth: say so in the plan. Check every clip with ffprobe first.
+  **Bitrate:** let CRF 18 decide. A tool's own bitrate cap must not go below 60 Mbps (section 13).
   If a clip is HDR (HLG / bt2020, check with ffprobe), tone-map to BT.709 before grading.
 - **First frame:** movement or a face, on-screen text already visible. No black, no logo card, no slow fade-in.
 - **Safe zones:** no text or faces in the bottom 20%, right 12%, top 10%. Text never covers a face (mouth and chin included).
@@ -42,6 +46,7 @@ Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet**
 - Say plainly when something cannot be done (file too big, no speech, footage missing).
 
 ## 5. Style defaults (Matt's own corrections in Editor 1, not yet in the Brand Bible)
+- **The style rules in this file win over any skill's defaults** (zooms, punch-ins, caption looks, transitions, grades, loudness). Turn those off or set them to the values here.
 - Text: TikTok Sans Medium, small, lowercase, white, centred, tight shadow only. No blur, no dark band behind text.
 - No zooms, no slow-mo, no speed ramps, no timelapse. Real-time cuts, on the beat.
 - No voice-over unless unscripted: his real voice from the clips beats a recorded script.
@@ -50,10 +55,14 @@ Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet**
 
 ## 6. Series: TRI-OUT with Matt (template locked in `brand-bible.md` 14A)
 - Concept: a 9-5 worker's triathlon journey, nearest race = Olympic distance. **Never write "Ironman"** in episodes or captions.
-- **Intro:** four words enter one by one: TRI, -OUT, WITH, MATT (DECIDED). Placement over a live clip, never a black card, and hard cuts of about 14 frames per word with MATT held about 23 are still **DRAFT** in 14A; use them as the default and mention it in the plan so Matt can confirm.
-  - TRI = Rammetto One. -OUT = Outpace logo, white, PACE removed (780x336 PNG) with a hyphen bar drawn to match the stroke. WITH = Permanent Marker, tilted 5 degrees. MATT = DM Serif Display Italic. All white.
+- **Intro:** four words enter one by one: TRI, -OUT, WITH, MATT (DECIDED). Placement over a live clip, never a black card, and hard cuts of about 0.47 s per word (28 frames at 60 fps, 14 at 30) with MATT held about 0.77 s (46 frames at 60, 23 at 30) are still **DRAFT** in 14A; use them as the default and mention it in the plan so Matt can confirm.
+  - Use the four white transparent PNGs in `INSPO&SOUNDEFFECT/brand/`, in order 1 to 4. **Never rebuild a word from a font.**
+    1. `TRI-OUT_1_TRI_Rammetto_One.png`
+    2. `TRI-OUT_2_OUT_Outpace_logo.png` (hyphen already in the image)
+    3. `TRI-OUT_3_WITH_Permanent_Marker.png` (tilt already in the image)
+    4. `TRI-OUT_4_MATT_DM_Serif_Display_Italic.png`
+  - If a PNG is missing, stop and ask Matt to re-save it.
   - Size per episode from the opening footage: compact (about 475 to 615 px wide) for tight or close-up framing, large (about 710 to 810 px) when there is open space. Case stays as the assets (all UPPER).
-  - Assets expected in `INSPO&SOUNDEFFECT/brand/` (transparent PNGs, white). If missing, ask Matt to re-save them. Do not recreate the OUT logo from a font.
   - Episode name under the lockup is only a **proposal** (not approved). Offer it in the plan, do not add it silently.
 - **Text after the intro:** the section 5 baseline. Timestamps per cut only when the brief asks for them (e.g. `DAY 2 · 06:12 · RUN`), small, centred, off faces.
 - **Ending + cover:** "Outpace yourself." (fixed). Audio is per episode, not part of the template.
@@ -78,7 +87,7 @@ Matt sends all feedback in one message, with timecodes, "sisanya keep". Re-rende
 4. Caption language: Bible says Indo-English mix, recent posts went English. Follow the brief.
 
 ## 10. Writing back
-- Free to write: `FINISH_PRODUCT/`, `_work/`, and a new row in `production-log.md`.
+- Free to write: `FINISH_PRODUCT/`, the local work folder, and a new row in `production-log.md`.
 - **Never edit** `brand-bible.md`, `export-specs.md`, `content-pillars.md`, `line-bank.md`, `qa-checklist.md`, `reference-library.md` without Matt's ok. With ok: add a change-log row (date, change, approved by).
 - End of a session with new decisions: ask once "Save ke vault?". On yes: update notes, commit, push.
 
@@ -96,7 +105,20 @@ Goal · Hook frame 1 · Alur · Durasi · Audio · Look · Teks layar · Wajib �
 Revision: `Rev v1→v2 (slug)` + timecode list + "Sisanya keep. Render now."
 
 ## 13. Tools
-FFmpeg, faster-whisper, Pillow, Python. Matt's earlier local setup: `Desktop\Non Work\AI Editor` (.venv, FFmpeg, faster-whisper, yt-dlp, Remotion, HyperFrames). Check what is installed before installing anything. Install nothing into the footage folder.
+| Job | Tool (skill) | How |
+|---|---|---|
+| Little or no talking | cutvideo (`video-edit`) | `--lang id` when there is speech, `--no-transcribe` when there is none |
+| A lot of talking | MakeMyClip (`editor`) | Show Matt the transcript and wait for his check before cutting. Leave room to breathe between sentences. No punch-ins |
+| Intro, on-screen text, stat cards | HyperFrames (`hyperframes`) | Intro uses the brand PNGs (section 6) |
+| Checks and final export | ffmpeg-skill (`ffmpeg-skill`) | Export and check against section 4 |
+
+- cutvideo writes to `edits/` in the current project by default. Point it at the local work folder instead.
+- cutvideo defaults to 30 fps and caps the bitrate (about 10 Mbps at 30 fps, 20 at 60), which throws away detail. In every EDL set `"fps": 60` (30 for a 30 fps job), `"crf": 18`, `"preset": "slow"`, `"maxrate": "60M"`.
+- HyperFrames: render at the same rate as the video (`--fps 60 --quality delivery`).
+- cutvideo's audio can peak above -2 dB (-1.7 in a test). Bring it down in the final export with the video stream copied, not re-encoded.
+- MakeMyClip: set `MAKEMYCLIP_WORKSPACE` to the job's folder in the local work folder. Its language flag is `--language`, not `--lang`.
+- Tool versions and quirks per PC are in `CLAUDE.local.md`. PC 1 has an earlier setup in `Desktop\Non Work\AI Editor` (.venv, FFmpeg, faster-whisper, yt-dlp, Remotion, HyperFrames).
+- Check what is installed before installing anything. Install nothing into the footage folder.
 
 ## Links
 [[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[production-log]] · [[editor-prompter]] · [[reference-library]] · [[_overview]]
