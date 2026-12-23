@@ -161,7 +161,7 @@ Layer 2 of the style system: a series has a locked template, free one-off reels 
 | Font MATT | DM Serif Display Italic, white | DECIDED (2026-12-04) |
 | Ending + cover | "Outpace yourself." (fixed) | DECIDED (2026-12-04) |
 | Audio | Set per episode (daily or weekly training recap decides). Not part of the template. | DECIDED (2026-12-04) |
-| Intro placement | Each word sits over a live clip, not a black card (first-frame rule: movement or a face, text visible, no black start) | DRAFT |
+| Intro placement | Each word sits over a live clip, not a black card (first-frame rule: movement or a face, text visible, no black start) | DECIDED (2026-12-23) |
 | Intro cut style | Hard cuts: TRI, -OUT and WITH about 0.47 s each (28 frames at 60 fps, 14 at 30), MATT held about 0.77 s (46 frames at 60, 23 at 30). Total about 2.17 s. | DECIDED (2026-12-23) |
 | Intro size / case | Intro word size is chosen per episode from the opening footage: compact (about 50 to 65% of safe-zone width) when the first frame is tight or close-up, large (about 75 to 85%) when there is open space. Case follows the assets (all four words UPPER). Never over a face, no blur or band, tight shadow only. | DECIDED (2026-12-06) |
 | Text after the intro | Editor 1 baseline: TikTok Sans Medium, small, lowercase, white, centred, tight shadow, no blur or band, never covers a face. Safe zones: bottom 20%, right 12%, top 10%. | DECIDED (2026-12-06) |
@@ -207,3 +207,4 @@ Assets (transparent PNG, white): TRI (5 fonts were compared, Rammetto One chosen
 | 2026-12-06 | 14A TRI-OUT | DECIDED: hashtags #TRIOUT (+ #TRIOUTwithMatt backup) and four niche tags; volumes unchecked | Matt |
 | 2026-12-22 | 4 Frame rate | DECIDED: deliver fixed 60 fps, 30 when the main clips are 30 (was fixed 30 fps). 14A intro timing now also given in seconds, same duration | Matt |
 | 2026-12-23 | 14A TRI-OUT | DECIDED: intro timing 28/28/28/46 frames at 60 fps (14/14/14/23 at 30), hard cuts (was DRAFT). Approved after the pc-mt test render. Intro placement over a live clip stays DRAFT | Matt |
+| 2026-12-23 | 14A TRI-OUT | DECIDED: intro words always sit over a live clip, never a black card (was DRAFT) | Matt |
