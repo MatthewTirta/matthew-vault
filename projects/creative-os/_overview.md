@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-22
+updated: 2026-12-23
 claude_project: CREATIVE OS
 tags: [project, content]
 ---
@@ -13,6 +13,7 @@ Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 N
 ## Current status
 - **Brand Bible:** positioning, voice, palette, grade recipe, frame rate DECIDED (13 Nov). Typography, captions, layout, pacing, audio, covers, growth, photos, signature still empty in the project file. → [[brand-bible]]
 - **Videos done:** 5 (14–23 Nov), latest = Indomaret Run 10K recap v6. In progress: TRI-OUT EP.02 "Week 1" rough cut (10 Des). → [[production-log]]
+- **Style packs:** 12 jenis edit + cut timing, transisi, font, SFX, resep efek. Aktif kalau brief nulis `Style:`, dikoreksi sambil ngedit. → [[projects/creative-os/styles/00-index|styles]]
 - **Editor Prompter:** chat baru (10 Des) yang nerjemahin maksud Matt jadi prompt buat EDIT chat. Aturan, template, mistakes log: [[editor-prompter]]
 - **Launch:** only Step 0 positioning ticked. Handle/photo, posting time, Production Log sheet, baseline still open. → [[plans/launch-plan]]
 - **Two-week test:** template only, not started. → [[plans/two-week-test-plan]]
@@ -65,6 +66,7 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 - CapCut ↔ Claude Code via VectCutAPI: requirement list given in STRATEGY (Nov), not set up.
 
 ## Log
+- 2026-12-23: folder `styles/` dibuat (12 style dari riset). Gaya rumah tetap default, efek cuma jalan kalau style disebut di brief. Resep belum dites, koreksi Matt masuk ke tiap file style.
 - 2026-12-22: export jadi 60 fps fixed, atau 30 kalau klip utamanya 30 (was fixed 30 fps). Batas bitrate cutvideo dinaikin ke 60 Mbps biar detail nggak kebuang.
 - 2026-12-22: laptop disiapin buat render. Tool dibagi per jenis video (cutvideo, MakeMyClip, HyperFrames, ffmpeg-skill), render di folder lokal, hasil final ke FINISH_PRODUCT di Drive. Intro TRI-OUT pakai 4 PNG brand. Aturan: [[projects/creative-os/CLAUDE|CLAUDE.md]].
 - 2026-12-10: Editor Prompter dibuat ([[editor-prompter]]). EP.02 rough cut di-brief. Week 0 = 1–6 Des. 2 konflik dibuka (kuning, VO).

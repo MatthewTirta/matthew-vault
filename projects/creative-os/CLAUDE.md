@@ -1,7 +1,7 @@
 ---
 type: guide
 status: active
-updated: 2026-12-22
+updated: 2026-12-23
 tags: [creative-os, claude-code, render]
 ---
 # CREATIVE OS: render brief for Claude Code
@@ -16,6 +16,7 @@ Precedence when things disagree: Matt's current brief > `brand-bible.md` (vault)
 1. `git pull` in the vault first (Matt works on 2 PCs).
 2. Read the brief Matt pasted. Format is at the bottom (section 12). He only writes what differs from the defaults here, so everything else = these defaults.
 3. Read only what the job needs: `brand-bible.md` section 14A for a TRI-OUT episode, sections 3 to 8 for a one-off. `qa-checklist.md` at the end. `export-specs.md` only if something below is unclear.
+   **If the brief says `Style: <name>`** (or describes a vibe such as "aura", "JJ", "crazy"), read `styles/00-index.md` and that one style file before planning.
 4. If the Brand Bible is empty or DRAFT on a point the edit depends on: propose 2 options and ask. Never decide taste alone.
 5. Check the weekday of every date with a script (`python -c "import datetime;print(datetime.date(2026,12,8).strftime('%A'))"`). Never guess it. TRI-OUT: 1 to 6 Dec 2026 = Week 0, Week 1 started Tue 8 Dec 2026.
 
@@ -48,7 +49,7 @@ Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet**
 ## 5. Style defaults (Matt's own corrections in Editor 1, not yet in the Brand Bible)
 - **The style rules in this file win over any skill's defaults** (zooms, punch-ins, caption looks, transitions, grades, loudness). Turn those off or set them to the values here.
 - Text: TikTok Sans Medium, small, lowercase, white, centred, tight shadow only. No blur, no dark band behind text.
-- No zooms, no slow-mo, no speed ramps, no timelapse. Real-time cuts, on the beat.
+- No zooms, no slow-mo, no speed ramps, no timelapse. Real-time cuts, on the beat. **Exception:** a style pack named in the brief may use the effects written in its own file (`styles/`), nothing more. No style named = this section applies in full.
 - No voice-over unless unscripted: his real voice from the clips beats a recorded script.
 - SFX with restraint. Every video ends on OUTPACE YOURSELF.
 - Palette "Mono + yellow": Base #0B0B0B, Ink #FFFFFF, Accent #FFD23F, Highlight #E63B2E, Neutral #9A9A9A. Grade: house "muted film", night / subuh / race drama in high-contrast B&W (but see section 9).
@@ -87,7 +88,7 @@ Matt sends all feedback in one message, with timecodes, "sisanya keep". Re-rende
 4. Caption language: Bible says Indo-English mix, recent posts went English. Follow the brief.
 
 ## 10. Writing back
-- Free to write: `FINISH_PRODUCT/`, the local work folder, and a new row in `production-log.md`.
+- Free to write: `FINISH_PRODUCT/`, the local work folder, a new row in `production-log.md`, and corrections in `styles/`: after every revision on a styled edit, add one line under `## Koreksi Matt` in that style file. Same correction twice = update the recipe itself.
 - **Never edit** `brand-bible.md`, `export-specs.md`, `content-pillars.md`, `line-bank.md`, `qa-checklist.md`, `reference-library.md` without Matt's ok. With ok: add a change-log row (date, change, approved by).
 - End of a session with new decisions: ask once "Save ke vault?". On yes: update notes, commit, push.
 
@@ -99,6 +100,7 @@ Indo-English, casual, mobile-first. Lead with the deliverable or the question, r
 Edit: YYYY-MM-DD_slug
 Footage: RAW/YYYY-MM-DD_slug | Inspo: INSPO&SOUNDEFFECT/YYYY-MM-DD_slug
 Tipe: series TRI-OUT EP.xx (template tetap) / one-off
+Style: (kosong = gaya rumah) / aura / velocity / jedag-jedug / clean-cut / ... lihat styles/00-index.md
 Mode: plan dulu / RENDER NOW
 Goal · Hook frame 1 · Alur · Durasi · Audio · Look · Teks layar · Wajib · Jangan · Deliver
 ```
@@ -121,4 +123,4 @@ Revision: `Rev v1→v2 (slug)` + timecode list + "Sisanya keep. Render now."
 - Check what is installed before installing anything. Install nothing into the footage folder.
 
 ## Links
-[[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[production-log]] · [[editor-prompter]] · [[reference-library]] · [[_overview]]
+[[00-index|Style packs]] · [[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[production-log]] · [[editor-prompter]] · [[reference-library]] · [[_overview]]
