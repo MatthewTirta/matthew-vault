@@ -119,6 +119,7 @@ Revision: `Rev v1→v2 (slug)` + timecode list + "Sisanya keep. Render now."
 - HyperFrames: render at the same rate as the video (`--fps 60 --quality delivery`).
 - cutvideo's audio can peak above -2 dB (-1.7 in a test). Bring it down in the final export with the video stream copied, not re-encoded.
 - MakeMyClip: set `MAKEMYCLIP_WORKSPACE` to the job's folder in the local work folder. Its language flag is `--language`, not `--lang`.
+- Whisper mishears these in Matt's Indonesian clips (corrections confirmed by Matt 2026-12-23): "temporan" = tempo run, "break session" = brick session, "auto sendiri" = lo tau sendiri. Fix them before showing a transcript or making captions.
 - Tool versions and quirks per PC are in `CLAUDE.local.md`. PC 1 has an earlier setup in `Desktop\Non Work\AI Editor` (.venv, FFmpeg, faster-whisper, yt-dlp, Remotion, HyperFrames).
 - Check what is installed before installing anything. Install nothing into the footage folder.
 
