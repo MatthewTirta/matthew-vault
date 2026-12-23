@@ -1,7 +1,7 @@
 ---
 type: log
 status: active
-updated: 2026-12-18
+updated: 2026-12-23
 claude_project: CREATIVE OS
 tags: [creative-os, production-log, video]
 ---
@@ -19,8 +19,10 @@ Stand-in for the Production Log sheet, which was never created. Built from the E
 
 | 6 | TRI-OUT EP.02 (folder di RAW) | "Week 1": Day 1 Sel 8 Des swim, Day 2 Rab 9 Des lari pagi → kerja 8–5 → gym malam, timestamp di layar | rough cut v1 diminta 10 Des | — | Prompt di [[editor-prompter]]. VO vs teks+SFX belum diputusin. Angka dari Intervals.icu. 1–6 Des = Week 0. |
 | 7 | `2026-12-18_meme-brenang` | meme renang "vs", struktur dari reel @bocconi.swimming: renang santai lalu race underwater | v9 (IG tayang 18 Des; TikTok diposting 18 Des, masih under review) | On screen: "me swimming alone, so peaceful" (v1–v4: "easy swim, no ego") + "vs" → "when a random 70 year old grandpa joins the lane next to me" (v4–v5: "when grandpa joins the next lane"; v1–v3: "a stranger takes the next lane") · IG: "grandpa started it. Outpace yourself." (was "not a race. still won.") · TikTok: "it was supposed to be an easy swim. Outpace yourself." · #swimming #competition #outpacerunning #outpaceyourself #trioutwithmatt | v9: 10 dtk (5,5 + 4,5). Bagian 2 = footage pihak ketiga (Rio 2016 4x100 free relay underwater, YouTube eOjloDn8spI 1:26–1:30) dan teriakan komentator dari audio reel, dipilih Matt; risiko klaim hak cipta di IG/TikTok. v2: font TikTok Sans Medium (v1 pakai Segoe UI), font disimpan di `INSPO&SOUNDEFFECT/brand/fonts/`. |
+| 8 | `2026-12-20_asics-ekiden` | **TES alur kerja, gak diposting.** Lari estafet Road to ASICS Jakarta Ekiden bareng tim, one-off | draft A v2, 19,3 dtk (cuma di folder kerja laptop, gak ada render final) | On screen: "pov: you have to run first" + "Outpace yourself." (gak jadi: "pov: your team made you run first") | cutvideo buat cut, HyperFrames buat teks (PNG transparan), grade muted film versi pertama (LUT, belum di-approve). Suara asli lapangan, tanpa musik. Clip start cuma ada versi 360x640, dipakai sementara di draft. Serah selempang gak kerekam. |
 
 ## Log
+- 2026-12-22: + asics-ekiden, tes alur kerja di laptop: draft A v2 jadi, Matt bilang cukup buat testing. Gak dirender final, gak diposting.
 - 2026-12-18: meme-brenang v9 diposting ke TikTok; status "Content under review", privasi sementara "Only me" (dipilih "Everyone").
 - 2026-12-18: meme-brenang v9 diposting ke IG @matthewtirta_ (lewat Chrome, salinan upload 8,5 MB). TikTok belum: Chrome belum login.
 - 2026-12-18: meme-brenang v9, "vs" dinaikin ke tengah layar (was di ~76% tinggi layar). Upload v8 ke IG dibatalkan sebelum Share.
