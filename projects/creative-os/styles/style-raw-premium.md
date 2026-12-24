@@ -39,4 +39,7 @@ Susun dari kontras kerja vs latihan, bukan cuma urutan jam. Rujukan struktur: G6
 Kerasa kayak iklan, semua shot sama panjang, teks ngejelasin yang udah kelihatan.
 
 ## Koreksi Matt
-_Kosong. Tambah 1 baris tiap ada koreksi: tanggal · slug · koreksi · jadi aturan apa._
+- 2026-12-23 · asics-ekiden-vlog · potongan kerasa "dar der dor", apalagi di akhir · mini vlog: shot dibiarin lebih panjang, bagian ngomong satu take, omongan gak boleh kepotong, boleh lebih dari 1 menit.
+- 2026-12-23 · asics-ekiden-vlog · ending harus kayak video IG sebelumnya · frame terakhir beku, blur (sigma 16) dan digelapin jadi 33%, "OUTPACE YOURSELF" kapital TikTok Sans Medium 72 px di tengah (y 975), hard cut, sekitar 1,9 detik, suara pelan-pelan habis.
+
+approved: 2026-12-20_asics-ekiden-vlog (v3, 1:27)
