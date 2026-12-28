@@ -7,7 +7,7 @@ tags: [coach-tirta, training, month-plan]
 ---
 # Usulan Februari 2027
 
-**Belum di-ok Matt, belum masuk kalender.** Angka final nunggu rekap 1 Feb.
+**Bentuk minggunya di-ok Matt 28 Des.** Belum masuk kalender: jam finalnya nunggu rekap 1 Feb.
 
 ## Bentuk minggu
 Dari bentuk yang dinilai 8. Senin libur, gym sore habis kerja, dobel di Selasa dan Kamis.
@@ -52,7 +52,7 @@ Kenapa jangan full marathon: jaraknya sekitar 6-9 minggu sebelum Bintan. Persiap
 
 ## Butuh keputusan
 - [ ] Batas lari santai naik dari 150 ke 155. Matt masih bisa ngobrol sampai sekitar 160, tapi baru satu tes dan dari ingatan.
-- [ ] Bentuk minggu di atas.
+- [x] Bentuk minggu di atas (28 Des).
 - [ ] Long run 17-31 Jan ikut diturunin.
 
 Sumber tanggal: bintan.org (2026: 3-4 Okt, 2027 belum ada) · bcamultisport / IG Belitung (2026: 25-26 Apr) · situs lari menaksir Maybank Agustus 2027.
