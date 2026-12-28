@@ -32,6 +32,7 @@ Why this shape: CTL flat ~23 since mid-Nov, last week only 3.3 of 5.9 h done, Ma
 | 22–27 Dec | 3.7 | ~2.0 | Done: Tue uphill run, Thu BIK-E (indoor). Skipped: Wed SWM-B (short sleep). Not recorded: STR-A, STR-C, Outpace. Extra: Thu evening run 5.0 km, avg HR 182 (hard, not planned). ★ core 1 of 3 |
 
 ## Log
+- 2026-12-28: 31 Des dan 1 Jan dikosongin (Matt, tahun baru). Renang + gym 31 Des jadi catatan, gak diganti. Matt mau long run minimal 10 km; usulan coach 3 Jan 7 km, 17 Jan 8,5, 24 Jan 10 km. Belum diputusin, kalender 3 Jan masih 5,6 km.
 - 2026-12-28: week 1 logged. If Outpace 27 Dec was not run, the 6.8 km cap for 3 Jan breaks the +10% rule (longest run since 4 Dec is 5.1 km → ~5.6 km). Plan not changed, see [[notes-for-rework]].
 - 2026-12-23: SWM-B skipped, tired from short sleep (main sleep 5h28). Dropped, not moved.
 - 2026-12-22: Tue run done: uphill treadmill 36 min, 4.0 km, avg HR 152 (cap 150, 90% of time <161), +202 m, strides done. Gym skipped. Moves this week: STR-A → Thu 24 after BIK-E; SWM-B Wed 23 evening (no morning swim); STR-C → Sat 26 midday/evening (Matt can train on 26 after all). Strength still 2× this week.
