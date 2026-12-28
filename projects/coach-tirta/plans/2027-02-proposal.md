@@ -36,8 +36,8 @@ Total 355 menit, sekitar 5,9 jam. Yang dilindungi kalau minggunya berantakan: Sa
 - Latihan berat maksimal 2 per minggu (Matt, 28 Des): satu direncanain, satu cadangan kalau Outpace kebablasan.
 - Kualitas pertama buat lari, karena lari yang paling jauh dari jarak lomba (5,6 dari 10 km dalam 5 minggu).
 
-## Long run kalau 3 Jan 5,6 km
-17 Jan 6,2 · 24 Jan 6,8 · 31 Jan 6,8 · 7 Feb 7,5 · 14 Feb 8,2 · 21 Feb 9,0 · 28 Feb 9,0 km. Kalender Januari masih angka lama buat 17-31 Jan.
+## Long run (di-ok Matt 28 Des sampai 24 Jan)
+3 Jan 7 · 17 Jan 8,5 · 24 Jan 10 · 31 Jan maks 8,2 km (ringan). Februari 10 km ke atas: usulan 10 · 11 · 12 · 10 km.
 
 ## Musim 2027
 | Kapan | Lomba | Peran |
@@ -53,6 +53,6 @@ Kenapa jangan full marathon: jaraknya sekitar 6-9 minggu sebelum Bintan. Persiap
 ## Butuh keputusan
 - [ ] Batas lari santai naik dari 150 ke 155. Matt masih bisa ngobrol sampai sekitar 160, tapi baru satu tes dan dari ingatan.
 - [x] Bentuk minggu di atas (28 Des).
-- [ ] Long run 17-31 Jan ikut diturunin.
+- [x] Long run Januari (28 Des).
 
 Sumber tanggal: bintan.org (2026: 3-4 Okt, 2027 belum ada) · bcamultisport / IG Belitung (2026: 25-26 Apr) · situs lari menaksir Maybank Agustus 2027.
