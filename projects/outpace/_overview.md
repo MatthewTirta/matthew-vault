@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-01
+updated: 2026-12-28
 claude_project: OUTPACE-APPAREL
 tags: [project, outpace]
 ---
@@ -50,6 +50,7 @@ tags: [project, outpace]
 - FURTHR artifacts: lihat [[furthr]]
 
 ## Log
+- 2026-12-28: Matt konfirmasi tagline "Outpace Yourself" buat semua materi Outpace, termasuk website baru. Tagline lama "Run First, Coffee After" nggak dipakai lagi. Lihat [[website]].
 - 2026-12-01: full export dari Claude Project OUTPACE-APPAREL. Member count: project instructions masih tulis 600+, yang berlaku 850+ (Strava).
 - 2026-11-24: riset kelas merek PDKI (41 + 25 dulu). Tarif umum Rp2,8 jt/kelas sejak 1 Agu 2026; tarif UMK belum dikonfirmasi. Belum daftar.
 - 2026-10-20: 2 pembeli jersey telat dapet slot Pre-Race Party (udah penuh 50). Matt pilih full refund. Pelajaran: announcement harus nyebut kapasitas.
