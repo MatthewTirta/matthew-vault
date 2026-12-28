@@ -1,6 +1,6 @@
 // Semua angka yang boleh diganti ada di sini. Aturan ikut guardrails v1.3 dan bible v1.2.
 globalThis.CFG = {
-  easyRun: 150, easyBike: 145,        // batas HR santai
+  easyRun: 155, easyBike: 145,        // batas HR santai
   sleepRed: 300, sleepShort: 360,     // menit: <5 jam, atau <6 jam dua malam beruntun
   sleepMonth: 390,                    // rata-rata 6,5 jam buat naik bulan depan
   hardMax: 2,                         // latihan berat per minggu (Matt, 28 Des 2026)

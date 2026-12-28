@@ -12,7 +12,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 
 ## Current status
 - **A-races:** Belitung Olympic, Apr 2027 (A1) and Oct 2027. Not registered yet.
-- **Docs:** bible v1.2 (21 Dec, monthly system) · guardrails v1.3 · profile v1.2 · research M1–M9 (M9 = SWAP + monthly progression, 21 Dec).
+- **Docs:** bible v1.3 (28 Dec, monthly system; no knee rules) · guardrails v1.3 · profile v1.2 · research M1–M9 (M9 = SWAP + monthly progression, 21 Dec).
 - **Now:** [[plans/2026-12-22-block-january]], 22 Dec – 31 Jan, 45 events in Intervals. 100 km ride Sat 9 Jan, CSS Thu 14 Jan, run TT Tue 19 Jan.
 - **Data (28 Dec):** CTL ~22 (flat since mid-Nov); weeks 23 Nov → 27 Dec = 3.2 / 4.8 / 6.6 / 3.3 / ~2.0 h (deload week, 3.7 h planned). No strength recorded since 15 Dec, no swim since 16 Dec. Main sleep 21–28 Dec avg ~7.7 h.
 - **Rework:** feedback, conflicts and open questions are in [[notes-for-rework]].
@@ -65,6 +65,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Training facts and gear: [[areas/training]]
 
 ## Log
+- 2026-12-28: bible v1.3 (Matt): all knee rules removed, easy run cap 155 (was 150). January events and the new dashboard use 155. Guardrails G2 and the copy in the Claude Project are not changed yet.
 - 2026-12-28: new dashboard built on live connectors, on trial: [[dashboard-coach]]. Matt: Bintan Triathlon is the A goal, Belitung target sub 3:20/3:15, G1 hard cap 2/week, has an indoor trainer. February proposal: [[plans/2027-02-proposal]]. 3 Jan long run lowered to 5.6 km (was 6.8).
 - 2026-12-28: rework started. Taste test sent: [Tes selera Coach Tirta](https://claude.ai/artifact/CWxcyhyn4wmfY2QQ8jBPa6), waiting for answers. Baseline to replace: [[dashboard-vercel]] (Matt, 28 Dec).
 - 2026-12-28: re-export from the Claude Project. New: [[notes-for-rework]], [[dashboard-vercel]]. Week 22–27 Dec logged (~2.0 of 3.7 h; Wed swim, both strength sessions and Outpace not done or not recorded; unplanned hard run 24 Dec, avg HR 182). Fixed: RUN-VT1 was "not done", but it ran 9 Dec with no result reported. "Triathlon only" → "triathlon-based". Closed: dashboard sync v2 (done 13 Dec), vault block in instructions, public dashboard (private since 13 Dec). Bible, guardrails and M9 match the project; no numbers changed.

@@ -31,4 +31,5 @@ tags: [dashboard, training, coach-tirta]
 - Belum dicoba di HP Matt.
 
 ## Log
+- 2026-12-28: batas lari santai jadi 155 (was 150).
 - 2026-12-28: dibuat dari [[dashboard-philosophy]]. Hitungan dicek ke data asli, layar dites ukuran HP dan laptop pakai data asli yang disalin.

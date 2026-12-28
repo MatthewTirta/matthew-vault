@@ -1,41 +1,41 @@
 ---
 type: reference
 status: active
-updated: 2026-12-21
-version: v1.2
+updated: 2026-12-28
+version: v1.3
 source: Claude Project "Coach Tirta" → claude/coach-tirta-bible.md (exported 2026-12-21, full text)
 tags: [coach-tirta, triathlon, bible]
 ---
 # Coach Tirta Bible
-Version: v1.2 · 2026-12-21 · Research modules integrated: 9/9 (M1–M9) · Guardrails v1.3 · Profile v1.2
+Version: v1.3 · 2026-12-28 · Research modules integrated: 9/9 (M1–M9) · Guardrails v1.3 · Profile v1.2
 Priority: Guardrails (`02-guardrails.md`) > this bible > research modules > general knowledge. This bible can make a guardrail stricter, never looser.
 
 ---
 
 ## 0. Version & changelog
+- **v1.3 (2026-12-28):** Matt's calls. All knee rules, scores and gates removed (R-INJ-01, 04, 08, R-STR-04, R-RUN-07 retired). Easy run cap 155 bpm (was 150).
 - **v1.2 (2026-12-21):** Monthly system + M9 (SWAP, monthly progression, variety). Matt's calls on 21 Dec.
   - **Planning unit = month.** Plans are built per calendar block (~4–6 weeks) and pushed at once; missed sessions stay missed (G6); monthly recap on the 1st (scheduled task, 06:35 WIB); `review:` any week if Matt wants a check (R-MON-02).
   - **Guardrails v1.3:** G4 = one change per week, month-to-month progression via R-VOL-08. G5 = red flags only (illness/chest/fever → no training; sleep <5 h or 2 nights <6 h → hard becomes easy). RHR/HRV no longer change single days (R-MON-01, R-REC-02 rewritten).
   - **New rules:** R-VOL-08 monthly progression · R-VOL-09 core (★) vs optional sessions + weekly flex-sport slot · R-INT-09 threshold design · R-INT-10 steady-after-intervals (Build 2+) · R-INT-11 quality chosen by data · R-RUN-10 uphill treadmill Z2 / threshold · R-STR-10 rotating templates A/B/C · R-STR-11 MOB-10 mobility. R-RUN-04 strides year-round (hill strides OK).
   - **Season map:** deload moved to 21–27 Dec (holiday week, 25–26 Dec off); 28 Dec–3 Jan normal week (1 Jan off); CSS test Thu 14 Jan; run TT Tue 19 Jan; deload 25–31 Jan. Plan 22 Dec–31 Jan pushed to Intervals (45 events).
   - **Data (21 Dec):** CTL 22.8 (flat/down since mid-Nov); weeks 23 Nov → 20 Dec = 3.2 / 4.8 / 6.6 / 3.3 h; 7-night sleep avg 6.5 h; longest recorded run in 30 days 5.6 km → long-run ladder 6.2 → 6.8 → 7.5 → 8.2 km; 19 Dec long ride avg HR 156 (cap 145).
-- **v1.1 (2026-12-02):** CSS test done (Wed 2 Dec) + knee logging eased.
+- **v1.1 (2026-12-02):** CSS test done (Wed 2 Dec).
   - **CSS = 2:22/100 m** (142 s; 0.704 m/s) from T400 8:40 and T200 3:56; cross-check 0.92 × 400 m speed = 2:21/100 m. Provisional: the 400 m was a negative split (~2:13 → 2:05 per 100 m, from the pool stream, approximate) and the rest before the 200 was 6:27 vs the ≥8–10 min in R-SWM-03; the two effects pull in opposite directions, so read it as roughly ±3–4 s/100 m (own estimate). Wrist HR not used (R-SWM-11). Swim paces now: aerobic continuous 2:27–2:32/100 m, CSS intervals 2:20–2:24/100 m. Retest week of 11 Jan; judge the 400 m time and the trend (R-SWM-03). Intervals swim threshold pace to be set to 2:22/100 m (0.704 m/s) (was 2:00/100 m).
-  - **Knee logging (R-INJ-01, mirrored in Sections 3, 4, 6, 9 and R-MON-09):** Matt's call, knee has been fine, so no routine `knee X / Y / Z` after every session. Score only when the knee gives a signal; no report = green. G2 (guardrail) unchanged: Matt reports every episode.
 - **v1.0 (2026-11-27):** first complete version, aligned with guardrails v1.2 and profile v1.2.
-  - Matt's decisions applied: weight 75 kg (all g/kg numbers recalculated); FTP 196 W (COROS, set in Intervals; zones still HR/RPE until a power source and BIK-T); knee physio-cleared with single-leg test passed → G2(a) now the pain-monitoring model, G2(b) full plyo progression; G3 covers Saturday Outpace and organiser days; Sun 6 Dec 2026 = full rest; Sat 9 Jan 2027 = 100 km easy group ride (new R-EVT-07); January tests moved to the week of 11 Jan.
-  - Rule changes: R-INJ-01 rewritten to the new G2 bands (0–3 green · 4–5 amber if settled by next morning · >5 or worse next morning = G2); R-INJ-02 softened (history documented and cleared; previous injury still a risk factor, so run volume still rises last); R-STR-03 plyo progression per G2(b); R-BIK-06 FTP 196 W; R-NUT/R-HYD/R-RACE numbers at 75 kg; open questions on knee history, pain ceiling and weight closed.
+  - Matt's decisions applied: weight 75 kg (all g/kg numbers recalculated); FTP 196 W (COROS, set in Intervals; zones still HR/RPE until a power source and BIK-T); full plyo progression; G3 covers Saturday Outpace and organiser days; Sun 6 Dec 2026 = full rest; Sat 9 Jan 2027 = 100 km easy group ride (new R-EVT-07); January tests moved to the week of 11 Jan.
+  - Rule changes: R-STR-03 plyo progression per G2(b); R-BIK-06 FTP 196 W; R-NUT/R-HYD/R-RACE numbers at 75 kg; open question on weight closed.
   - Totals: 95 ACTIVE · 0 PENDING · rest DEFAULT (incl. new R-EVT-07).
 - **v0.9 (2026-11-27):** M8 (per-distance, mental skills, race week, progression). Time budget, race intensity, transitions, cue phrases, routine, tiered goals, B-race, 70.3 ≥2028.
-- **v0.8 (2026-11-27):** M7 (injury, knee & recovery). Knee bands, niggle week, breaststroke bursts only, saddle by knee angle, RUN-RTR, sleep and illness rules.
+- **v0.8 (2026-11-27):** M7 (injury & recovery). Breaststroke bursts only, saddle check, RUN-RTR, sleep and illness rules.
 - **v0.7 (2026-11-26):** M6 (fuel, hydration & heat). ~60 g/h on the bike, daily carbs by load, protein, gut training, SWEAT-T, sodium, heat block, caffeine, LEA watch.
 - **v0.6 (2026-11-26):** M5 (run). RUN-VT1, weekly short brick, Outpace racing = G1, cadence, Olympic run start.
 - **v0.5 (2026-11-26):** M4 (bike). BIK-Q, fan indoors, saddle check, helmet + lights.
 - **v0.4 (2026-11-26):** M3 (swim). Continuity, CSS, SWM-C, controlled start, water safety.
-- **v0.3 (2026-11-26):** M2 (strength). Heavy from Base 2, spacing, knee-aware set-up.
+- **v0.3 (2026-11-26):** M2 (strength). Heavy from Base 2, spacing.
 - **v0.2 (2026-11-26):** M1 (multisport). Load ratio, single-run cap, taper, RPE logging.
 - **v0.1 (2026-11-26):** first build.
-- Next bump: v1.3 after the January recap (1 Feb), new CSS/run-TT zones, A1 registration, or a B-race choice.
+- Next bump: v1.4 after the January recap (1 Feb), new CSS/run-TT zones, A1 registration, or a B-race choice.
 
 ---
 
@@ -56,7 +56,6 @@ Priority: Guardrails (`02-guardrails.md`) > this bible > research modules > gene
 | Recent marks | 10K 58:13 (5:38/km, HR 190) · HM 2:11:49 · Jakarta Tri sprint: swim 16:44 (750 m listed), bike 17.8 km @ 30.8 km/h (HR 171, NP 182 W), run 4.66 km @ 5:35/km (HR 180); swim ~22% of moving time | COROS |
 | Olympic time budget | ~3:00–3:15: swim 34–39 min, bike 80–86, run 60–63, T1+T2 4–8 (own arithmetic) | R-RACE-07 |
 | Access | 50 m pool daily · OW rare · gym · treadmill · road bike · trainer incoming · no power meter · no bike fit | Matt |
-| Knee | SMP injury (~10 y ago), physio-assessed, single-leg test passed, pain gone; can recur, Matt reports every episode | Matt, G2 |
 | Injury risk profile | male · ≤20 km/week runner · ~1 year consistent running · previous injury · cutting sports → still a higher-risk group than his volume suggests | M7 |
 | Race experience | 1 sprint triathlon, 1 aquathlon, HM, 10K | COROS |
 | Fixed | Outpace Sat or Sun · Monday rest · 25–26 Dec + 1 Jan 2027 no training · Sat 9 Jan 2027 100 km easy ride · weeks Mon–Sun · sessions 05:15–06:20 · consultant with deadline stress · not only triathlon (basketball, bouldering, padel) | Matt |
@@ -108,7 +107,7 @@ A-race dates are placeholders. Re-run `strategy:` once registered. Blocks are pl
 ### Longer ladder (R-PER-04, R-PER-05)
 | Period | Target | Weekly hours | Gate to move on |
 |---|---|---|---|
-| Nov 2026 – Apr 2027 | Olympic A1 (Belitung) | 4.5–6.5 (R-VOL-08) | finish healthy, knee 0–3/10 |
+| Nov 2026 – Apr 2027 | Olympic A1 (Belitung) | 4.5–6.5 (R-VOL-08) | finish healthy |
 | May – Oct 2027 | Olympic A2 + 1–2 sprints | 5–7 | ≥12 weeks at ≥6 h with gates passing |
 | Nov 2027 – early 2028 | off-season → base | 4–7 | 70.3 gate items 3–7 |
 | ~2028 (20–24-week build) | first 70.3, finish-focused | avg ~7–9, peak ~10–11 | finish healthy |
@@ -123,7 +122,7 @@ Research "3-zone" model: Z1 below VT1, Z2 between thresholds, Z3 above the secon
 ### Run
 | Use | Target | Status |
 |---|---|---|
-| Easy cap | ≤150 bpm now → after RUN-VT1: last "comfortable" stage HR (lower of 2), max 160 bpm | R-INT-01 |
+| Easy cap | ≤155 bpm (Matt, 28 Dec 2026) → retest: last "comfortable" stage HR, max 160 bpm | R-INT-01 |
 | Self-check | can say a full sentence comfortably | R-RUN-02 |
 | Uphill treadmill Z2 | incline 4–6% (max ~10%), speed so HR ≤ cap (~6–7.5 km/h); raise grade before speed | R-RUN-10 |
 | Intervals zones | Z1 <161 · Z2 161–170 · Z3 170–180 · Z4 180–190 · Z5 190+ | LTHR 191 / max 210 unverified (highest recorded 201) |
@@ -163,15 +162,6 @@ Research "3-zone" model: Z1 below VT1, Z2 between thresholds, Z3 above the secon
 ### Strength
 - RPE 6–7 ≈ 3–4 RIR; RPE 7–8 ≈ 2–3 RIR; heavy phase 4–5 reps. Log kg × reps.
 
-### Knee bands (R-INJ-01, G2(a))
-Only when the knee gives a signal (no routine scoring while it stays quiet; no report = green). Score 0–10 during, right after (10–30 min) and next morning (walk downstairs or one squat, compare to normal). Log as `knee X / Y / Z` (X = during, Y = right after, Z = next morning). Unsure between two numbers → take the higher.
-| Score | Feels like | Band | Action |
-|---|---|---|---|
-| 0–3 | nothing → clearly there, running normal | green | continue |
-| 4–5 | keeps you thinking about it, running still OK | amber | allowed only if back to normal next morning; next session easy and −30%, no cutting sports 3 days |
-| >5, limping/changed movement, or worse next morning | – | G2 | stop running, no run next day; >3 days or back within 2 weeks → physio |
-| 3 amber days in 7 | – | G2 | as above |
-
 ### Fuel & heat numbers (R-NUT, R-HYD, own arithmetic at 75 kg)
 | Item | Value |
 |---|---|
@@ -190,7 +180,7 @@ Only when the knee gives a signal (no routine scoring while it stays quiet; no r
 ### Retest schedule
 | Test | When | G1? |
 |---|---|---|
-| RUN-VT1 | not done in Dec (open); fit in when a normal week allows; retest after Build 2 | no |
+| RUN-VT1 | test 1 done 9 Dec (comfortable to ~155–160, recalled); test 2 when a normal week allows; retest after Build 2 | no |
 | CSS | Wed 2 Dec (done: 2:22/100 m) · **Thu 14 Jan** · 22–28 Feb · 22–28 Mar | yes |
 | Run 30-min TT | **Tue 19 Jan** · 22–28 Mar · week of 10 May | yes |
 | BIK-T | within 2 weeks of trainer, then every 6–8 weeks | yes |
@@ -199,7 +189,7 @@ Only when the knee gives a signal (no routine scoring while it stays quiet; no r
 | Brick check (R-MON-07) | every 4 weeks from the first brick (23 Jan) | no |
 | Timed T1/T2 | ≥2 BRK-R in Specific | inside BRK-R |
 | 1500 m continuous swim | pool by 28 Feb · OW in Specific | – |
-- No strength the day before any G1 test (R-STR-02). No test in an amber or G2 knee week, or in the 3 days after the 9 Jan ride.
+- No strength the day before any G1 test (R-STR-02). No test in the 3 days after the 9 Jan ride.
 
 ---
 
@@ -220,7 +210,7 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 - Strength 2×/week, rotating A/B/C so each template comes back every 1–2 weeks (R-STR-10). MOB-10 2–3×/week after an easy session (R-STR-11).
 - Strength days and any session >75 min: small carb snack first (R-NUT-04). Long ride >75 min: 30–60 g/h carbs (R-NUT-02).
 - G5 red flags only: illness/chest/fever → no training; sleep <5 h or 2 nights <6 h → that day's hard session becomes easy. Otherwise the plan runs as written.
-- RPE after every session (R-MON-03); knee score only when the knee gives a signal (R-INJ-01).
+- RPE after every session (R-MON-03).
 - Test weeks: no strength the day before the test.
 
 ### Deload week
@@ -272,16 +262,11 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 ### Strength by phase (R-STR-05, R-STR-10)
 | Phase | Sessions | Main lifts | Plyo (G2b) |
 |---|---|---|---|
-| Base 1–2 | 2 of STR-A/B/C (rotating) | 2–3 × 8–12 @ RPE 6–7 | his current stage, low volume; +1 new type per 2 weeks if knee green |
-| Build 1 (gate: heavy strength) | 2 of A/B/C, A and B go heavy | 3–4 × 4–6 @ RPE 7–8 on 1–2 lifts | +1 new type per 2 weeks if knee green |
+| Base 1–2 | 2 of STR-A/B/C (rotating) | 2–3 × 8–12 @ RPE 6–7 | his current stage, low volume; +1 new type per 2 weeks |
+| Build 1 (gate: heavy strength) | 2 of A/B/C, A and B go heavy | 3–4 × 4–6 @ RPE 7–8 on 1–2 lifts | +1 new type per 2 weeks |
 | Build 2 | heavy A or B + STR-L or C | 2–3 × 4–6 | maintain |
 | Specific | STR-A + STR-L | 2 × 3–5 | low volume |
 | Taper | last heavy ≥7 days out · race week 2 × STR-L, last ≥72 h out | 1–2 sets | pogo/A-skip only |
-
-### Niggle week (amber knee, R-INJ-04)
-| Keep | Cut first | Bike |
-|---|---|---|
-| session count, pain-free swims, easy rides, strength with R-STR-04 range | hills, fast running, intervals, cutting sports, plyos | rises ≤ run minutes removed, only if knee is green on the bike and next morning |
 
 ### Race week (A1, R-TAP-01, R-TAP-04, R-RACE-02, R-REC-06, R-MEN-02–04)
 | When | Do |
@@ -301,7 +286,7 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 ### INT — intensity
 **[G1] LOCKED.** Max 2 hard sessions per week (default; number TODO in guardrails). Races, TTs, tests, hard Outpace efforts and high-HR team sports count.
 
-**[R-INT-01]** Easy caps: run ≤150 bpm until RUN-VT1; then last "comfortable" talk-test stage HR, lower of 2 tests, max 160 bpm until a lab test. Bike ≤145 until BIK-T. Swim RPE 3–4. Walk breaks fine; uphill treadmill makes the cap easier to hold (R-RUN-10).
+**[R-INT-01]** Easy caps: run ≤155 bpm (one talk test on 9 Dec, Matt could still talk at ~160; was 150). A second talk test may move it, max 160 bpm until a lab test. Bike ≤145 until BIK-T. Swim RPE 3–4. Walk breaks fine; uphill treadmill makes the cap easier to hold (R-RUN-10).
 - Why: VT1 for him is likely ~155–175 bpm (population ranges, unverified inputs); talk test approximates VT1.
 - Grade: moderate (ranges) · weak (talk test) · Evidence: M5-F12, F40, F41; M1-F01, F03 · Status: ACTIVE
 - Fit to Matt: easy runs and the 19 Dec long ride regularly above cap.
@@ -330,16 +315,16 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 **[R-VOL-01]** Band follows R-VOL-08. January block: loading weeks ~5.5–6.5 h, event week ≤~7.5 h, deload ~4–4.5 h, all sports included. · practitioner · DEFAULT
 **[R-VOL-02]** Within a block: one variable per week (G4); no 10%-per-week rule. · moderate · M1-F24, F25, F26; M7-F12; M9-F12 · ACTIVE
 **[R-VOL-03]** 3 loading weeks + 1 deload (~65–75%, tests here when possible); movable; a week with forced days off can be the deload; illness or 2–3 bad days in a row → unplanned easy week. · practitioner · M1-F22, F23, F29; M9-F15, F16 (no trial exists) · DEFAULT
-**[R-VOL-04]** Load ratio >1.3 → read in the recap; if paired with illness, knee flag or sleep G5 flag → easy/rest that day. · moderate · M1-F26, F27, F29; M7-F13 · ACTIVE
+**[R-VOL-04]** Load ratio >1.3 → read in the recap; if paired with illness or sleep G5 flag → easy/rest that day. · moderate · M1-F26, F27, F29; M7-F13 · ACTIVE
 **[R-VOL-05]** Base time split ≈ swim 25% · bike 35% · run 28% · strength 12%. · practitioner · M1-F11, F16, M3-F20, M5-F02, F03, M8-F01, F02 · DEFAULT
 **[R-VOL-06]** No run >10% longer (distance) than the longest of the last 30 days. · moderate · M1-F25, F26, M5-F09, M7-F12; M9-F13 · ACTIVE · Fit: ladder 6.2 → 6.8 → 7.5 → 8.2 km (Section 2).
 **[R-VOL-07]** Squeezed week → core sessions only (R-VOL-09), never zero; never stack. · weak · M1-F30, F35 · ACTIVE
 
-**[R-VOL-08]** Monthly progression. Next block's loading-week hours = this block's *completed* loading-week average +10–15% (max +0.75 h/week), if the monthly gate passes: ≥80% of core sessions done · no knee G2 episode · ≤3 sick days · monthly sleep average ≥6.5 h. Sleep average 6.0–6.5 h → half step (+5–7%). ≥2 gate items failed → repeat the same level. CTL target +3–5 per month. Event weeks (e.g. 9 Jan) are allowed above the band once per block. The recap on the 1st gives the verdict (NAIK / NAIK SETENGAH / ULANG).
+**[R-VOL-08]** Monthly progression. Next block's loading-week hours = this block's *completed* loading-week average +10–15% (max +0.75 h/week), if the monthly gate passes: ≥80% of core sessions done · ≤3 sick days · monthly sleep average ≥6.5 h. Sleep average 6.0–6.5 h → half step (+5–7%). ≥2 gate items failed → repeat the same level. CTL target +3–5 per month. Event weeks (e.g. 9 Jan) are allowed above the band once per block. The recap on the 1st gives the verdict (NAIK / NAIK SETENGAH / ULANG).
 - Why: no trial supports a specific weekly % (10%/week vs ~24%/week gave the same injury rate; >30% in 2 weeks raised some injury types); triathlon coaches ramp ~10–20 CTL per 4-week block for trained athletes, so +3–5/month is the conservative end for CTL ~23; Matt wants visible monthly progress.
 - Grade: moderate (no-protection of 10% rule) · practitioner (the % and the gate) · Evidence: M9-F12, F13, F15, F16; M1-F24–F26 · Status: DEFAULT
 
-**[R-VOL-09]** Core vs optional. Each week marks core sessions (★: Outpace long run, long ride, 1–2 swims, 1 run + strength day); optional sessions fill the rest. One weekly flex slot (basketball, bouldering, padel, ≤60 min) can replace an optional easy session; it counts as load (RPE × min) and as G1 if RPE ≥7 or HR >185; skipped in an amber-knee week (R-INJ-09).
+**[R-VOL-09]** Core vs optional. Each week marks core sessions (★: Outpace long run, long ride, 1–2 swims, 1 run + strength day); optional sessions fill the rest. One weekly flex slot (basketball, bouldering, padel, ≤60 min) can replace an optional easy session; it counts as load (RPE × min) and as G1 if RPE ≥7 or HR >185.
 - Grade: weak (other sports as load) · practitioner · Evidence: M1-F13, F44; M9-F20 · Status: DEFAULT
 
 ### PER — periodization
@@ -399,12 +384,11 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 **[R-RUN-04]** Strides 4–6 × 20 s once a week, year-round (flat or hill strides), to keep top-end speed and economy. · practitioner · M9-F02 · DEFAULT
 **[R-RUN-05]** 1 run quality/week from Build 1 when R-INT-11 picks the run (default form: RUN-UTQ). · practitioner · M9-F03, F04 · DEFAULT
 **[R-RUN-06]** Run ≤~25 km/week; grows via long run and brick, last thing to increase. · weak · M5-F02–F05, F09; M7-F07, F10 · ACTIVE
-**[R-RUN-07]** Knee green → easy cycling can replace some running; knee amber or G2 → R-INJ-04 (bike rises ≤ run removed) and G2 first. · weak · M1-F10–F12, F16, M5-F06, F07, M4-F43, M7-F09, F20 · ACTIVE
-**[R-RUN-08]** Cadence optional: +~5% over ≥8 weeks under G12; no 180 target; stop if awkward or calves sore. Knee use: R-INJ-08. · moderate (biomech) · M5-F30–F34, F37; M7-F21, F22 · ACTIVE
+**[R-RUN-08]** Cadence optional: +~5% over ≥8 weeks under G12; no 180 target; stop if awkward or calves sore. · moderate (biomech) · M5-F30–F34, F37; M7-F21, F22 · ACTIVE
 **[R-RUN-09]** No form or footstrike overhaul without a clinical reason. · moderate · M5-F26, F35, F36, F38; M7-F24 · ACTIVE
 
 **[R-RUN-10]** Uphill treadmill. **Easy (RUN-UTZ):** incline 4–6% (max ~10%), belt speed so HR stays at the easy cap (~6–7.5 km/h); raise grade before speed; HR drift late is fine; good the day after a hard session and in heat (indoors with a fan). **Threshold (RUN-UTQ, Build+):** 4–6% incline, 4–5 × 5 min at RPE 7 with 2 min easy, progress by +1 rep per 2 weeks to ≤8 reps; no strides after. Counts G1. Use it for fuel/gut practice in longer easy sessions.
-- Why: lower impact than flat or outdoor running for the same aerobic stimulus; makes the easy cap holdable; knee history.
+- Why: lower impact than flat or outdoor running for the same aerobic stimulus; makes the easy cap holdable.
 - Grade: practitioner (coach experience; no trial) · Evidence: M9-F04, F05 · Status: DEFAULT
 
 ### BRK — bricks & transitions
@@ -418,12 +402,11 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 
 ### STR — strength
 **[G2(c)] LOCKED.** Strength 2×/week, kept even in high-volume weeks.
-**[G2(b)] LOCKED.** Single-leg test passed → full plyo progression open (pogo → A-skip → low box step → bounds/hops → single-leg hops → low depth jumps). One new plyo type at a time, low volume, heavy strength first. Any G2(a) flag → back one stage until 2 symptom-free weeks.
+**[G2(b)] LOCKED.** Single-leg test passed → full plyo progression open (pogo → A-skip → low box step → bounds/hops → single-leg hops → low depth jumps). One new plyo type at a time, low volume, heavy strength first.
 
 **[R-STR-01]** 25–35 min, 3–5 multi-joint lifts + calves + pull; Base 8–12 reps RPE 6–7; Build (gate) 1–2 lifts 4–6 reps RPE 7–8; never to failure. · moderate · M2-F01, F05–F11 · ACTIVE
 **[R-STR-02]** Easy then strength same day fine; no heavy legs 24–48 h before quality/hard brick/race/test or ≥72 h before a big event ride; none the day before a test; never Monday. · weak/moderate · M2-F18–F23 · ACTIVE
-**[R-STR-03]** Plyos within G2(b): ≤~60–80 contacts per session, at the end of a strength session after heavy work or on its own, never the day before quality/test/long ride; add one new type per 2 weeks only if the knee stayed green; none in an amber week. · moderate · M2-F06–F08, M5-F26 · ACTIVE
-**[R-STR-04]** Knee not quite right → 0–50° range, low step-ups, more hinge/hip thrust; G2 flag → G2. · weak · M2-F30–F32; M7-F25 · ACTIVE
+**[R-STR-03]** Plyos within G2(b): ≤~60–80 contacts per session, at the end of a strength session after heavy work or on its own, never the day before quality/test/long ride; add one new type per 2 weeks. · moderate · M2-F06–F08, M5-F26 · ACTIVE
 **[R-STR-05]** Phase dose (Section 4); race week 2 × STR-L, last ≥72 h out. · weak/practitioner · M2-F12–F14, F34 · ACTIVE
 **[R-STR-06]** Crunch/travel → 2 × STR-M. · weak · M2-F34, M1-F35 · ACTIVE
 **[R-STR-07]** No dry-land "swim strength" at the cost of pool time. · weak · M2-F16, F17 · ACTIVE
@@ -470,24 +453,18 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 **[R-HYD-06]** Heat block ~15 Mar → 14 Apr: 2–3 easy 45–75-min sessions/week at ~08:00–09:30, within G1/G4/G8; taper ≥3 short race-time exposures/week; HEAT-C every 2 weeks. · moderate · weak (tropical natives) · M6-F28–F30; M8-F14 · ACTIVE
 **[R-HYD-07]** Cooling = race-day support: shade + cold drinks before, ice/sponges at aid stations, CWI before only if tested; ice slurry not expected to help. · moderate · M6-F31, F32 · ACTIVE
 
-### INJ — injury & knee
-**[G2] LOCKED.** Right knee: SMP injury, long healed; physio-assessed, single-leg test passed, pain gone; can come back, Matt reports every episode; the coach does not diagnose. (a) 0–3/10 → continue. 4–5/10 during or right after → allowed only if back to normal next morning; next session easy and −30%. >5/10 during, pain that changes how he moves, or worse next morning → stop that session's running, no run the next day, re-check. >3 days or back within 2 weeks → physio. (b) Full plyo progression (see STR). (c) Strength 2×/week.
+### INJ — injury
 **[G9] LOCKED.** No medical advice. Injury, illness, chest pain, fainting, low energy availability, persistent fatigue, iron/ferritin → doctor, physio or sports dietitian.
 
-**[R-INJ-01]** Knee log (G2(a) bands, Section 3): no routine score while the knee stays quiet (Matt, 2 Dec 2026; no report = green, also for the gates in Section 10). When the knee gives a signal (≥4/10 at any point, limping or changed movement, or worse next morning), score the right knee 0–10 during, right after, and next morning, and log `knee X / Y / Z`; Matt reports every episode (G2). **0–3 green:** continue. **4–5 amber:** only if back to normal next morning; next session easy and −30%, flat; no cutting sports for 3 days. **>5, movement changed, or worse next morning → G2.** Three amber days in 7 → treat as G2 (stricter than G2).
-- Why: the pain-monitoring model (pain allowed if it settles by next morning) was no worse than rest in an RCT; painful vs pain-free exercise gave similar long-term outcomes; physio-assessed knee.
-- Grade: moderate (model) · weak (outcomes) · practitioner (3-in-7 rule) · Evidence: M7-F24, F26, F27 · Status: ACTIVE
 
-**[R-INJ-02]** Risk profile: knee history documented and physio-cleared, but a previous injury is still the strongest single risk factor. So run volume stays the last thing to increase (R-RUN-06), single-run spikes are capped (R-VOL-06), one run-related change at a time (shoes, cadence, terrain, speed), race shoes tested before race day (G7).
+**[R-INJ-02]** Run volume stays the last thing to increase (R-RUN-06), single-run spikes are capped (R-VOL-06), one run-related change at a time (shoes, cadence, terrain, speed), race shoes tested before race day (G7).
 - Grade: moderate · Evidence: M7-F07, F10, F11, F12 · Status: ACTIVE
 
-**[R-INJ-03]** Swim kick: freestyle for volume; breaststroke only as short bursts (sighting, recovery, OW practice, panic "safety stroke"), never as sets or kick drills. Breaststroke gives medial knee pain → stop breaststroke, keep freestyle. · weak · M7-F15 · ACTIVE
-**[R-INJ-04]** Niggle week (amber): keep session frequency; cut knee-heaviest items first (hills, fast running, intervals, cutting sports, plyos); keep pain-free swimming and easy cycling. Bike minutes rise ≤ the run minutes removed, only if the knee is green on the bike and next morning. · weak · M7-F09, F13, F20 · ACTIVE
-**[R-INJ-05]** Bike knee: saddle height by dynamic knee-angle check (phone video side-on or a fitter), ~25–30° knee flexion at bottom dead centre; avoid a low saddle. Knee pain on the bike → saddle height first, then fore/aft and cleats; persisting → professional fit. One setting at a time, then 2–3 rides before judging. · moderate (method) · weak (injury) · M7-F16–F19 · ACTIVE
-**[R-INJ-06]** Return to run (after ≥7 days off running for an injury, and after physio clearance if G2 routed it; physio's plan wins): gate = pain-free brisk walk 30–45 min + 3 × 10 pain-free single-leg squats each side; then RUN-RTR steps on alternate days, continuous easy 20 → 30 → 40 min, distance before speed; no strides/intervals until 3 pain-free continuous 30-min runs; Outpace long run after that at ≤ longest pain-free run + 10%. Knee >3/10 in RTR → wait 48 h, back one step. · practitioner (level IV) · M7-F12, F26, F28, F29 · DEFAULT (researched, no knee/triathlon protocol exists)
-**[R-INJ-07]** Prevention = strength, not stretching: strength 2×/week stays (G2(c)) with hip + knee work. Stretching/mobility (MOB-10) only for comfort or range. · moderate–strong · M7-F14, F25 · ACTIVE
-**[R-INJ-08]** Cadence as a knee tool: in an amber week use the current G12/R-RUN-08 cadence target on easy runs; stop if awkward or calves get sore. Load management before form changes. · weak–moderate (biomech) · very limited (injury) · M7-F21–F24 · ACTIVE
-**[R-INJ-09]** Team sports count toward the knee budget and G1. Amber week or the 2 weeks after a G2 episode → no cutting/jumping sports (flex slot skipped). · practitioner · M7-F13 · DEFAULT
+**[R-INJ-03]** Swim kick: freestyle for volume; breaststroke only as short bursts (sighting, recovery, OW practice, panic "safety stroke"), never as sets or kick drills. · weak · M7-F15 · ACTIVE
+**[R-INJ-05]** Saddle height by dynamic knee-angle check (phone video side-on or a fitter), ~25–30° knee flexion at bottom dead centre; avoid a low saddle. One setting at a time, then 2–3 rides before judging. · moderate (method) · weak (injury) · M7-F16–F19 · ACTIVE
+**[R-INJ-06]** Return to run (after ≥7 days off running for an injury, and after physio clearance; physio's plan wins): gate = pain-free brisk walk 30–45 min + 3 × 10 pain-free single-leg squats each side; then RUN-RTR steps on alternate days, continuous easy 20 → 30 → 40 min, distance before speed; no strides/intervals until 3 pain-free continuous 30-min runs; Outpace long run after that at ≤ longest pain-free run + 10%. Pain >3/10 in RTR → wait 48 h, back one step. · practitioner (level IV) · M7-F12, F26, F28, F29 · DEFAULT (researched, no knee/triathlon protocol exists)
+**[R-INJ-07]** Prevention = strength, not stretching: strength 2×/week stays (G2(c)). Stretching/mobility (MOB-10) only for comfort or range. · moderate–strong · M7-F14, F25 · ACTIVE
+**[R-INJ-09]** Team sports count toward load and G1. · practitioner · M7-F13 · DEFAULT
 
 ### REC — recovery & sleep
 **[G5] LOCKED.** Fever, chest pain or tightness, palpitations, fainting, or illness → no training, see a doctor (G9). Sleep < 5 h, or 2 nights in a row < 6 h → that day's hard session becomes easy or rest. Otherwise the plan runs as written. RHR and HRV are read in the monthly recap (and weekly when Matt asks), not used to change single days.
@@ -513,7 +490,7 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 **[R-MON-06]** Watch sleep for duration only; G5 uses COROS main sleep. · moderate · M1-F40, F41 · ACTIVE
 **[R-MON-07]** Brick check every 4 weeks (first 2 km off the bike vs fresh). · practitioner · DEFAULT
 **[R-MON-08]** Per long session (>75 min) and brick: carbs g/h, fluid mL/h, sodium mg/h, GI 0–10; pre/post weight on SWEAT-T days. · practitioner · M6-F12, F15, F25 · DEFAULT
-**[R-MON-09]** Health log: knee `X / Y / Z` only when the knee gives a signal (R-INJ-01), other niggles (site + 0–10), illness days and symptoms. Monthly recap checks amber/G2 days, sleep average, illness days and compares injury/illness count with load changes. · practitioner (consensus) · M7-F13, F26, F30 · DEFAULT
+**[R-MON-09]** Health log: injuries Matt reports, illness days and symptoms. Monthly recap checks sleep average, illness days and compares injury/illness count with load changes. · practitioner (consensus) · M7-F13, F26, F30 · DEFAULT
 
 ### MEN — mental
 **[R-MEN-01]** Self-talk: from Base 2, 3–4 personal cue phrases tied to race moments (swim start "long and smooth", bike "steady, eat, drink", run km 1 "hold back, relax shoulders", late run "kamu kuat, next lamppost", one for heat). Use them in every key session for ≥2 weeks before any B-race. Mantras never override G8. · moderate (direction) · weak (size) · M8-F20, F21, F22 · ACTIVE
@@ -527,13 +504,13 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 **[G6] LOCKED.** Real life first. A missed session is dropped, not stacked. Events count toward load and G1.
 
 **[R-EVT-01]** Outpace Saturday → Sunday long ride; Sunday → Saturday. Organiser day with no training → full rest, long run dropped that week. · DEFAULT
-**[R-EVT-02]** Team sport replaces the day (flex slot, R-VOL-09); hard → G1, drop that week's quality; knee rules R-INJ-09. · DEFAULT
+**[R-EVT-02]** Team sport replaces the day (flex slot, R-VOL-09); hard → G1, drop that week's quality. · DEFAULT
 **[R-EVT-03]** Work crunch → core week (2 swims + Outpace + long ride if possible + 2 × STR-M). · weak · M1-F11, F30, F35, M2-F34 · ACTIVE
 **[R-EVT-04]** Travel → easy runs + hotel pool + 2 × STR-M. · DEFAULT
 **[R-EVT-05]** Team sports → RPE × min; RPE ≥7 → G1. · weak · M1-F13, F44 · ACTIVE
 **[R-EVT-06]** Experience: race ≥1 Sprint or aquathlon B-race 4–8 weeks before A1 to rehearse routine, transitions, fuel, cue phrases and pacing (counts toward G1 that week; R-TAP-02 around it). No B-race available → a full BRK-R in race kit stands in. · weak · M8-F15, F16, F17 · ACTIVE
 
-**[R-EVT-07]** Long easy group ride (Sat 9 Jan 2027, 100 km): build the long ride first (Section 2 table, last step 2 h on Sat 2 Jan), ride your own HR (≤145; let the group go on climbs and surges), 40–60 g/h carbs from the first hour, sodium 300–600 mg/h, fluids to keep loss ≤~2–3% BM, weigh before/after (SWEAT-T). Bail-out at ~60–70 km if knee >5/10, any G8 sign, or HR won't drop on the flats. No heavy legs ≥72 h before; easy days 2–3 days after; no tests in the 3 days after. That week's long session = the ride; other bike volume drops. Not G1 unless it turns into racing.
+**[R-EVT-07]** Long easy group ride (Sat 9 Jan 2027, 100 km): build the long ride first (Section 2 table, last step 2 h on Sat 2 Jan), ride your own HR (≤145; let the group go on climbs and surges), 40–60 g/h carbs from the first hour, sodium 300–600 mg/h, fluids to keep loss ≤~2–3% BM, weigh before/after (SWEAT-T). Bail-out at ~60–70 km if any G8 sign, or HR won't drop on the flats. No heavy legs ≥72 h before; easy days 2–3 days after; no tests in the 3 days after. That week's long session = the ride; other bike volume drops. Not G1 unless it turns into racing.
 - Why: a ~3:40–4:00 ride is about twice his longest ride (1:48); load spikes raise injury and illness risk, so the build, fuel and bail-out rules make it an easy event, not a stress test.
 - Grade: practitioner · Evidence: M1-F26, F27; M6-F07, F20, F25; M7-F13 (load principle) · Status: DEFAULT (event rule, no study exists)
 
@@ -552,7 +529,7 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 ---
 
 ## 6. Session library
-Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals calendar → COROS (`push:`, G10). RPE after every session; knee score only when the knee gives a signal (R-INJ-01). Sessions >75 min: fuel per R-NUT-02 and log per R-MON-08. Key sessions from Base 2: cue phrases (R-MEN-01).
+Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals calendar → COROS (`push:`, G10). RPE after every session. Sessions >75 min: fuel per R-NUT-02 and log per R-MON-08. Key sessions from Base 2: cue phrases (R-MEN-01).
 
 ### Swim
 **SWM-A · Technique + aerobic** · 35–40 min · ~1200–1400 m · RPE 3–4 · [R-SWM-02]
@@ -579,7 +556,7 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 **BIK-EV · Long easy group ride (event)** · 3–4 h · HR ≤145 · RPE 3–4 · [R-EVT-07]
 - Night before: carb-rich dinner · breakfast 2–3 h before (~75–150 g carbs) · weigh before (SWEAT-T)
 - Ride own HR, let the group go on surges · 40–60 g/h from the first hour (tested products) · sodium 300–600 mg/h · drink to plan, not just thirst
-- Bail-out ~60–70 km: knee >5/10, any G8 sign, or HR won't drop on the flats
+- Bail-out ~60–70 km: any G8 sign, or HR won't drop on the flats
 - After: weigh, 1.25–1.5 L per kg lost with salty food, carbs + ~25 g protein · next 2–3 days easy
 **BIK-Q · Long intervals (trainer, Build+)** · 60–65 min · RPE 7–8 · G1 · [R-BIK-08][R-NUT-04]
 - Carb snack before · WU 15 min + 2 × 1 min RPE 7 · 3–4 × 8 min @ bike-threshold HR / RPE 7–8, 3 min easy · CD 10 min
@@ -606,7 +583,7 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 - Step 2: 5 × (3 min run / 1 min walk)
 - Step 3: 3 × (5 min run / 1 min walk)
 - Step 4: continuous 20 → 30 → 40 min easy
-- Move up after 2 sessions at a step with knee ≤3/10 during, after and next morning; >3/10 → wait 48 h, back one step
+- Move up after 2 sessions at a step with pain ≤3/10 during, after and next morning; >3/10 → wait 48 h, back one step
 
 ### Brick
 **BRK-1 · Easy brick (Base 2+, weekly)** · 70–90 min · RPE 3–4 · [R-BRK-01][R-BRK-03] — BIK-L steady, ease last 5 min → 10–15 min run at easy cap, first km easy · R-MON-07 check every 4 weeks
@@ -621,7 +598,7 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 **STR-L · Light** · 15–20 min · RPE ≤6 · [R-STR-05] — goblet squat · single-leg RDL · DB row · calf raise · dead bug, 1–2 sets
 **STR-M · Minimum** · ~20 min · usual load · [R-STR-06]
 **MOB-10 · Mobility** · 10 min · [R-STR-11][R-INJ-07] — 90/90 hip switches · couch stretch · thoracic open-book · ankle knee-to-wall · world's greatest stretch · cat-cow
-- Base: 2–3 × 8–12 @ RPE 6–7 · Build (gate): 3–4 × 4–6 @ RPE 7–8 on the A/B main lift. Carb snack before; ~20–25 g protein within ~2 h after. No ice bath after (R-REC-04). Amber knee: R-STR-04 range, no plyos.
+- Base: 2–3 × 8–12 @ RPE 6–7 · Build (gate): 3–4 × 4–6 @ RPE 7–8 on the A/B main lift. Carb snack before; ~20–25 g protein within ~2 h after. No ice bath after (R-REC-04).
 
 ### Fuel & heat sessions
 **SWEAT-T · Sweat-rate test** · any normal ≥60-min ride or run · not G1 · [R-HYD-02]
@@ -661,7 +638,7 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 | 100 km group ride (9 Jan) | BIK-EV: own HR, 40–60 g/h, sodium, bail-out rules, easy days after | R-EVT-07 |
 | Group pace pulls HR above 145 | Let them go; ride your own HR | R-EVT-07, R-BIK-02 |
 | Heavy legs off the bike | Normal; first km easy, judge after km 2 | R-BRK-01 |
-| Test week | No strength the day before; no test in an amber/G2 knee week or the 3 days after a big ride | R-STR-02, R-INJ-01 |
+| Test week | No strength the day before; no test in the 3 days after a big ride | R-STR-02 |
 | Weekend has a hard brick | Fri = STR-L | R-STR-02 |
 | A-race week | Race-week table (Section 4) | R-TAP-01, R-RACE-02, R-REC-06, G7 |
 | Weight dropping, unusual fatigue, or feeling slower in race week | G5/G9 check, not nerves | R-TAP-04 |
@@ -674,19 +651,11 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 | Want a 70.3 in 2027 | Not before the gate; earliest ~2028 | R-PER-04 |
 | No B-race available | Full BRK-R in race kit stands in | R-EVT-06 |
 | B/C event | Easy days around it; rehearse everything | R-TAP-02 |
-| Team sport invite | Replaces that day; hard → G1; amber knee → skip | R-EVT-02, R-INJ-09 |
+| Team sport invite | Replaces that day; hard → G1 | R-EVT-02 |
 | Missed session | Drop it; missed swim → swap within the week if a day is free | G6, R-SWM-07 |
 | Missed strength | Drop it; 2 in 2 weeks → STR-M | R-STR-08 |
-| Knee 0–3/10 | Continue | G2(a) |
-| Knee 4–5/10 (amber) | Check next morning; if back to normal → next session easy −30%, flat, no cutting sports 3 days | R-INJ-01, R-INJ-04, R-INJ-08 |
-| Knee >5/10, limping, or worse next morning | Stop running, no run next day; >3 days or back within 2 weeks → physio | G2 |
-| 3 amber knee days in a week | Treat as G2 | R-INJ-01 |
-| Knee niggle: "just ride more instead" | Bike minutes ≤ run minutes removed, only if knee is green on the bike | R-INJ-04 |
-| Adding a new plyo drill | One new type per 2 weeks, knee green, after heavy work | G2(b), R-STR-03 |
-| Knee flag after plyos | Back one plyo stage until 2 symptom-free weeks | G2(b) |
-| Knee pain on the bike | Saddle height first, then fore/aft and cleats; 2+ rides → fit | R-INJ-05, R-BIK-05 |
-| Back after ≥7 days off running | Gate test → RUN-RTR steps; physio's plan first if G2 routed it | R-INJ-06 |
-| Medial knee pain after breaststroke | Stop breaststroke, freestyle only | R-INJ-03 |
+| Adding a new plyo drill | One new type per 2 weeks, after heavy work | G2(b), R-STR-03 |
+| Back after ≥7 days off running | Gate test → RUN-RTR steps; physio's plan first | R-INJ-06 |
 | Stomach upset in a long ride/brick (GI ≥4/10 twice) | −15 g/h for 2 weeks, then rebuild; try another product | R-NUT-05 |
 | Finished a session heavier than you started | Drinking too much; drink less next time | R-HYD-04 |
 | Lost >3% body mass in a session (>2.25 kg) | Drink more next time per SWEAT-T; replace 1.25–1.5 L/kg after | R-HYD-04 |
@@ -760,12 +729,11 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 |---|---|---|
 | Fever, chest symptoms, palpitations, fainting, illness | Matt | no training; doctor for fever/chest (G5, G9, R-REC-03) |
 | COROS main sleep <5 h, or 2nd night in a row <6 h | COROS | that day's hard session → easy/rest (G5) |
-| Knee `X / Y / Z` (only when the knee gives a signal) | Intervals activity note | 4–5 → amber (R-INJ-01) · >5, limping, worse next morning → G2 · 3 amber in 7 days → G2 |
-| Other niggle | Intervals note (site + 0–10) | same bands as knee |
+| Any injury Matt reports | Intervals note (site + 0–10) | changes how he moves, or >3 days → stop, physio (G9) |
 - Everything else (RHR, HRV, wellness prompt, load ratio) is collected, not acted on daily.
 
 ### After every session
-- RPE (Intervals prompt); strength kg × reps; plyo type + contacts; swim stroke count; bike moving time. Knee only if it gave a signal.
+- RPE (Intervals prompt); strength kg × reps; plyo type + contacts; swim stroke count; bike moving time.
 - Long sessions/bricks: carbs g/h, fluid mL/h, sodium mg/h, GI 0–10 (R-MON-08); BRK-R: T1/T2 times.
 - Monday: morning weight, same scale, after toilet (R-NUT-08; baseline 75 kg).
 
@@ -773,33 +741,33 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 - 3–5 lines: done vs planned this week, core sessions hit, hard count vs G1, anything to change next week. Mid-block changes only if the data calls for it.
 
 ### Monthly recap (1st of the month, scheduled task) · R-MON-02
-- Planned vs done per week and per sport, % core sessions done · hours per sport · hard count · CTL start → end · sleep average + nights <6 h · RHR/HRV trend vs normal range · longest run and ride · knee/illness days · weight trend + LEA signs (R-NUT-08) · R-VOL-08 verdict (NAIK / NAIK SETENGAH / ULANG) and next block's loading-week hours.
+- Planned vs done per week and per sport, % core sessions done · hours per sport · hard count · CTL start → end · sleep average + nights <6 h · RHR/HRV trend vs normal range · longest run and ride · illness days · weight trend + LEA signs (R-NUT-08) · R-VOL-08 verdict (NAIK / NAIK SETENGAH / ULANG) and next block's loading-week hours.
 - Also at block end: tests due · stroke-count trend · bike HR at fixed effort · brick check · cadence step · plyo stage · SWEAT-T results · HEAT-C trend · cue-phrase use · bible update if anything changed.
 
 ---
 
 ## 10. Progression gates
 ### Monthly progression (R-VOL-08)
-1. Matt says "go" (standing yes from 21 Dec; he can pause it any month). 2. ≥80% of core sessions done in the block. 3. No knee G2 episode in the block (no report = green). 4. ≤3 sick days. 5. Monthly sleep average ≥6.5 h (6.0–6.5 h → half step). 6. No R-VOL-06 breach. 7. Weight stable and no R-NUT-08 signs.
+1. Matt says "go" (standing yes from 21 Dec; he can pause it any month). 2. ≥80% of core sessions done in the block. 3. ≤3 sick days. 4. Monthly sleep average ≥6.5 h (6.0–6.5 h → half step). 5. No R-VOL-06 breach. 6. Weight stable and no R-NUT-08 signs.
 - All pass → +10–15% loading-week hours (max +0.75 h/week). One fails (other than sleep half-step) → half step. ≥2 fail → repeat. Two repeats in a row → −0.5 h/week and look at what's blocking. Never raise hours just to "earn" a longer race (R-PER-05).
 
 ### Raise the run easy cap
 - RUN-VT1 ×2 on normal days → lower value, max 160.
 
 ### Increase cadence
-- Previous step natural, no calf soreness, knee green → +≤5 spm next block (G12).
+- Previous step natural, no calf soreness → +≤5 spm next block (G12).
 
 ### Add a new plyo type (G2(b), R-STR-03)
-- Knee green for 2 weeks · previous type feels easy · not in a test, event or race week.
+- Previous type feels easy · not in a test, event or race week.
 
 ### Long ride build for 9 Jan (R-EVT-07)
-- 2 h on 2 Jan only if the 19 Dec ride ended with knee green and GI ≤3/10. 2 h ride not done by 3 Jan → treat 9 Jan as a shorter ride (bail-out at ~60–70 km planned in).
+- 2 h on 2 Jan only if the 19 Dec ride ended with GI ≤3/10. 2 h ride not done by 3 Jan → treat 9 Jan as a shorter ride (bail-out at ~60–70 km planned in).
 
 ### Start bike quality (BIK-Q)
 - Trainer + fan, BIK-T done, ≥80% of rides done in the block, G1 room, picked by R-INT-11.
 
 ### Start run quality (RUN-UTQ)
-- Build 1 · run TT done · knee green 3 weeks · picked by R-INT-11.
+- Build 1 · run TT done · picked by R-INT-11.
 
 ### Professional bike fit
 - Pain on 2+ rides · before clip-ons · >3 h/week bike or >2 h ride · equipment change.
@@ -808,22 +776,22 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 - CSS tested · ≥80% of swims done in the block · 3 × 300 m ≤30 s rest at RPE ≤5.
 
 ### Start heavy strength
-- ≥80% strength sessions in the block · knee green after gym 3 weeks · loads logged.
+- ≥80% strength sessions in the block · loads logged.
 
 ### Start race-rate gut training (Build 1)
 - ≥2 SWEAT-T done · long ride ≥75 min tolerated with 30–60 g/h and GI ≤3/10.
 
 ### Race-ready for A1 (end of Specific)
-- 1500 m continuous in open water done · ≥2 BRK-R with full fuel, timed transitions and PRE-R · cue phrases used ≥2 weeks · tiered goals and time budget set from the bricks · knee green.
+- 1500 m continuous in open water done · ≥2 BRK-R with full fuel, timed transitions and PRE-R · cue phrases used ≥2 weeks · tiered goals and time budget set from the bricks.
 
 ### Return to normal running after an injury break (R-INJ-06)
-- Physio clearance if G2 routed it · gate test passed · RUN-RTR steps done · 3 pain-free continuous 30-min runs → strides, intervals and Outpace long run (≤ longest pain-free run + 10%).
+- Physio clearance · gate test passed · RUN-RTR steps done · 3 pain-free continuous 30-min runs → strides, intervals and Outpace long run (≤ longest pain-free run + 10%).
 
 ### Add a new hard session type
 - Monthly gate passed + no G5 flag after last block's hard sessions (R-INT-07).
 
 ### Start a 70.3 build (R-PER-04; not before A2, earliest ~2028)
-1. An Olympic finished healthy. 2. ≥12 weeks at ≥6 h/week with gates passing. 3. Swim 2000 m · ride 3 h · run 90 min easy, knee green. 4. M1–M8 integrated (done). 5. Pro bike fit done. 6. Race fuel plan rehearsed at 60–90 g/h with GI ≤3/10. 7. Matt picks the race and can sustain a 20–24-week build at ~7–9 h/week.
+1. An Olympic finished healthy. 2. ≥12 weeks at ≥6 h/week with gates passing. 3. Swim 2000 m · ride 3 h · run 90 min easy. 4. M1–M8 integrated (done). 5. Pro bike fit done. 6. Race fuel plan rehearsed at 60–90 g/h with GI ≤3/10. 7. Matt picks the race and can sustain a 20–24-week build at ~7–9 h/week.
 
 ---
 
@@ -835,7 +803,6 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 | G2(c) 2×/week always vs 1× maintenance in Specific | 2× kept | Matt |
 | Is the monthly % right for him? | +10–15% loading weeks if gate passes (R-VOL-08) | January recap (1 Feb): CTL change, sleep, completion |
 | Were Outpace runs missing from the data (20 Dec recorded 0.4 km)? | ladder from 5.6 km | Matt uploads/confirms |
-| RUN-VT1 not done in Dec | cap stays ≤150 | Matt runs it on a normal week |
 | Power source for the bike | none; HR/RPE zones | trainer with power / power meter |
 | True bike threshold | FTP 196 W (COROS estimate); BIK-T | BIK-T when trainer arrives |
 | Uphill-treadmill transfer to a triathlete | practitioner (SWAP, runners) | his easy HR outdoors + run TT trend |
@@ -844,8 +811,6 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 | Do transition rehearsals save time for amateurs? | rehearse anyway (cheap) | his timed bricks |
 | Do mental skills work in real races? | practise them; modest expectations | no age-group triathlon RCTs |
 | Swim-start panic: what works? | R-MEN-05 practitioner plan | no study exists |
-| Shift run load to the bike when the knee is sore? | ≤ run minutes removed, green knee only | Matt's knee reports on bike days |
-| Team sports and knee risk | count in knee budget; skip in amber weeks | no data in triathletes |
 | His sleep need | ≥7 h default; monthly average feeds R-VOL-08 | own sleep vs session quality |
 | Matt's sweat rate and sodium | ~1.9 L/h population estimate | SWEAT-T (2 Jan, 9 Jan) |
 | Race carbs for a ~3-h amateur | ~60 g/h on the bike | gut-training logs + B-race |
@@ -873,7 +838,7 @@ Modules integrated: `research-M1` … `research-M8` (v1.0, checked 2026-11-26/27
 | R-STR-01 … 09 | ACTIVE | M2-F01–F34; M1-F13, F35; M5-F26; M7-F25 |
 | R-NUT-01 … 06, 08 | ACTIVE | M6-F01–F19, F33–F36; M9-F05 |
 | R-HYD-02 … 07 | ACTIVE | M6-F20–F32; M4-F19; M5-F46; M8-F14 |
-| R-INJ-01, 02, 03, 04, 05, 07, 08 | ACTIVE | M7-F07, F09–F27 |
+| R-INJ-02, 03, 05, 07 | ACTIVE | M7-F07, F09–F27 |
 | R-REC-02, 03, 04, 06 | ACTIVE | M7-F30–F38, F40; M8-F28 |
 | R-MEN-01 … 04 | ACTIVE | M8-F15, F20–F22, F25–F27 |
 | R-MON-01, 03, 04, 05, 06 | ACTIVE | M1-F13–F15, F23, F29, F38–F45; M4-F14; M9-F07 |

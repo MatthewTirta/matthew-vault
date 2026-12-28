@@ -51,7 +51,7 @@ Total 355 menit, sekitar 5,9 jam. Yang dilindungi kalau minggunya berantakan: Sa
 Kenapa jangan full marathon: jaraknya sekitar 6-9 minggu sebelum Bintan. Persiapan dan pemulihannya makan jatah latihan target utama.
 
 ## Butuh keputusan
-- [ ] Batas lari santai naik dari 150 ke 155. Matt masih bisa ngobrol sampai sekitar 160, tapi baru satu tes dan dari ingatan.
+- [x] Batas lari santai naik dari 150 ke 155 (28 Des).
 - [x] Bentuk minggu di atas (28 Des).
 - [x] Long run Januari (28 Des).
 
