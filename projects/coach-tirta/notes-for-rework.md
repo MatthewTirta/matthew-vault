@@ -81,8 +81,7 @@ Angka di [[coach-tirta-bible]] dan [[guardrails]] nggak disentuh.
 9. **Berat** di Intervals 76 kg, profile dan bible 75 kg.
 10. **CTL 27 Des** naik dengan load 28, padahal nggak ada aktivitas. 28 itu persis load rencana Outpace, jadi kemungkinan Intervals ngitung sesi yang direncanain. Jangan dipakai mentah di rekap 1 Jan.
 
-11. **Jogja 1–5 Jan vs kalender** (ketemu 28 Des, dari dokumen trip Matt 26 Nov). Ride 2 jam Sab 2 Jan nggak bisa jalan karena Matt di Jogja, padahal itu satu-satunya latihan sebelum 100 km. Sel 5 Jan masih ada lari + STR-A, Rab 6 Jan renang + STR-C padahal kereta malam baru sampai 06:19.
-12. **Durasi 100 km.** Kalender nulis 225 menit (26,7 km/jam). Kecepatan ride Desember 22–26 km/jam, jadi lebih realistis di atas 4 jam.
+11. **Durasi 100 km.** Kalender nulis 225 menit (26,7 km/jam). Kecepatan ride Desember 22–26 km/jam, jadi lebih realistis di atas 4 jam.
 
 ## Pertanyaan yang belum kejawab
 Semua pertanyaan di bawah udah masuk [Tes selera Coach Tirta](https://claude.ai/artifact/CWxcyhyn4wmfY2QQ8jBPa6) (jawaban di koleksi `answers`), nunggu Matt.
