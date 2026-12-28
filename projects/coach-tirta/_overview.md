@@ -40,7 +40,6 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - [ ] Pick a B-race (sprint/aquathlon 4–8 weeks before A1).
 - [ ] Record the trainer type.
 - [ ] Replace bible and guardrails in the Claude Project "Coach Tirta" with v1.4 (old copies still there).
-- [ ] January gym sessions in Intervals still use the old STR lists (no calves in STR-B/C). Needs Matt's ok.
 - [ ] February calendar after the 1 Feb recap.
 - [ ] Set Intervals swim threshold pace to 2:22/100 m (0.704 m/s); it is still 2:00/100 m.
 - [ ] G1 number still TODO in guardrails.
@@ -67,6 +66,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Training facts and gear: [[areas/training]]
 
 ## Log
+- 2026-12-28: 9 January-block gym sessions in Intervals rewritten to the v1.4 menus (Matt's ok). Same days and count. 29 Dec = 20-min STR-B, 6 Jan STR-C → STR-D, 26 Jan STR-C → STR-A (block 1 = A + B). Dashboard tidied.
 - 2026-12-28: bible v1.4 written after Matt's "Ok semua" on 15 changes: four week sizes, 12 km hold to Belitung, 35-min hard runs, 45-min bike sets, calves in every leg session, 50 m swim drills, Belitung budget 3:12–3:23 (was 3:00–3:15), draft rule per race. Guardrails and calendar untouched. February proposal: Sunday slot 70–95 min (was 45).
 - 2026-12-28: bible v1.3 (Matt): all knee rules removed, easy run cap 155 (was 150). January events and the new dashboard use 155. Guardrails v1.4: right-knee part of G2 removed too; monthly recap prompt no longer checks it. The copies in the Claude Project are still the old versions.
 - 2026-12-28: new dashboard built on live connectors, on trial: [[dashboard-coach]]. Matt: Bintan Triathlon is the A goal, Belitung target sub 3:20/3:15, G1 hard cap 2/week, has an indoor trainer. February proposal: [[plans/2027-02-proposal]]. 3 Jan long run lowered to 5.6 km (was 6.8).

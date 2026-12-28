@@ -14,6 +14,7 @@ globalThis.CFG = {
     ['Lari 10 km', '56:18', '10,3 km kencang 22 Nov', '62-65'],
     ['Transisi 2x', '6:00', 'tebakan, belum pernah dites', '5-8'],
   ],
+  total: ['2:56', '3:12-3:23'], // jumlah kolom di atas
   road: [
     ['2027-01-09', '100 km sepeda', 'Syaratnya: ride 2 jam di HR maksimal 145 dan perut aman. Kalau belum, pulang di km 60 sampai 70.'],
     ['2027-01-14', 'Tes renang', '400 m lalu 200 m. Yang dikalahin: 2:22 per 100 m.'],
