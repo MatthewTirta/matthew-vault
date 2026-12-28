@@ -690,7 +690,7 @@ Pemanasan 10 menit sebelum yang berat. Santai = HR ≤155 dan masih bisa ngobrol
 
 **RUN-OP · Long run Outpace** · 65–95 menit · HR ≤155 · [G3][R-RUN-03][R-VOL-06] — 10 menit pertama sengaja pelan, jarak ikut tangga Section 2, jadi balapan = berat. Waktu mepet: 45 menit lebih baik dari batal.
 **RUN-VT1 · Tes ngobrol** · ~45 menit · [R-INT-01] — 10 menit santai, lalu tahap 4 menit dari ~140 bpm naik ~5 bpm; ngomong ~30 kata di 30 detik terakhir; stop di "gak nyaman" pertama; catat HR tahap nyaman terakhir. Batas 155 baru naik kalau tes lari 30 menit juga setuju, maks 160.
-**RUN-CHK · Tes kemajuan bulanan** · 35 menit · [R-MON-10] — 10 menit santai, 20 menit tahan HR 150–155, 5 santai. Rute, jam, dan sepatu sama. Catat jarak 20 menitnya. Bukan sesi berat.
+**RUN-CHK · Tes kemajuan bulanan** · 35 menit · [R-MON-10] — 10 menit santai, 20 menit tahan HR 150–155, 5 santai. Rute atau treadmill (1%, kipas), jam, dan sepatu sama. Catat jarak 20 menitnya. Bukan sesi berat.
 **RUN-RTR · Balik lari habis cedera (sesudah gate R-INJ-06)** · 20–40 menit, selang sehari · RPE 2–3 · [R-INJ-06]
 - 1: 6–8x (1 lari / 1 jalan) → 2: 5x (3/1) → 3: 3x (5/1) → 4: nyambung 20 → 30 → 40 menit. Naik sesudah 2 sesi dengan nyeri ≤3/10; >3/10 → tunggu 48 jam, mundur satu langkah.
 

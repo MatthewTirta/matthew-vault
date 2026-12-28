@@ -32,6 +32,7 @@ Why this shape: CTL flat ~23 since mid-Nov, last week only 3.3 of 5.9 h done, Ma
 | 22–27 Dec | 3.7 | ~2.0 | Done: Tue uphill run, Thu BIK-E (indoor). Skipped: Wed SWM-B (short sleep). Not recorded: STR-A, STR-C, Outpace. Extra: Thu evening run 5.0 km, avg HR 182 (hard, not planned). ★ core 1 of 3 |
 
 ## Log
+- 2026-12-28: Sel 26 Jan jadi RUN-CHK, tes 20 menit di HR 150-155, treadmill 1%, 35 menit (ok Matt; was uphill Z2 + strides, 35 menit). Gym hari itu tetap.
 - 2026-12-28: menu gym diganti ke bible v1.4 (ok Matt), hari dan jumlah sesi tetap. 29 Des STR-B versi 20 menit · 5 Jan STR-A 2 set · 6 Jan STR-D (was STR-C badan atas) · 12 Jan STR-B · 15 Jan STR-A · 20 Jan STR-A · 22 Jan STR-B · 26 Jan STR-A 2 set (was STR-C) · 29 Jan STR-L.
 - 2026-12-28: 31 Des dan 1 Jan dikosongin (Matt, tahun baru). Renang + gym 31 Des jadi catatan, gak diganti. Long run diputusin Matt: 3 Jan 7 km, 17 Jan 8,5, 24 Jan 10 km (was 5,6 / 7,5 / 8,2). Lebih cepat dari R-VOL-06 (+10%), sengaja, karena Matt lari 10,3 km pada 22 Nov. 31 Jan tetap maks 8,2 km (minggu ringan).
 - 2026-12-28: week 1 logged. If Outpace 27 Dec was not run, the 6.8 km cap for 3 Jan breaks the +10% rule (longest run since 4 Dec is 5.1 km → ~5.6 km). Plan not changed, see [[notes-for-rework]].

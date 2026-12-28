@@ -36,7 +36,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Chat replies: explain rule codes in plain language, not bare G/R codes (2 Dec).
 
 ## Open items
-- [ ] Calendar follow-ups from bible v1.5, each needs Matt's ok: RUN-CHK in the deload week (25–31 Jan), heavier first lift after 4 logged gym sessions and 9 Jan.
+- [ ] Calendar follow-ups from bible v1.5, each needs Matt's ok: heavier first lift after 4 logged gym sessions and 9 Jan.
 - [ ] Pick a place for ≥5 supervised sea swims from March (decide by end of February).
 - [ ] Note the current tyre model.
 - [ ] Register Belitung A1.
