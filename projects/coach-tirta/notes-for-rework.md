@@ -113,6 +113,13 @@ Usulan Claude, belum disetujui Matt.
 - Gym jadi 1 sesi penuh + 1 sesi 20 menit sampai konsisten lagi.
 - Rekap bulanan ngitung % sesi ★, bukan total jam aja.
 
+## Jawaban Matt dari tes selera (28 Des, belum selesai diisi)
+- Outpace 27 Des: nggak lari. Batas long run 3 Jan: "terserah" (usulan 5,6 km).
+- Syarat 100 km: setuju semua.
+- Pernyataan soal sakit lutut mau dibuang dari bible, dan nggak jadi patokan. Belum diedit, nunggu daftar barisnya di-ok.
+- Renang boleh ditulis ulang semua: **selesai 28 Des**, 10 sesi (30 Des – 29 Jan) sekarang kebaca step-nya di Intervals. Sesi ke-11 (23 Des) udah lewat.
+
 ## Log
+- 2026-12-28: patokan dashboard = app Vercel ([[dashboard-vercel]]). Tes selera disesuaikan.
 - 2026-12-28: tes selera dibuat (9 mendesak, 8 tebakan, 8 dashboard, 4 bentuk minggu, 18 sisanya). Belum dijawab. Kalender dan aturan belum diubah.
 - 2026-12-28: dibuat dari export project.

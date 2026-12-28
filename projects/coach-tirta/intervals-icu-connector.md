@@ -36,6 +36,8 @@ Cooldown
 - Strength: only name + notes reach COROS, no exercise list. Build STR templates once in the COROS app.
 - Run and gym on the same day = two events.
 
+- Swim ditulis ulang 28 Des: durasi otomatisnya jauh kependekan, jadi set `moving_time` lagi di panggilan terpisah **sesudah** ganti deskripsi. Kalau digabung, ketimpa.
+
 ## Credentials
 - Not stored in the vault.
 
