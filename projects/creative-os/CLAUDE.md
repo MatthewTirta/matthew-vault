@@ -1,7 +1,7 @@
 ---
 type: guide
 status: active
-updated: 2026-12-23
+updated: 2026-12-28
 tags: [creative-os, claude-code, render]
 ---
 # CREATIVE OS: render brief for Claude Code
@@ -15,7 +15,7 @@ Precedence when things disagree: Matt's current brief > `brand-bible.md` (vault)
 ## 1. Start of every job
 1. `git pull` in the vault first (Matt works on 2 PCs).
 2. Read the brief Matt pasted. Format is at the bottom (section 12). He only writes what differs from the defaults here, so everything else = these defaults.
-3. Read only what the job needs: `brand-bible.md` section 14A for a TRI-OUT episode, sections 3 to 8 for a one-off. `qa-checklist.md` at the end. `export-specs.md` only if something below is unclear.
+3. **Read `design-philosophy.md` first, every job.** It is Matt's taste, and its default recipe applies when he only says "design video". Then read only what the job needs: `brand-bible.md` section 14A for a TRI-OUT episode, sections 3 to 8 for a one-off. `qa-checklist.md` at the end. `export-specs.md` only if something below is unclear.
    **If the brief says `Style: <name>`** (or describes a vibe such as "aura", "JJ", "crazy"), read `styles/00-index.md` and that one style file before planning.
 4. If the Brand Bible is empty or DRAFT on a point the edit depends on: propose 2 options and ask. Never decide taste alone.
 5. Check the weekday of every date with a script (`python -c "import datetime;print(datetime.date(2026,12,8).strftime('%A'))"`). Never guess it. TRI-OUT: 1 to 6 Dec 2026 = Week 0, Week 1 started Tue 8 Dec 2026.
@@ -46,16 +46,20 @@ Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet**
 - Photos: 4:5 1080x1350 or 9:16 1080x1920, JPEG q92, sRGB, metadata stripped (no GPS), one grade per carousel.
 - Say plainly when something cannot be done (file too big, no speech, footage missing).
 
-## 5. Style defaults (Matt's own corrections in Editor 1, not yet in the Brand Bible)
+## 5. Style defaults (Editor 1 corrections + taste test 2026-12-28)
 - **The style rules in this file win over any skill's defaults** (zooms, punch-ins, caption looks, transitions, grades, loudness). Turn those off or set them to the values here.
 - Text: TikTok Sans Medium, small, lowercase, white, centred, tight shadow only. No blur, no dark band behind text.
-- No zooms, no slow-mo, no speed ramps, no timelapse. Real-time cuts, on the beat. **Exception:** a style pack named in the brief may use the effects written in its own file (`styles/`), nothing more. No style named = this section applies in full.
-- No voice-over unless unscripted: his real voice from the clips beats a recorded script.
-- SFX with restraint. Every video ends on OUTPACE YOURSELF.
-- Palette "Mono + yellow": Base #0B0B0B, Ink #FFFFFF, Accent #FFD23F, Highlight #E63B2E, Neutral #9A9A9A. Grade: house "muted film", night / subuh / race drama in high-contrast B&W (but see section 9).
+- Base = real-time cuts, no slow-mo, speed ramps or timelapse. Zoom is fine in memes; in serious videos only when Matt asks.
+- **One surprise per video** is allowed without asking (one effect, giant word, freeze...). It must fit the mood of the footage; name it in the plan. A style pack named in the brief may use everything in its own file (`styles/`).
+- **Giant type** only when it merges with the footage (image inside or through the letters). Otherwise text stays small.
+- **Push back.** Say in the plan what you disagree with and which shots are missing. Never reuse or speed up a clip to fill a gap: ask Matt to film it and describe the shot.
+- His real voice leads the mix and may run over other footage. No stiff scripted read.
+- SFX with restraint. Serious videos end on OUTPACE YOURSELF (frozen, blurred, dark, small text, one line). Memes end on the punchline.
+- Palette mono: Base #0B0B0B, Ink #FFFFFF, Highlight #E63B2E, Neutral #9A9A9A. No fixed accent; yellow is an option, not the default. Grade: outdoor = calm "muted film", hard training / aura = darker. Colour by default, B&W only when Matt asks.
 
 ## 6. Series: TRI-OUT with Matt (template locked in `brand-bible.md` 14A)
 - Concept: a 9-5 worker's triathlon journey, nearest race = Olympic distance. **Never write "Ironman"** in episodes or captions.
+- **Order:** hook first, then the intro lockup (DECIDED 2026-12-28).
 - **Intro:** four words enter one by one: TRI, -OUT, WITH, MATT (DECIDED). Hard cuts of about 0.47 s per word (28 frames at 60 fps, 14 at 30) with MATT held about 0.77 s (46 frames at 60, 23 at 30) (DECIDED 2026-12-23). Always placed over a live clip, never a black card (DECIDED 2026-12-23).
   - Use the four white transparent PNGs in `INSPO&SOUNDEFFECT/brand/`, in order 1 to 4. **Never rebuild a word from a font.**
     1. `TRI-OUT_1_TRI_Rammetto_One.png`
@@ -82,10 +86,9 @@ Then: QA checklist (`qa-checklist.md`), ffprobe the file against section 4, add 
 Matt sends all feedback in one message, with timecodes, "sisanya keep". Re-render only what changed and keep the earlier version. Check stills at the changed cuts.
 
 ## 9. Open conflicts: ask, do not resolve
-1. TRI-OUT colour: Brand Bible 14A says punchy grade + yellow accent #FFD23F; another chat noted "no yellow, darker, cut to phonk". Follow the brief; if the brief is silent, ask.
-2. VO vs on-screen text + SFX for TRI-OUT EP.02: undecided (Editor 1 rule is "no VO unless unscripted").
-3. Night footage: Brand Bible says B&W, the peloton reel went colour. Ask per video until decided.
-4. Caption language: Bible says Indo-English mix, recent posts went English. Follow the brief.
+1. Caption language (the post caption, not on-screen text): Bible says Indo-English mix, recent posts went English. Follow the brief.
+
+Settled 2026-12-28: yellow accent, VO, night footage. See `brand-bible.md` section 15.
 
 ## 10. Writing back
 - Free to write: `FINISH_PRODUCT/`, the local work folder, a new row in `production-log.md`, and corrections in `styles/`: after every revision on a styled edit, add one line under `## Koreksi Matt` in that style file. Same correction twice = update the recipe itself.
@@ -124,4 +127,4 @@ Revision: `Rev v1→v2 (slug)` + timecode list + "Sisanya keep. Render now."
 - Check what is installed before installing anything. Install nothing into the footage folder.
 
 ## Links
-[[00-index|Style packs]] · [[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[production-log]] · [[editor-prompter]] · [[reference-library]] · [[_overview]]
+[[design-philosophy]] · [[00-index|Style packs]] · [[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[production-log]] · [[editor-prompter]] · [[reference-library]] · [[_overview]]

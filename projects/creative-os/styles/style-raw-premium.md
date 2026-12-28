@@ -18,7 +18,7 @@ Kayak lo ngintip galeri HP temen, tapi entah kenapa gak bisa berhenti nonton. Ka
 | Waktu | Isi |
 |---|---|
 | 0-2 s | kontras paling tajam: lari subuh langsung ke meja kantor |
-| intro | lockup TRI-OUT kalau series |
+| intro | lockup TRI-OUT kalau series, sesudah hook |
 | isi | jam demi jam, 1,5-3 s per shot, 1 angka asli |
 | momen | 1 bagian dibiarin panjang: ngomong, ketawa, capek |
 | akhir | kalimat kering + "outpace yourself." |

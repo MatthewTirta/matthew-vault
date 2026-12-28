@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-23
+updated: 2026-12-28
 claude_project: CREATIVE OS
 tags: [project, content]
 ---
@@ -11,6 +11,7 @@ tags: [project, content]
 Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 Nov 2026). Vertical videos + photo posts for IG @matthewtirta_ and TikTok @metiutirta, same export to both, Matt uploads natively. Method: [[creative-os-system]]. Instructions: [[project-instructions]].
 
 ## Current status
+- **Filosofi desain:** jadi dari tes selera 64 jawaban, dipakai tiap ngedit. → [[design-philosophy]]
 - **Brand Bible:** positioning, voice, palette, grade recipe, frame rate DECIDED (13 Nov). Typography, captions, layout, pacing, audio, covers, growth, photos, signature still empty in the project file. → [[brand-bible]]
 - **Videos done:** 5 (14–23 Nov), latest = Indomaret Run 10K recap v6. In progress: TRI-OUT EP.02 "Week 1" rough cut (10 Des). → [[production-log]]
 - **Style packs:** 12 jenis edit + cut timing, transisi, font, SFX, resep efek. Aktif kalau brief nulis `Style:`, dikoreksi sambil ngedit. → [[projects/creative-os/styles/00-index|styles]]
@@ -25,8 +26,8 @@ Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 N
 - Data-nerd angle: one real number per post, only from Matt's own screenshots/data.
 - 5 lanes: race-day/journey · training around a 9-5 · Outpace community/collabs · number reels (COROS) · tips for working runners. → [[content-pillars]]
 - Voice: playful teaser by default, race-day storytelling on race days. "gw/lo", running terms in English, max 1 emoji, no "bro/sis", no corporate jargon.
-- Palette "Mono + yellow": #0B0B0B / #FFFFFF / accent #FFD23F / highlight #E63B2E / #9A9A9A.
-- Grade: one house grade "muted film". Night/subuh/race drama = high-contrast B&W (in Bible; see open items).
+- Palette mono: #0B0B0B / #FFFFFF / highlight #E63B2E / #9A9A9A. Gak ada aksen tetap.
+- Grade: one house grade "muted film". Malam / subuh tetap berwarna, B&W cuma kalau Matt minta.
 - Record 4K60 (slo-mo 1080p240) on iPhone 15 Pro, deliver fixed 60 fps (30 if the main clips are 30). Blackmagic/Apple Log setup = revisit after one test clip.
 - Audio: short reels = natural sound + SFX, song added in-app by Matt (original 100%, song ~25–30%). No copyrighted music baked in.
 - Roles per chat: EDIT / STRATEGY / PHOTO / DASHBOARD / Editor Prompter.
@@ -35,17 +36,14 @@ Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 N
 ### Decided in edits, not in Brand Bible yet (Editor 1, 14–23 Nov)
 Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok log" found, so the project Bible is still empty there.
 - Text: TikTok Sans Medium, small, lowercase, white, centred, tight shadow only. No dark blur/bands behind text. Text never covers a face.
-- No zooms, slow-mo, speed ramps, timelapse. Real-time cuts on the beat only.
-- No VO unless unscripted; his real voice from clips beats a recorded script.
+- No slow-mo, speed ramps, timelapse by default. Zoom: memes, or when Matt asks. One surprise per video.
+- His real voice may run over other footage; no stiff script.
 - Captions: short, nonchalant, lowercase, "Outpace yourself." sign-off. Recent posts went English (Bible still says Indo-English mix).
-- Hook that creates curiosity. SFX with restraint (one FAAAH, fewer effects). Every video ends on OUTPACE YOURSELF.
+- Hook that creates curiosity. SFX with restraint (one FAAAH, fewer effects). Serious videos end on OUTPACE YOURSELF, memes don't.
 - Stills checked at every cut. On-screen numbers from his own screenshots/data (COROS via Intervals.icu, Strava).
 
 ## Open items
-- [ ] TRI-OUT warna: Brand Bible §14A = grade punchy + accent kuning, tapi chat lain nyatet "no yellow" + cut ke phonk. Pilih satu.
-- [ ] EP.02: VO pakai script atau teks + SFX? (Editor 1 dulu: "No VO unless unscripted".)
 - [ ] Log the edit decisions above into the Brand Bible (§5, §6, §8) or reject them.
-- [ ] Night footage: keep Bible rule (B&W) or switch to colour? Peloton reel went colour.
 - [ ] Captions: English permanently or keep Indo-English mix?
 - [ ] Launch Step 0: handle/photo, posting time, Production Log sheet, 30-day baseline.
 - [ ] Start the two-week test (pick formats F1–F4, dates).
@@ -66,6 +64,7 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 - CapCut ↔ Claude Code via VectCutAPI: requirement list given in STRATEGY (Nov), not set up.
 
 ## Log
+- 2026-12-28: tes selera dijawab, filosofi desain di-ok. Diganti: aksen kuning tetap (jadi gak ada), malam B&W (jadi berwarna), lockup TRI-OUT di depan (jadi hook dulu), ending di semua video (jadi yang serius aja), VO (suara asli boleh di atas footage lain).
 - 2026-12-23: folder `styles/` dibuat (12 style dari riset). Gaya rumah tetap default, efek cuma jalan kalau style disebut di brief. Resep belum dites, koreksi Matt masuk ke tiap file style.
 - 2026-12-22: export jadi 60 fps fixed, atau 30 kalau klip utamanya 30 (was fixed 30 fps). Batas bitrate cutvideo dinaikin ke 60 Mbps biar detail nggak kebuang.
 - 2026-12-22: laptop disiapin buat render. Tool dibagi per jenis video (cutvideo, MakeMyClip, HyperFrames, ffmpeg-skill), render di folder lokal, hasil final ke FINISH_PRODUCT di Drive. Intro TRI-OUT pakai 4 PNG brand. Aturan: [[projects/creative-os/CLAUDE|CLAUDE.md]].

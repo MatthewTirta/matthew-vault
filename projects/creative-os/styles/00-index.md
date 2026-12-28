@@ -1,7 +1,7 @@
 ---
 type: guide
 status: active
-updated: 2026-12-23
+updated: 2026-12-28
 tags: [creative-os, editing, style-index]
 ---
 # Style packs: otak jenis edit
@@ -10,7 +10,7 @@ Tiap file `style-*` nerangin satu jenis edit: bayangannya kayak gimana, kapan di
 
 ## Cara pakai
 1. Brief nulis `Style: <nama>`. Baca file itu + [[cut-timing]]. Buka [[transitions]], [[sfx]], [[fonts]], [[effects-recipes]] cuma kalau perlu.
-2. **Gak ada `Style:` di brief = gaya rumah** (CLAUDE.md section 5): real-time, hard cut, teks kecil, tanpa efek.
+2. **Gak ada `Style:` di brief = gaya rumah** (CLAUDE.md section 5): real-time, hard cut, teks kecil, plus satu kejutan yang cocok sama mood. Selera Matt: [[design-philosophy]].
 3. Style yang disebut boleh ngelanggar "no zoom / slow-mo / speed ramp / fade" **cuma sejauh yang ditulis di file style itu**. Hard rules (CLAUDE.md section 4), larangan "Ironman", dan "teks gak nutup muka" tetap berlaku.
 4. Satu video = satu style utama. Boleh pinjam maksimal 1 momen dari style lain, sebut di plan.
 5. Kalau brief cuma bilang vibe ("bikin gila", "yang aura gitu"), pilih dari tabel di bawah, sebut pilihannya di plan, tunggu ok.
@@ -50,4 +50,5 @@ Lagu trending **gak pernah masuk ke file**. Matt kasih lagunya buat nentuin beat
 - Flow, jugg, candy, mograph: kesebut di TikTok, sumbernya belum cukup. Tambah kalau Matt kirim contoh.
 
 ## Log
+- 2026-12-28: gaya rumah boleh satu kejutan per video (was tanpa efek).
 - 2026-12-23: dibuat, 12 style + 5 file bersama. Matt: masukin semua dulu, belajar dari koreksi pas ngedit.

@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-updated: 2026-12-23
+updated: 2026-12-28
 source: Claude Project "CREATIVE OS" → knowledge/brand-bible.md (exported 2026-12-01, full text)
 tags: [creative-os, brand-bible, content]
 ---
@@ -37,18 +37,18 @@ Rule: a field moves to DECIDED only after the client's ok. Every change gets a r
 | Person (I / we) | First person singular for the journey; "kita" for Outpace posts. | DECIDED (2026-11-13) |
 | Caption language, Instagram | Casual Indo-English mix, the way the client talks. | DECIDED (2026-11-13) |
 | Caption language, TikTok | Casual Indo-English mix, same as IG. | DECIDED (2026-11-13) |
-| On-screen text language | One-liner text over footage: English. Vlogs: Indo-English mix. Multi-line text (lists, stats, tips): either; the agent recommends per video in the edit plan and the client approves. | DECIDED (2026-11-13) |
+| On-screen text language | Indo-English mix everywhere, the way Matt talks. | DECIDED (2026-12-28) |
 | Words and phrases we use | Informal Jakarta register, written "gw" / "lo". Running terms stay English (pace, split, PR, zone 2). Every post closes with "Outpace yourself." | DECIDED (2026-11-13) |
 | Words we never use | Corporate jargon, "bro/sis", emoji spam (1 emoji max per caption). | DECIDED (2026-11-13) |
 
 ## 3. Color palette
-Direction: "Mono + yellow" (from @bimoanindya, @mattli._; @noahanderson.14 supports it). Text is white on footage; one accent at a time. Hex values estimated from reference thumbnails.
+Direction: mono, **no fixed accent** (was "Mono + yellow"). Text is white on footage. If a video needs an accent, pick one colour from its mood or footage, one at a time. Outpace elements follow the Outpace brand: `#171716`, `#E4E2DD`, `#FFFFFF`. Hex values estimated from reference thumbnails.
 
 | Role | Hex | Use | Status |
 | --- | --- | --- | --- |
 | Base | `#0B0B0B` black | Covers, title cards, text boxes | DECIDED (2026-11-13) |
 | Ink | `#FFFFFF` white | All main on-screen text | DECIDED (2026-11-13) |
-| Accent | `#FFD23F` yellow | The one number / key word per video | DECIDED (2026-11-13) |
+| Accent | none fixed; yellow `#FFD23F` is one option, never the default | One number / key word, only when the mood asks for it | DECIDED (2026-12-28) |
 | Highlight | `#E63B2E` red | Subtitle keyword, used sparingly | DECIDED (2026-11-13) |
 | Neutral | `#9A9A9A` grey | Labels, secondary text, stat units | DECIDED (2026-11-13) |
 
@@ -60,7 +60,7 @@ Direction: "Mono + yellow" (from @bimoanindya, @mattli._; @noahanderson.14 suppo
 | Frame rate (fixed rate or keep source) | Record 4K 60 fps (slow-mo 1080p 240 on iPhone 15 Pro). Deliver at a fixed 60 fps. If the main clips are 30 fps, deliver that video at 30. One rate per video, no made-up frames. Capture settings in plans/two-week-test-plan.md §3. | DECIDED (2026-12-22) |
 | Indoor adjustment | — | empty |
 | Outdoor / daylight adjustment | — | empty |
-| Night adjustment | Night, subuh and race-drama clips go high-contrast black and white (ref G1 Bimo). | DECIDED (2026-11-13) |
+| Night adjustment | Colour by default, darkness may stay dark. Black and white is rare and only when Matt asks. | DECIDED (2026-12-28) |
 
 ## 5. Typography
 | Field | Value | Status |
@@ -96,7 +96,7 @@ Direction: "Mono + yellow" (from @bimoanindya, @mattli._; @noahanderson.14 suppo
 | Target length per format | — | empty |
 | Allowed transitions | — | empty |
 | Banned transitions | — | empty |
-| Speed changes / punch-cut use | — | empty |
+| Speed changes / punch-cut use | Zoom: allowed in memes; in serious videos only when Matt asks. Other effects: one surprise per video, matched to the mood. | DECIDED (2026-12-28) |
 
 ## 9. Audio
 | Field | Value | Status |
@@ -105,7 +105,7 @@ Direction: "Mono + yellow" (from @bimoanindya, @mattli._; @noahanderson.14 suppo
 | Long pieces (royalty-free music mixed in) | — | empty |
 | SFX style | — | empty |
 | Music / SFX library source (CREATIVE-OS/INSPO&SOUNDEFFECT/) | — | empty |
-| Voice-over use | — | empty |
+| Voice-over use | His own real voice may run over other footage. No stiff scripted read. | DECIDED (2026-12-28) |
 
 ## 10. Covers
 | Field | Value | Status |
@@ -159,13 +159,13 @@ Layer 2 of the style system: a series has a locked template, free one-off reels 
 | Lockup OUT | Outpace logo, white version, PACE removed. A hyphen bar before it, drawn to match the logo stroke (hyphen is ours, not part of the logo). | DECIDED (2026-12-04) |
 | Font WITH | Permanent Marker, white, tilted 5 degrees | DECIDED (2026-12-04) |
 | Font MATT | DM Serif Display Italic, white | DECIDED (2026-12-04) |
-| Ending + cover | "Outpace yourself." (fixed) | DECIDED (2026-12-04) |
+| Ending + cover | "Outpace yourself." (fixed in the series; memes outside the series skip it) | DECIDED (2026-12-28) |
 | Audio | Set per episode (daily or weekly training recap decides). Not part of the template. | DECIDED (2026-12-04) |
-| Intro placement | Each word sits over a live clip, not a black card (first-frame rule: movement or a face, text visible, no black start) | DECIDED (2026-12-23) |
+| Intro placement | Hook first, then the lockup. Each word sits over a live clip, not a black card (first-frame rule: movement or a face, text visible, no black start) | DECIDED (2026-12-28) |
 | Intro cut style | Hard cuts: TRI, -OUT and WITH about 0.47 s each (28 frames at 60 fps, 14 at 30), MATT held about 0.77 s (46 frames at 60, 23 at 30). Total about 2.17 s. | DECIDED (2026-12-23) |
 | Intro size / case | Intro word size is chosen per episode from the opening footage: compact (about 50 to 65% of safe-zone width) when the first frame is tight or close-up, large (about 75 to 85%) when there is open space. Case follows the assets (all four words UPPER). Never over a face, no blur or band, tight shadow only. | DECIDED (2026-12-06) |
 | Text after the intro | Editor 1 baseline: TikTok Sans Medium, small, lowercase, white, centred, tight shadow, no blur or band, never covers a face. Safe zones: bottom 20%, right 12%, top 10%. | DECIDED (2026-12-06) |
-| Grade | Series-specific grade "punchy" (option B2): blacks pushed to Base #0B0B0B, contrast raised, other colours held back so the yellow accent (#FFD23F) stands out. Separate from the house muted film. Exact values / LUT not built yet. Anything not set here (night B&W rule, frame rate) falls back to section 4. | DECIDED (2026-12-06) |
+| Grade | Series-specific grade "punchy" (option B2): blacks pushed to Base #0B0B0B, contrast raised, other colours held back, no yellow accent. Separate from the house muted film. Exact values / LUT not built yet. Anything not set here (night footage, frame rate) falls back to section 4. | DECIDED (2026-12-28) |
 | Caption pattern | Two modes, chosen per episode by length and story depth. Mode 1 Minimalist Numbered Log: 1 to 2 lowercase lines, episode tag, one real number, one 9-5 line, closes with "Outpace yourself." Mode 2 Short Diary + Question Hook: numbered teaser line, 2 to 3 short lowercase lines with one real number, one light question, closes with "Outpace yourself." Olympic distance focus only; no "Ironman", no emoji spam, no "bro/sis". Examples: inbox/2026-12-04_trout-research.md section E (numbers there are fictional). | DECIDED (2026-12-06) |
 | Hashtags | Series tag #TRIOUT (backup #TRIOUTwithMatt, because #triout is also used by an Indonesian band and a poultry product). Niche tags seen on Indonesian triathlon accounts: #TriathlonIndonesia #TriathlonJakarta #JakartaTriathlon #SwimBikeRun. Tag volumes not checked. | DECIDED (2026-12-06) |
 
@@ -208,3 +208,10 @@ Assets (transparent PNG, white): TRI (5 fonts were compared, Rammetto One chosen
 | 2026-12-22 | 4 Frame rate | DECIDED: deliver fixed 60 fps, 30 when the main clips are 30 (was fixed 30 fps). 14A intro timing now also given in seconds, same duration | Matt |
 | 2026-12-23 | 14A TRI-OUT | DECIDED: intro timing 28/28/28/46 frames at 60 fps (14/14/14/23 at 30), hard cuts (was DRAFT). Approved after the pc-mt test render. Intro placement over a live clip stays DRAFT | Matt |
 | 2026-12-23 | 14A TRI-OUT | DECIDED: intro words always sit over a live clip, never a black card (was DRAFT) | Matt |
+| 2026-12-28 | 2 On-screen text language | DECIDED: Indo-English mix everywhere (was English for one-liners, mix for vlogs). Source: [[design-philosophy]] | Matt |
+| 2026-12-28 | 3 Palette | DECIDED: no fixed accent (was yellow #FFD23F as the accent). Source: [[design-philosophy]] | Matt |
+| 2026-12-28 | 4 Night adjustment | DECIDED: colour by default, B&W only when Matt asks (was high-contrast B&W). Source: [[design-philosophy]] | Matt |
+| 2026-12-28 | 8 Speed changes | DECIDED: zoom in memes, in serious videos only on request; one surprise per video (was empty). Source: [[design-philosophy]] | Matt |
+| 2026-12-28 | 9 Voice-over use | DECIDED: his real voice may run over other footage, no stiff script (was empty). Source: [[design-philosophy]] | Matt |
+| 2026-12-28 | 14A TRI-OUT | DECIDED: hook first, then lockup (was lockup first); punchy grade without the yellow accent. Source: [[design-philosophy]] | Matt |
+| 2026-12-28 | 14A Ending | DECIDED: "Outpace yourself." on serious videos, memes skip it (was every video). Source: [[design-philosophy]] | Matt |

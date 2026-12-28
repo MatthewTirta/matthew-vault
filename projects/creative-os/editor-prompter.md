@@ -23,7 +23,7 @@ Chat "Editor Prompter" di CREATIVE OS. Matt dump maksud mentah (Indo-English, as
 ## Konteks tetap
 - **Penomoran minggu TRI-OUT / Coach Tirta:** 1–6 Des 2026 = **Week 0**. **Week 1 mulai Selasa 8 Des 2026.**
 - TRI-OUT template: [[brand-bible]] §14A (lockup TRI / -OUT / WITH / MATT, grade punchy, 2 mode teks+caption, ending "Outpace yourself.", #TRIOUT) + Editor 1 baseline (no zoom/slow-mo/speed ramp).
-- ⚠️ Belum sinkron: chat lain nyatet TRI-OUT = cut ke phonk, grade lebih gelap, **no yellow**. Brand Bible §14A bilang grade punchy dengan **accent kuning #FFD23F**. Tunggu Matt mutusin, sementara prompt tulis "ikut template TRI-OUT" tanpa nyebut warna.
+- Sinkron sejak 2026-12-28: hook dulu baru lockup, grade punchy tanpa aksen kuning, suara asli boleh jadi VO. Selera Matt: [[design-philosophy]].
 - Footage: `CREATIVE-OS/RAW/`, inspo + SFX: `INSPO&SOUNDEFFECT/`, hasil: `FINISH_PRODUCT/`.
 
 ## Template brief baru
