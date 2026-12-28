@@ -52,7 +52,7 @@ YANG JANGAN DIUBAH: maksimal 3
 | Tanggal | Tes | Hasil |
 |---|---|---|
 | 2026-12-28 | Buta, 8 prototype, nilai Matt disembunyiin | 5 dari 8 meleset maksimal 1 poin. 3 meleset 4 sampai 5 poin. Rata-rata meleset 1,9; nebak rata-rata terus meleset 2,4 |
-| 2026-12-28 | `satu-lagi`: tebakan Juri 7, 8, 8, 9 (4 putaran) | nunggu nilai Matt |
+| 2026-12-28 | `satu-lagi`: tebakan Juri 7, 8, 8, 9 (4 putaran) | Matt kasih 9. Tebakan terakhir pas |
 
 Jadi Juri nolong nyaring, tapi belum seakurat Matt.
 
