@@ -8,11 +8,11 @@ tags: [project, training, triathlon]
 # Coach Tirta
 
 ## What it is
-Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based, built for a time-crunched age-grouper. Priority: [[guardrails]] (G1–G12) > [[coach-tirta-bible]] > research M1–M14. Instructions: [[project-instructions]].
+Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based, built for a time-crunched age-grouper. Priority: [[guardrails]] (G1–G12) > [[coach-tirta-bible]] > research M1–M15. Instructions: [[project-instructions]].
 
 ## Current status
 - **Races:** Bintan Olympic, ~Oct 2027 = main goal. Belitung Olympic, ~Apr 2027 = first one, target <3:20. Not registered yet.
-- **Docs:** bible v1.4 (28 Dec, M10–M14 in, front page "Baca ini aja") · guardrails v1.4 · profile v1.2 · research M1–M14.
+- **Docs:** bible v1.5 (28 Dec, M10–M15 in, front page "Baca ini aja") · guardrails v1.4 · profile v1.2 · research M1–M15.
 - **Now:** [[plans/2026-12-22-block-january]], 22 Dec – 31 Jan, 45 events in Intervals. 100 km ride Sat 9 Jan, CSS Thu 14 Jan, run TT Tue 19 Jan.
 - **Data (28 Dec):** CTL ~22 (flat since mid-Nov); weeks 23 Nov → 27 Dec = 3.2 / 4.8 / 6.6 / 3.3 / ~2.0 h (deload week, 3.7 h planned). No strength recorded since 15 Dec, no swim since 16 Dec. Main sleep 21–28 Dec avg ~7.7 h.
 - **Rework:** feedback, conflicts and open questions are in [[notes-for-rework]].
@@ -36,11 +36,13 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Chat replies: explain rule codes in plain language, not bare G/R codes (2 Dec).
 
 ## Open items
-- [ ] M15: 15 proposed bible changes wait for Matt's ok ([[research/research-m15-swarm-audit|M15]] section 7).
+- [ ] Calendar follow-ups from bible v1.5, each needs Matt's ok: RUN-CHK in the deload week (25–31 Jan), heavier first lift after 4 logged gym sessions and 9 Jan.
+- [ ] Pick a place for ≥5 supervised sea swims from March (decide by end of February).
+- [ ] Note the current tyre model.
 - [ ] Register Belitung A1.
 - [ ] Pick a B-race (sprint/aquathlon 4–8 weeks before A1).
 - [ ] Record the trainer type.
-- [ ] Replace bible and guardrails in the Claude Project "Coach Tirta" with v1.4 (old copies still there).
+- [ ] Replace bible and guardrails in the Claude Project "Coach Tirta" with bible v1.5 and guardrails v1.4 (old copies still there).
 - [ ] February calendar after the 1 Feb recap.
 - [ ] Set Intervals swim threshold pace to 2:22/100 m (0.704 m/s); it is still 2:00/100 m.
 - [ ] G1 number still TODO in guardrails.
@@ -67,6 +69,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Training facts and gear: [[areas/training]]
 
 ## Log
+- 2026-12-28: bible v1.5 after Matt's "Ok semua" on the 15 M15 changes: never miss twice, written backups Thu–Sun, Sunday 3-sign check, monthly 20-min test at HR 155, long run = number one, heavier first lift after a gate, race by feel (was ~87–94% HRmax), swim 2 × 1.3–1.6 km (was 2.0–2.5). Guardrails and calendar untouched.
 - 2026-12-28: research M15 (5-agent audit of M1–M14 + Matt's December pattern + Bintan 2026 results). Skeleton of the bible holds; consistency is the limiter; the run separates finishers at Bintan. Bible not changed yet.
 - 2026-12-28: 9 January-block gym sessions in Intervals rewritten to the v1.4 menus (Matt's ok). Same days and count. 29 Dec = 20-min STR-B, 6 Jan STR-C → STR-D, 26 Jan STR-C → STR-A (block 1 = A + B). Dashboard tidied.
 - 2026-12-28: bible v1.4 written after Matt's "Ok semua" on 15 changes: four week sizes, 12 km hold to Belitung, 35-min hard runs, 45-min bike sets, calves in every leg session, 50 m swim drills, Belitung budget 3:12–3:23 (was 3:00–3:15), draft rule per race. Guardrails and calendar untouched. February proposal: Sunday slot 70–95 min (was 45).

@@ -33,7 +33,7 @@ Slot Minggu 10 km ~70-78 menit, 12 km ~85-95 (was 45, salah hitung). Minggu di a
 | 22-28 Feb | ~4,2 | Ringan, tes renang, 1.500 m tanpa berhenti di hari lain |
 
 - Naik begini cuma kalau Januari lolos: 80% sesi penting jadi, tidur rata-rata 6 jam 30. Kalau gagal, semua minggu 5,5 jam.
-- Latihan berat maksimal 2 per minggu (Matt, 28 Des): satu direncanain, satu cadangan kalau Outpace kebablasan.
+- Latihan berat maksimal 2 per minggu (Matt, 28 Des): satu direncanain. Yang kedua paling cepat mulai 15 Feb: 10-15 menit interval sepeda atau renang, cuma kalau minggu sebelumnya ≥80% jadi dan jamnya gak naik. 15-21 Feb jamnya naik di usulan ini, jadi pilih di rekap 1 Feb: tahan jamnya, atau mulai Maret.
 - Kualitas pertama buat lari, karena lari yang paling jauh dari jarak lomba (5,6 dari 10 km dalam 5 minggu).
 
 ## Long run (di-ok Matt 28 Des sampai 24 Jan)

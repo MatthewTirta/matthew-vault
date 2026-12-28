@@ -87,7 +87,7 @@ Papan resmi nulis 159 finisher. 134 punya waktu lengkap di semua bagian. Hitunga
 - **Gak usah:** sauna atau air panas, creatine, nitrat, bikarbonat. Gak ketemu manfaat yang cukup buat lomba 3 jam.
 - **Tidur <6 jam sebelum sesi pagi santai:** tidur lagi lebih masuk akal. Lemah-sedang.
 
-## 7. Usulan perubahan bible (belum diputusin Matt)
+## 7. Usulan perubahan bible (disetujui Matt 28 Des, masuk bible v1.5)
 | No | Aturan | Usulan | Nilai |
 |---|---|---|---|
 | 1 | Baru | Jangan bolong dua kali berturut-turut. Sesudah bolong, sesi berikutnya wajib jadi walau versi 20 menit | sedang (arah) |
@@ -124,4 +124,5 @@ Papan resmi nulis 159 finisher. 134 punya waktu lengkap di semua bagian. Hitunga
 - Sumber di bagian 5 dan 6 ditulis di barisnya. Yang dibaca agen dan gak dicek ulang: PMID 30131332, PMC9584849, PMC10171681, PMC10954971, PMC13494432, posisi hoods, jam start Belitung.
 
 ## Log
+- 2026-12-28: Matt ok semua 15 usulan, masuk [[coach-tirta-bible]] v1.5.
 - 2026-12-28: v1.0, diminta Matt ("swarm").
