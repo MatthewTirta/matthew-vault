@@ -11,7 +11,7 @@ tags: [project, content]
 Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 Nov 2026). Vertical videos + photo posts for IG @matthewtirta_ and TikTok @metiutirta, same export to both, Matt uploads natively. Method: [[creative-os-system]]. Instructions: [[project-instructions]].
 
 ## Current status
-- **Duet:** Claude kedua yang nyaring hasil pakai selera Matt sebelum sampai ke dia. → [[duet]]
+- **Juri selera:** Claude kedua yang nyaring hasil pakai selera Matt sebelum sampai ke dia. → [[juri-selera]]
 - **Filosofi desain:** jadi dari tes selera 64 jawaban, dipakai tiap ngedit. → [[design-philosophy]]
 - **Brand Bible:** positioning, voice, palette, grade recipe, frame rate DECIDED (13 Nov). Typography, captions, layout, pacing, audio, covers, growth, photos, signature still empty in the project file. → [[brand-bible]]
 - **Videos done:** 5 (14–23 Nov), latest = Indomaret Run 10K recap v6. In progress: TRI-OUT EP.02 "Week 1" rough cut (10 Des). → [[production-log]]

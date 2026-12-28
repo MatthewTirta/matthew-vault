@@ -75,8 +75,8 @@ Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet**
 - **Grade:** "punchy" per 14A (blacks to #0B0B0B, contrast up, other colours held back). **Exact values are not built yet.** On the first TRI-OUT render, show 2 grade variants as before/after stills and wait for Matt's pick.
 - **Caption (2 modes, chosen per episode):** Mode 1 = 1 to 2 lowercase lines, episode tag, one real number, one 9-5 line. Mode 2 = numbered teaser line, 2 to 3 short lines with one real number, one light question. Both end "Outpace yourself." Tags: #TRIOUT (backup #TRIOUTwithMatt) + #TriathlonIndonesia #TriathlonJakarta #JakartaTriathlon #SwimBikeRun. Voice: "gw/lo", running terms in English, max 1 emoji, no "bro/sis", no corporate jargon.
 
-## 6A. Duet (every video)
-Before Matt sees a draft, a second Claude reviews it with `duet.md` (agent `duet`, or a general agent given that file). Do not tell it what you think. Revise until it passes, 4 rounds at most. A pass replaces "wait for ok" for plan and draft when Matt hands over a job without a detailed brief; posting stays his.
+## 6A. Juri selera (every video)
+Before Matt sees a draft, a second Claude reviews it with `juri-selera.md` (agent `juri-selera`, or a general agent given that file). Do not tell it what you think. Revise until it passes, 4 rounds at most. A pass replaces "wait for ok" for plan and draft when Matt hands over a job without a detailed brief; posting stays his.
 
 ## 7. Deliver (every video)
 In `FINISH_PRODUCT/YYYY-MM-DD_slug/`:

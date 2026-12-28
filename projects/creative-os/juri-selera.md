@@ -4,20 +4,20 @@ status: active
 updated: 2026-12-28
 tags: [creative-os, design-philosophy, workflow]
 ---
-# Duet: asisten yang nolak dulu
+# Juri selera: Claude kedua yang nolak dulu
 
-Claude pertama bikin. Duet (Claude kedua) nilai pakai selera Matt. Matt cuma nerima yang udah lolos.
+Claude pertama bikin. Juri (Claude kedua) nilai pakai selera Matt. Matt cuma nerima yang udah lolos.
 
 ## Alur
 1. Pembuat riset, milih ide, bikin draft.
-2. Duet nilai tanpa dikasih tau pendapat pembuat.
+2. Juri nilai tanpa dikasih tau pendapat pembuat.
 3. Belum lolos: revisi, nilai ulang. Maksimal 4 putaran. Mentok = kasih ke Matt dengan catatan jujur kenapa belum lolos.
 4. Lolos: kirim ke Matt. Nilai Matt dicatat di tabel kalibrasi. Kalau beda 3 poin atau lebih, aturan di bawah diperbaiki.
 
 ## Batas
-- Duet boleh nyetujuin: ide, plan, cut, teks, warna, draft render.
+- Juri boleh nyetujuin: ide, plan, cut, teks, warna, draft render.
 - Tetap Matt: posting, kirim ke orang, pakai uang, ganti [[brand-bible]], hapus file, angka atau klaim soal dirinya.
-- Lolos Duet artinya "layak ditonton Matt", bukan "Matt udah setuju".
+- Lolos Juri artinya "layak ditonton Matt", bukan "Matt udah setuju".
 
 ## Yang langsung gagal
 - Ada teks penting yang gak kebaca dalam 1 detik di layar HP.
@@ -30,10 +30,10 @@ Claude pertama bikin. Duet (Claude kedua) nilai pakai selera Matt. Matt cuma ner
 - Punchline kebocoran: tempat atau orang di ending udah nongol di tengah video.
 - Meme yang lucunya langsung ditimpa kartu "OUTPACE YOURSELF".
 
-## Koreksi mata Duet (dari tes buta)
-- **Huruf raksasa yang nyatu sama gambar itu kesukaan Matt.** Duet kasih 6, Matt kasih 10. Jangan dihukum karena "rame", cukup cek kebaca.
-- **Hitam putih kasar kelihatan kayak iklan mahal, tapi Matt gak suka.** Duet 9, Matt 4.
-- **Ending raksasa jauh lebih jelek dari dugaan.** Duet 6, Matt 2.
+## Koreksi mata Juri (dari tes buta)
+- **Huruf raksasa yang nyatu sama gambar itu kesukaan Matt.** Juri kasih 6, Matt kasih 10. Jangan dihukum karena "rame", cukup cek kebaca.
+- **Hitam putih kasar kelihatan kayak iklan mahal, tapi Matt gak suka.** Juri 9, Matt 4.
+- **Ending raksasa jauh lebih jelek dari dugaan.** Juri 6, Matt 2.
 
 ## Cara nilai
 Skala Matt murah hati: rata-rata tesnya 7,7. Jadi 8 = oke, 9 = mau diposting, 10 = gue banget. **Lolos = 9 ke atas dan gak ada yang langsung gagal.**
@@ -52,9 +52,9 @@ YANG JANGAN DIUBAH: maksimal 3
 | Tanggal | Tes | Hasil |
 |---|---|---|
 | 2026-12-28 | Buta, 8 prototype, nilai Matt disembunyiin | 5 dari 8 meleset maksimal 1 poin. 3 meleset 4 sampai 5 poin. Rata-rata meleset 1,9; nebak rata-rata terus meleset 2,4 |
-| 2026-12-28 | `satu-lagi`: tebakan Duet 7, 8, 8, 9 (4 putaran) | nunggu nilai Matt |
+| 2026-12-28 | `satu-lagi`: tebakan Juri 7, 8, 8, 9 (4 putaran) | nunggu nilai Matt |
 
-Jadi Duet nolong nyaring, tapi belum seakurat Matt.
+Jadi Juri nolong nyaring, tapi belum seakurat Matt.
 
 ## Log
-- 2026-12-28: dibuat atas permintaan Matt.
+- 2026-12-28: dibuat atas permintaan Matt. Awalnya dinamain "Duet", diganti karena itu nama aplikasi Claude Duet.
