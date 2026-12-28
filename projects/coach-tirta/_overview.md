@@ -57,6 +57,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Research: [[research/research-m1-multisport-fundamentals|M1]] · [[research/research-m2-strength|M2]] · [[research/research-m3-swim|M3]] · [[research/research-m4-bike|M4]] · [[research/research-m5-run|M5]] · [[research/research-m6-fuel-hydration-heat|M6]] · [[research/research-m7-injury-knee-recovery|M7]] · [[research/research-m8-per-distance-synthesis|M8]] · [[research/research-m9-swap-monthly-progression|M9]]
 
 ## Pieces
+- Prompts for the next steps: [[projects/coach-tirta/prompts/01-riset|1 research]] · [[projects/coach-tirta/prompts/02-update-bible|2 bible update]] · [[projects/coach-tirta/prompts/03-session-harian|3 daily session]] · [[projects/coach-tirta/prompts/04-duet-channel|4 Duet channel]]
 - [[dashboard-coach]]: new dashboard (trial), design in [[dashboard-philosophy]]
 - [[dashboard-daily]]: daily dashboard artifact
 - [[dashboard-vercel]]: coach-tirta.vercel.app
