@@ -36,6 +36,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Chat replies: explain rule codes in plain language, not bare G/R codes (2 Dec).
 
 ## Open items
+- [ ] M15: 15 proposed bible changes wait for Matt's ok ([[research/research-m15-swarm-audit|M15]] section 7).
 - [ ] Register Belitung A1.
 - [ ] Pick a B-race (sprint/aquathlon 4–8 weeks before A1).
 - [ ] Record the trainer type.
@@ -54,7 +55,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 
 ## Docs (full text)
 - [[project-instructions]] · [[guardrails]] · [[athlete-profile]] · [[coach-tirta-bible]] · [[research-brief]] · [[bible-spec]]
-- Research: [[research/research-m1-multisport-fundamentals|M1]] · [[research/research-m2-strength|M2]] · [[research/research-m3-swim|M3]] · [[research/research-m4-bike|M4]] · [[research/research-m5-run|M5]] · [[research/research-m6-fuel-hydration-heat|M6]] · [[research/research-m7-injury-knee-recovery|M7]] · [[research/research-m8-per-distance-synthesis|M8]] · [[research/research-m9-swap-monthly-progression|M9]] · [[research/research-m10-strength-moves|M10]] · [[research/research-m11-swim-sessions|M11]] · [[research/research-m12-run-sessions|M12]] · [[research/research-m13-bike-sessions|M13]] · [[research/research-m14-efficient-week|M14]]
+- Research: [[research/research-m1-multisport-fundamentals|M1]] · [[research/research-m2-strength|M2]] · [[research/research-m3-swim|M3]] · [[research/research-m4-bike|M4]] · [[research/research-m5-run|M5]] · [[research/research-m6-fuel-hydration-heat|M6]] · [[research/research-m7-injury-knee-recovery|M7]] · [[research/research-m8-per-distance-synthesis|M8]] · [[research/research-m9-swap-monthly-progression|M9]] · [[research/research-m10-strength-moves|M10]] · [[research/research-m11-swim-sessions|M11]] · [[research/research-m12-run-sessions|M12]] · [[research/research-m13-bike-sessions|M13]] · [[research/research-m14-efficient-week|M14]] · [[research/research-m15-swarm-audit|M15]]
 
 ## Pieces
 - Prompts for the next steps: [[projects/coach-tirta/prompts/01-riset|1 research]] · [[projects/coach-tirta/prompts/02-update-bible|2 bible update]] · [[projects/coach-tirta/prompts/03-session-harian|3 daily session]] · [[projects/coach-tirta/prompts/04-duet-channel|4 Duet channel]]
@@ -66,6 +67,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Training facts and gear: [[areas/training]]
 
 ## Log
+- 2026-12-28: research M15 (5-agent audit of M1–M14 + Matt's December pattern + Bintan 2026 results). Skeleton of the bible holds; consistency is the limiter; the run separates finishers at Bintan. Bible not changed yet.
 - 2026-12-28: 9 January-block gym sessions in Intervals rewritten to the v1.4 menus (Matt's ok). Same days and count. 29 Dec = 20-min STR-B, 6 Jan STR-C → STR-D, 26 Jan STR-C → STR-A (block 1 = A + B). Dashboard tidied.
 - 2026-12-28: bible v1.4 written after Matt's "Ok semua" on 15 changes: four week sizes, 12 km hold to Belitung, 35-min hard runs, 45-min bike sets, calves in every leg session, 50 m swim drills, Belitung budget 3:12–3:23 (was 3:00–3:15), draft rule per race. Guardrails and calendar untouched. February proposal: Sunday slot 70–95 min (was 45).
 - 2026-12-28: bible v1.3 (Matt): all knee rules removed, easy run cap 155 (was 150). January events and the new dashboard use 155. Guardrails v1.4: right-knee part of G2 removed too; monthly recap prompt no longer checks it. The copies in the Claude Project are still the old versions.
