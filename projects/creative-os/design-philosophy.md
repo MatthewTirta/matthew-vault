@@ -55,6 +55,13 @@ Jenis video dari Matt. Isi tabel gabungan jawaban dan tafsir.
 | Ending "Outpace yourself" | ya | enggak | ya |
 | Status | jalan | jalan, paling dibanggain (2 meme renang) | nanti, Matt ngerasa belum di tahap itu |
 
+## Referensi
+- **[Matt]** Paling suka: series Ironman Matt Li. Sudut kameranya, editannya simple tapi tetap menghibur walau lebih dari 10 detik. Jadi [[style-training-diary]].
+- **[Matt]** Iklan Nike nempel di kepala. Jadi [[style-iklan-kontras]].
+- **[Matt]** Kreator lain tetap dia suka, gak ada yang dibuang.
+- **[Tafsir]** Benang merahnya: menghibur karena ada cerita dan sudut yang gak ketebak, bukan karena efek.
+- Bedahan lengkap: [[2026-12-28-bedah-referensi-video]].
+
 ## Default kalau Matt cuma bilang "design video"
 Rangkaian ini **[Tafsir]**, disusun dari jawaban dan nilai tes. Belum dites di video beneran.
 
@@ -107,12 +114,12 @@ Rata-rata 7,7, jadi angka 8 di sini artinya "oke", bukan "favorit". Yang beneran
 | Bible §2: teks satu kalimat pakai Inggris | campur kayak dia ngomong | campur di semua |
 
 ## Ideas / not decided
-- **Referensi:** Matt pilih semua 8 kreator dan nulis "CARI LAGI", jadi belum ada pemenang. Iklan Nike satu-satunya gambar yang dia sebut nempel di kepala.
 - **Warna setahun:** Matt bingung, minta opsi atau saran.
 - **Lagu:** belum kepikiran, minta saran per video.
 - **Tips buat pemula:** ide yang belum berani dibikin karena ngerasa portofolionya masih sedikit.
 
 ## Log
+- 2026-12-28: Matt Li jadi referensi utama, referensi lain tetap dipakai.
 - 2026-12-28: di-ok Matt, semua usulan bentrokan diterapin.
 - 2026-12-28: draft pertama dari 64 jawaban tes.
 

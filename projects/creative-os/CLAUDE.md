@@ -60,6 +60,7 @@ Brief, then check the Brand Bible and flag gaps, then **stills + contact sheet**
 ## 6. Series: TRI-OUT with Matt (template locked in `brand-bible.md` 14A)
 - Concept: a 9-5 worker's triathlon journey, nearest race = Olympic distance. **Never write "Ironman"** in episodes or captions.
 - **Order:** hook first, then the intro lockup (DECIDED 2026-12-28).
+- **Default style:** `styles/style-training-diary.md` when the episode has talking (untested on his footage yet, so name it in the plan). The template below wins where they differ.
 - **Intro:** four words enter one by one: TRI, -OUT, WITH, MATT (DECIDED). Hard cuts of about 0.47 s per word (28 frames at 60 fps, 14 at 30) with MATT held about 0.77 s (46 frames at 60, 23 at 30) (DECIDED 2026-12-23). Always placed over a live clip, never a black card (DECIDED 2026-12-23).
   - Use the four white transparent PNGs in `INSPO&SOUNDEFFECT/brand/`, in order 1 to 4. **Never rebuild a word from a font.**
     1. `TRI-OUT_1_TRI_Rammetto_One.png`

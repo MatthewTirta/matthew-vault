@@ -10,7 +10,7 @@ tags: [creative-os, editing, style]
 Kayak lo ngintip galeri HP temen, tapi entah kenapa gak bisa berhenti nonton. Kamera goyang dikit, cahaya seadanya, ngomong apa adanya. Yang gak kelihatan: tiap cut-nya presisi, suaranya bersih, teksnya masuk di waktu yang pas. **Editannya bagus karena gak kelihatan diedit.** Jam loncat dari 06:12 lari ke 08:00 laptop, dan itu udah lucu sendiri.
 
 **Rasa:** jujur, dekat, nonchalant.
-**Pakai buat:** TRI-OUT (usulan, ikut template 14A), day in the life, weekly recap, kerja sambil latihan.
+**Pakai buat:** day in the life, weekly recap, kerja sambil latihan.
 **Jangan buat:** teaser hype.
 
 ## Alur waktu

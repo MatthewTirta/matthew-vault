@@ -14,7 +14,7 @@ Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 N
 - **Filosofi desain:** jadi dari tes selera 64 jawaban, dipakai tiap ngedit. → [[design-philosophy]]
 - **Brand Bible:** positioning, voice, palette, grade recipe, frame rate DECIDED (13 Nov). Typography, captions, layout, pacing, audio, covers, growth, photos, signature still empty in the project file. → [[brand-bible]]
 - **Videos done:** 5 (14–23 Nov), latest = Indomaret Run 10K recap v6. In progress: TRI-OUT EP.02 "Week 1" rough cut (10 Des). → [[production-log]]
-- **Style packs:** 12 jenis edit + cut timing, transisi, font, SFX, resep efek. Aktif kalau brief nulis `Style:`, dikoreksi sambil ngedit. → [[projects/creative-os/styles/00-index|styles]]
+- **Style packs:** 14 jenis edit + cut timing, transisi, font, SFX, resep efek. Aktif kalau brief nulis `Style:`, dikoreksi sambil ngedit. → [[projects/creative-os/styles/00-index|styles]]
 - **Editor Prompter:** chat baru (10 Des) yang nerjemahin maksud Matt jadi prompt buat EDIT chat. Aturan, template, mistakes log: [[editor-prompter]]
 - **Launch:** only Step 0 positioning ticked. Handle/photo, posting time, Production Log sheet, baseline still open. → [[plans/launch-plan]]
 - **Two-week test:** template only, not started. → [[plans/two-week-test-plan]]

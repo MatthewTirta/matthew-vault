@@ -26,7 +26,9 @@ Tiap file `style-*` nerangin satu jenis edit: bayangannya kayak gimana, kapan di
 | lucu, plot twist, kejadian apes | [[style-freeze-flashback]] | 2 |
 | pemandangan, open water, lari subuh | [[style-cinematic-ramp]] | 2 |
 | "so clean", detail gerakan, suara asli bagus | [[style-clean-cut]] | 3 |
-| TRI-OUT, day in the life 9-5 | [[style-raw-premium]] | 2 |
+| TRI-OUT, cerita latihan, recap race, ada omongan | [[style-training-diary]] | 3 |
+| hujan, subuh, menderita tapi lucu, gaya iklan Nike | [[style-iklan-kontras]] | 3 |
+| day in the life 9-5, vlog santai | [[style-raw-premium]] | 2 |
 | perjalanan berminggu-minggu | [[style-progress-montage]] | 3 |
 | recap tahun, kangen, throwback | [[style-nostalgia]] | 1 |
 | dulu vs sekarang | [[style-glow-up]] | 3 |
@@ -50,5 +52,6 @@ Lagu trending **gak pernah masuk ke file**. Matt kasih lagunya buat nentuin beat
 - Flow, jugg, candy, mograph: kesebut di TikTok, sumbernya belum cukup. Tambah kalau Matt kirim contoh.
 
 ## Log
+- 2026-12-28: tambah [[style-training-diary]] (dari Matt Li) dan [[style-iklan-kontras]] (dari Nike). TRI-OUT sekarang ke training diary (was raw-premium), belum dites.
 - 2026-12-28: gaya rumah boleh satu kejutan per video (was tanpa efek).
 - 2026-12-23: dibuat, 12 style + 5 file bersama. Matt: masukin semua dulu, belajar dari koreksi pas ngedit.
