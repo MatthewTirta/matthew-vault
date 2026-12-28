@@ -20,5 +20,6 @@ tags: [project, data, coros, supabase, coach-tirta]
 - HR zones copied verbatim from the COROS app (6 zones, Recovery → Anaerobic Power), not computed from LTHR. Bounds in one `ZONES` array in `index.html`.
 
 ## Log
+- 2026-12-28: dicek ulang. Ada tiga task snapshot yang nyala, bukan dua: 06:00, 06:30, dan 08:00. Kartu "Readiness hari ini" di Pace Lab gagal muat, dan sarannya masih ikut rencana Runna. Tabelnya numpang di project Supabase `outpace-web`, jadi project itu nggak boleh dihapus buat beresin Pace Lab.
 - 2026-12-28: pipeline now runs 06:00 + 08:00 (was 06:00 only) and stores `sleepOverview` and `restingHeartRate`. An extra 05:00 task is switched off. Both runs on 28 Dec succeeded. The Coach Tirta app is a separate dashboard: [[dashboard-vercel]].
 - 2026-12-01: checked in Coach Tirta export, no changes. Dashboard reads Intervals.icu + COROS directly; Pace Lab stays the long-term archive.
