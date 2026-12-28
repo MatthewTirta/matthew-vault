@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Coach Tirta</title>
+<meta name="claude:search" content="Dashboard latihan triathlon dengan lima tab: hari ini, minggu, lomba, olahraga dan badan. Narik rencana dan aktivitas langsung dari jam olahraga dan kalender latihan, tiap angka ada tanggalnya. Tampilannya gelap dengan kartu hijau dan judul huruf serif. Mirip training log atau aplikasi pelatih.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><p id="date"></p><p id="fresh" role="status">Narik data…</p><button id="again">Tarik ulang</button></header>
+<main id="m" tabindex="-1"></main>
+<nav aria-label="Halaman"><button data-tab="hari-ini">Hari ini</button><button data-tab="minggu">Minggu</button><button data-tab="lomba">Belitung</button><button data-tab="olahraga">Olahraga</button><button data-tab="badan">Badan</button></nav>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

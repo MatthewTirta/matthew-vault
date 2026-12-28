@@ -113,8 +113,12 @@ Usulan Claude, belum disetujui Matt.
 - Gym jadi 1 sesi penuh + 1 sesi 20 menit sampai konsisten lagi.
 - Rekap bulanan ngitung % sesi ★, bukan total jam aja.
 
-## Jawaban Matt dari tes selera (28 Des, belum selesai diisi)
-- Outpace 27 Des: nggak lari. Batas long run 3 Jan: "terserah" (usulan 5,6 km).
+## Jawaban Matt dari tes selera (28 Des, lengkap)
+- Outpace 27 Des: nggak lari. Long run 3 Jan: "terserah", jadi diturunin ke 5,6 km di kalender.
+- Ride 2 jam 2 Jan: jadi. Makan dan minum 19 Des: lupa. Gym 18, 24, 26 Des: nggak jadi semua.
+- Berat maksimal 2 per minggu. Gym maunya 2 kali, paling mungkin sore pulang kerja. Dobel: Sel/Rab/Kam.
+- Tes ngobrol: 155 aman, sampai 160 masih bisa ngobrol. Udah punya trainer, sadel belum dicek.
+- Target utama Bintan. Belitung belum daftar. Mau Maybank dan BTS 35K kalau dapet. Udah daftar Tur Batas Kota 100 km.
 - Syarat 100 km: setuju semua.
 - Pernyataan soal sakit lutut mau dibuang dari bible, dan nggak jadi patokan. Belum diedit, nunggu daftar barisnya di-ok.
 - Renang boleh ditulis ulang semua: **selesai 28 Des**, 10 sesi (30 Des – 29 Jan) sekarang kebaca step-nya di Intervals. Sesi ke-11 (23 Des) udah lewat.

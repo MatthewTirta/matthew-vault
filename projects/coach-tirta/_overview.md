@@ -57,6 +57,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Research: [[research/research-m1-multisport-fundamentals|M1]] · [[research/research-m2-strength|M2]] · [[research/research-m3-swim|M3]] · [[research/research-m4-bike|M4]] · [[research/research-m5-run|M5]] · [[research/research-m6-fuel-hydration-heat|M6]] · [[research/research-m7-injury-knee-recovery|M7]] · [[research/research-m8-per-distance-synthesis|M8]] · [[research/research-m9-swap-monthly-progression|M9]]
 
 ## Pieces
+- [[dashboard-coach]]: new dashboard (trial), design in [[dashboard-philosophy]]
 - [[dashboard-daily]]: daily dashboard artifact
 - [[dashboard-vercel]]: coach-tirta.vercel.app
 - [[pace-lab]]: COROS → Supabase archive + Pace Lab
@@ -64,6 +65,7 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - Training facts and gear: [[areas/training]]
 
 ## Log
+- 2026-12-28: new dashboard built on live connectors, on trial: [[dashboard-coach]]. Matt: Bintan Triathlon is the A goal, Belitung target sub 3:20/3:15, G1 hard cap 2/week, has an indoor trainer. February proposal: [[plans/2027-02-proposal]]. 3 Jan long run lowered to 5.6 km (was 6.8).
 - 2026-12-28: rework started. Taste test sent: [Tes selera Coach Tirta](https://claude.ai/artifact/CWxcyhyn4wmfY2QQ8jBPa6), waiting for answers. Baseline to replace: [[dashboard-vercel]] (Matt, 28 Dec).
 - 2026-12-28: re-export from the Claude Project. New: [[notes-for-rework]], [[dashboard-vercel]]. Week 22–27 Dec logged (~2.0 of 3.7 h; Wed swim, both strength sessions and Outpace not done or not recorded; unplanned hard run 24 Dec, avg HR 182). Fixed: RUN-VT1 was "not done", but it ran 9 Dec with no result reported. "Triathlon only" → "triathlon-based". Closed: dashboard sync v2 (done 13 Dec), vault block in instructions, public dashboard (private since 13 Dec). Bible, guardrails and M9 match the project; no numbers changed.
 - 2026-12-22: dashboard synced to guardrails v1.3 / bible v1.2: readiness now G5 red flags only (sleep <5 h or 2 nights <6 h → EASY; was RHR ≥53 / HRV low / sleep <6 h / soreness flags with GO-EASY-REST), sleep-average warning at 6.5 h (R-VOL-08, was 7 h), "Loop bulanan" card, M9 added to research progress. Week 1 sessions moved (see block note).
