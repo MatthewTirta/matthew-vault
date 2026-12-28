@@ -1,4 +1,4 @@
-// Semua angka yang boleh diganti ada di sini. Aturan ikut guardrails v1.3 dan bible v1.2.
+// Semua angka yang boleh diganti ada di sini. Aturan ikut guardrails v1.4 dan bible v1.4.
 globalThis.CFG = {
   easyRun: 155, easyBike: 145,        // batas HR santai
   sleepRed: 300, sleepShort: 360,     // menit: <5 jam, atau <6 jam dua malam beruntun
@@ -9,10 +9,10 @@ globalThis.CFG = {
   lanes: [['swim', 1500], ['bike', 40000], ['run', 10000]],
   // Bukti kecepatan, badan segar dan dipisah per olahraga
   proof: [
-    ['Renang 1,5 km', '35:30', 'pace tes 2 Des, 2:22 per 100 m', '34-39'],
-    ['Sepeda 40 km', '78:00', 'kecepatan lomba Ancol 13 Sep, 30,8 km/jam', '80-86'],
-    ['Lari 10 km', '56:18', '10,3 km kencang 22 Nov', '60-63'],
-    ['Transisi 2x', '6:00', 'tebakan, belum pernah dites', '4-8'],
+    ['Renang 1,5 km', '35:30', 'pace tes 2 Des, 2:22 per 100 m', '39-41'],
+    ['Sepeda 40 km', '78:00', 'kecepatan lomba Ancol 13 Sep, 30,8 km/jam', '86-89'],
+    ['Lari 10 km', '56:18', '10,3 km kencang 22 Nov', '62-65'],
+    ['Transisi 2x', '6:00', 'tebakan, belum pernah dites', '5-8'],
   ],
   road: [
     ['2027-01-09', '100 km sepeda', 'Syaratnya: ride 2 jam di HR maksimal 145 dan perut aman. Kalau belum, pulang di km 60 sampai 70.'],

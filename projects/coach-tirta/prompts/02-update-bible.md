@@ -1,6 +1,6 @@
 ---
 type: prompt
-status: active
+status: done
 updated: 2026-12-28
 tags: [coach-tirta, bible, prompt]
 ---

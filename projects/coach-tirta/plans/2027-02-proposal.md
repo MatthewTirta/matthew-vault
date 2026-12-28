@@ -20,17 +20,17 @@ Dari bentuk yang dinilai 8. Senin libur, gym sore habis kerja, dobel di Selasa d
 | Kam | Pagi: sepeda di trainer · Sore: gym pendek | 45 + 20 |
 | Jum | Renang panjang | 40 |
 | Sab | Sepeda panjang, langsung lari 10 menit | 90 + 10 |
-| Min | Long run Outpace | 45 |
+| Min | Long run Outpace | 70-95 |
 
-Total 355 menit, sekitar 5,9 jam. Yang dilindungi kalau minggunya berantakan: Sabtu, Minggu, satu renang.
+Slot Minggu 10 km ~70-78 menit, 12 km ~85-95 (was 45, salah hitung). Minggu di atas 10 km: sepeda Kamis dibuang. Ukuran minggu dan urutan buang ada di bible R-VOL-07. Yang dilindungi kalau minggunya berantakan: Sabtu, Minggu, satu renang.
 
 ## Empat minggu
 | Minggu | Jam | Isi |
 |---|---|---|
-| 1-7 Feb | 5,5 | Kenalan sama bentuk barunya |
-| 8-14 Feb | 5,9 | Satu latihan kualitas |
-| 15-21 Feb | 6,2 | Satu latihan kualitas, sepeda 100 menit |
-| 22-28 Feb | 4,2 | Ringan, tes renang, 1.500 m tanpa berhenti |
+| 1-7 Feb | ~5,6 | Kenalan sama bentuk barunya, long run 10 km, tanpa sepeda Kamis |
+| 8-14 Feb | ~5,8 | Satu latihan kualitas, long run 11 km, tanpa sepeda Kamis |
+| 15-21 Feb | ~6,1 | Satu latihan kualitas, sepeda 100 menit, long run 12 km, tanpa sepeda Kamis |
+| 22-28 Feb | ~4,2 | Ringan, tes renang, 1.500 m tanpa berhenti di hari lain |
 
 - Naik begini cuma kalau Januari lolos: 80% sesi penting jadi, tidur rata-rata 6 jam 30. Kalau gagal, semua minggu 5,5 jam.
 - Latihan berat maksimal 2 per minggu (Matt, 28 Des): satu direncanain, satu cadangan kalau Outpace kebablasan.
@@ -44,11 +44,13 @@ Total 355 menit, sekitar 5,9 jam. Yang dilindungi kalau minggunya berantakan: Sa
 |---|---|---|
 | 9 Jan | Sepeda 100 km | Event, santai |
 | ± 24-25 Apr | Belitung Olympic | Olympic pertama, target di bawah 3:20, bagusnya 3:15 |
-| ± Agu | Maybank Marathon Bali | Kalau dapet: ambil 10K atau half, jangan full |
+| ± Agu | Maybank Marathon Bali | Kalau dapet: saran 10K, jangan full |
 | ± awal Okt | Bintan Olympic | **Target utama (Matt)** |
 | belum dicek | BTS 35K | Setelah Bintan |
 
 Kenapa jangan full marathon: jaraknya sekitar 6-9 minggu sebelum Bintan. Persiapan dan pemulihannya makan jatah latihan target utama.
+
+Jam per minggu = hitungan ulang 28 Des, final di rekap 1 Feb.
 
 ## Butuh keputusan
 - [x] Batas lari santai naik dari 150 ke 155 (28 Des).

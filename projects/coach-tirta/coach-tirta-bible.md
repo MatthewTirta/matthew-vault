@@ -2,117 +2,127 @@
 type: reference
 status: active
 updated: 2026-12-28
-version: v1.3
+version: v1.4
 source: Claude Project "Coach Tirta" → claude/coach-tirta-bible.md (exported 2026-12-21, full text)
 tags: [coach-tirta, triathlon, bible]
 ---
 # Coach Tirta Bible
-Version: v1.3 · 2026-12-28 · Research modules integrated: 9/9 (M1–M9) · Guardrails v1.4 · Profile v1.2
+Version: v1.4 · 2026-12-28 · Research modules integrated: 14/14 (M1–M14) · Guardrails v1.4 · Profile v1.2
 Priority: Guardrails (`02-guardrails.md`) > this bible > research modules > general knowledge. This bible can make a guardrail stricter, never looser.
 
 ---
 
-## 0. Version & changelog
-- **v1.3 (2026-12-28):** Matt's calls. All knee rules, scores and gates removed (R-INJ-01, 04, 08, R-STR-04, R-RUN-07 retired). Easy run cap 155 bpm (was 150).
-- **v1.2 (2026-12-21):** Monthly system + M9 (SWAP, monthly progression, variety). Matt's calls on 21 Dec.
-  - **Planning unit = month.** Plans are built per calendar block (~4–6 weeks) and pushed at once; missed sessions stay missed (G6); monthly recap on the 1st (scheduled task, 06:35 WIB); `review:` any week if Matt wants a check (R-MON-02).
-  - **Guardrails v1.3:** G4 = one change per week, month-to-month progression via R-VOL-08. G5 = red flags only (illness/chest/fever → no training; sleep <5 h or 2 nights <6 h → hard becomes easy). RHR/HRV no longer change single days (R-MON-01, R-REC-02 rewritten).
-  - **New rules:** R-VOL-08 monthly progression · R-VOL-09 core (★) vs optional sessions + weekly flex-sport slot · R-INT-09 threshold design · R-INT-10 steady-after-intervals (Build 2+) · R-INT-11 quality chosen by data · R-RUN-10 uphill treadmill Z2 / threshold · R-STR-10 rotating templates A/B/C · R-STR-11 MOB-10 mobility. R-RUN-04 strides year-round (hill strides OK).
-  - **Season map:** deload moved to 21–27 Dec (holiday week, 25–26 Dec off); 28 Dec–3 Jan normal week (1 Jan off); CSS test Thu 14 Jan; run TT Tue 19 Jan; deload 25–31 Jan. Plan 22 Dec–31 Jan pushed to Intervals (45 events).
-  - **Data (21 Dec):** CTL 22.8 (flat/down since mid-Nov); weeks 23 Nov → 20 Dec = 3.2 / 4.8 / 6.6 / 3.3 h; 7-night sleep avg 6.5 h; longest recorded run in 30 days 5.6 km → long-run ladder 6.2 → 6.8 → 7.5 → 8.2 km; 19 Dec long ride avg HR 156 (cap 145).
-- **v1.1 (2026-12-02):** CSS test done (Wed 2 Dec).
-  - **CSS = 2:22/100 m** (142 s; 0.704 m/s) from T400 8:40 and T200 3:56; cross-check 0.92 × 400 m speed = 2:21/100 m. Provisional: the 400 m was a negative split (~2:13 → 2:05 per 100 m, from the pool stream, approximate) and the rest before the 200 was 6:27 vs the ≥8–10 min in R-SWM-03; the two effects pull in opposite directions, so read it as roughly ±3–4 s/100 m (own estimate). Wrist HR not used (R-SWM-11). Swim paces now: aerobic continuous 2:27–2:32/100 m, CSS intervals 2:20–2:24/100 m. Retest week of 11 Jan; judge the 400 m time and the trend (R-SWM-03). Intervals swim threshold pace to be set to 2:22/100 m (0.704 m/s) (was 2:00/100 m).
-- **v1.0 (2026-11-27):** first complete version, aligned with guardrails v1.2 and profile v1.2.
-  - Matt's decisions applied: weight 75 kg (all g/kg numbers recalculated); FTP 196 W (COROS, set in Intervals; zones still HR/RPE until a power source and BIK-T); full plyo progression; G3 covers Saturday Outpace and organiser days; Sun 6 Dec 2026 = full rest; Sat 9 Jan 2027 = 100 km easy group ride (new R-EVT-07); January tests moved to the week of 11 Jan.
-  - Rule changes: R-STR-03 plyo progression per G2(b); R-BIK-06 FTP 196 W; R-NUT/R-HYD/R-RACE numbers at 75 kg; open question on weight closed.
-  - Totals: 95 ACTIVE · 0 PENDING · rest DEFAULT (incl. new R-EVT-07).
-- **v0.9 (2026-11-27):** M8 (per-distance, mental skills, race week, progression). Time budget, race intensity, transitions, cue phrases, routine, tiered goals, B-race, 70.3 ≥2028.
-- **v0.8 (2026-11-27):** M7 (injury & recovery). Breaststroke bursts only, saddle check, RUN-RTR, sleep and illness rules.
-- **v0.7 (2026-11-26):** M6 (fuel, hydration & heat). ~60 g/h on the bike, daily carbs by load, protein, gut training, SWEAT-T, sodium, heat block, caffeine, LEA watch.
-- **v0.6 (2026-11-26):** M5 (run). RUN-VT1, weekly short brick, Outpace racing = G1, cadence, Olympic run start.
-- **v0.5 (2026-11-26):** M4 (bike). BIK-Q, fan indoors, saddle check, helmet + lights.
-- **v0.4 (2026-11-26):** M3 (swim). Continuity, CSS, SWM-C, controlled start, water safety.
-- **v0.3 (2026-11-26):** M2 (strength). Heavy from Base 2, spacing.
-- **v0.2 (2026-11-26):** M1 (multisport). Load ratio, single-run cap, taper, RPE logging.
-- **v0.1 (2026-11-26):** first build.
-- Next bump: v1.4 after the January recap (1 Feb), new CSS/run-TT zones, A1 registration, or a B-race choice.
+## Baca ini aja
+**Bentuk minggu.** Pilih satu ukuran tiap Senin. Hari boleh digeser, Senin tetap libur.
+
+| Hari | Penuh · 6j25 | Normal · 5j30 | Berantakan · 4j20 | Darurat · 2j35 |
+|---|---|---|---|---|
+| Sel | Lari 35 + gym 30 | Lari 35 + gym 30 | Lari 35 + gym 20 | - |
+| Rab | Renang teknik 40 | Renang teknik 40 | Renang 40 | Renang 40 |
+| Kam | Sepeda 45 + gym 20 | Gym 20 | Gym 20 | - |
+| Jum | Renang panjang 40 | Renang panjang 40 | - | - |
+| Sab | Sepeda 90 + lari 10 | Sepeda 90 + lari 10 | Sepeda 75 + lari 10 | Sepeda 60 + lari 10 |
+| Min | Long run 75 | Long run 65 | Long run 60 | Long run 45 |
+
+- Angka = menit. 10 km santai butuh ~70-78 menit, 12 km ~85-95. Minggu long run di atas 10 km: sepeda Kamis dibuang.
+- Minggu darurat: gym 2x20 menit di rumah (STR-H), di luar 2j35 itu. Minggu ringan: ~4j15, tanpa sesi berat kecuali tes.
+
+**Batas santai:** lari HR 155 · sepeda HR 145 · renang rasa 3-4 dari 10. Lewat batas = pelanin atau jalan.
+
+**Sesi berat:** maksimal 2 per minggu, semua olahraga digabung, jarak minimal 48 jam. Outpace yang jadi balapan kehitung satu.
+
+**Yang dilindungi:** Sabtu, Minggu, satu renang. Urutan buang: sepeda Kamis → pemanis (lari cepat 20 detik, mobility, gerakan pelengkap) → gym jadi 20 menit → Sabtu dan Minggu dipendekin → renang kedua → lari berat Selasa.
+
+**Sesi bolong gak diganti.** Long run bolong: ulang jarak terakhir, jangan loncat. Jangan sampai 7 hari kosong.
+
+**Kapan berhenti**
+- Demam, nyeri dada, jantung berdebar aneh, pingsan, atau sakit: gak latihan, ke dokter.
+- Bingung, mual, pusing, atau berhenti keringetan pas panas: stop, dinginin badan, cari bantuan.
+- Sesak, panik, atau nyeri dada di air: stop, ngambang, kasih tanda, keluar.
+- Tidur di bawah 5 jam, atau 2 malam beruntun di bawah 6 jam: sesi berat hari itu jadi santai.
+
+Detail: minggu R-VOL-07 · HR R-INT-01 · jatah berat Section 4 · berhenti G5, G8, G9, R-SWM-05.
 
 ---
 
-## 1. Athlete snapshot (2026-11-27, updated 2026-12-21)
+## 0. Version & changelog
+- **v1.4 (2026-12-28):** M10–M14 integrated, 15 changes approved by Matt. Guardrails untouched. Old value in brackets.
+  - **Week:** four week sizes with a drop order in R-VOL-07 [one template + core list; R-EVT-03 merged in]. One hard-session budget across all sports, Section 4 [kept per sport].
+  - **Run:** long-run ladder 7 / 8.5 / 10 km in January, 10–12 km in February, held at 12 km to Belitung [6.8 / 7.5 / 8.2, then +10% steps to 60–90 min]. Sunday slot 65–95 min [40–60; 45 in the February proposal]. Quality 35 min from 3 × 5 min [50–60 min, 4–5 × 5]. Minimum hard work 15 min [20]. One quality type per block, new RUN-HILL and RUN-123. Uphill treadmill max 8%, ≤2×/week [~10%, no limit].
+  - **Strength:** calves in every leg session, max 3 superset pairs, 2 templates per 4-week block [A/B/C every week], real contents for STR-M, new STR-D (upper) and STR-H (home). Plyo counted in seconds [60–80 contacts]. MOB-10 optional [2–3×/week].
+  - **Swim:** drill 10–15 m then swim the full 50 [25 m drill + 25 m swim], one focus per 4 weeks from a phone video, five-step ladder to 1500 m [3 × 300 → 2 × 500 → 800–1000].
+  - **Bike:** 45-min hard sessions by feel [60–65 min at threshold HR], new BIK-3015 and BIK-SIM, monthly 8-min check.
+  - **Race:** Bintan = main goal, Belitung budget 3:12–3:23 [3:00–3:15]. Draft rule per race [12 m / 25 s everywhere]. Belitung T1+T2 ≤7 min [≤5]. Transition practice 15 min at home monthly. Eating alarm + 5 group-riding rules.
+  - **Removed:** 70.3/Ironman details (R-TAP-03, R-RACE-04, R-RACE-06, the 70.3 gate; one line left in R-PER-04), December tables, duplicate fuelling, heat and evidence tables.
+- **v1.3 (2026-12-28):** knee rules removed (R-INJ-01, 04, 08, R-STR-04, R-RUN-07 retired). Easy run cap 155 bpm (was 150).
+- **v1.2 (2026-12-21):** monthly system + M9. New R-VOL-08/09, R-INT-09/10/11, R-RUN-10, R-STR-10/11. Guardrails v1.3 (G4 monthly progression, G5 red flags only).
+- **v1.1 (2026-12-02):** CSS 2:22/100 m (was TBD).
+- **v0.1–v1.0 (2026-11-26/27):** M1–M8 built in; weight 75 kg, FTP 196 W, R-EVT-07 for the 100 km ride. Full text in git history.
+- Next bump: v1.5 after the January recap (1 Feb), with new CSS and run-TT numbers.
+
+---
+
+## 1. Athlete snapshot (updated 2026-12-28)
 | Item | Value | Source |
 |---|---|---|
 | Age / height / weight | 24 / 173 cm / 75 kg | COROS, Matt |
-| CTL / ATL / form | 22.8 / 22.0 / +0.8 (21 Dec); was 23.4 on 27 Nov | Intervals |
+| CTL | ~22 (28 Dec), flat since mid-Nov | Intervals |
 | Resting HR · HRV | baseline ~47 bpm · 58 ms (normal 51–65) | COROS |
-| Sleep | 14 nights to 20 Dec avg ~6.9 h; last 7 avg 6.5 h; 5 nights ≤5.5 h since 9 Dec | COROS/Intervals |
-| Last 4 weeks (Mon–Sun) | 3.2 / 4.8 / 6.6 / 3.3 h (avg 4.5 h) | Intervals |
-| Run | easy HR often above cap; longest recorded run 21 Nov–20 Dec 5.6 km (cap 6.2 km) · cadence ~155–162 spm | Intervals |
-| Swim | CSS 2:22/100 m (test 2 Dec 2026, provisional); ~1–2 swims/week in Dec | Intervals |
-| Bike | longest ride 107 min (19 Dec, 45 km, avg HR 156); FTP 196 W (COROS; no power meter) | Intervals, COROS |
-| Strength | 1–2 sessions/week in Dec; plyometrics regular | Intervals, Matt |
-| Fuel / sweat | no sweat-rate, sodium, race-fuel or GI data yet | – |
-| Logging | RPE + wellness prompts on (since late Nov); RPE logged on a minority of sessions | Intervals |
-| Recent marks | 10K 58:13 (5:38/km, HR 190) · HM 2:11:49 · Jakarta Tri sprint: swim 16:44 (750 m listed), bike 17.8 km @ 30.8 km/h (HR 171, NP 182 W), run 4.66 km @ 5:35/km (HR 180); swim ~22% of moving time | COROS |
-| Olympic time budget | ~3:00–3:15: swim 34–39 min, bike 80–86, run 60–63, T1+T2 4–8 (own arithmetic) | R-RACE-07 |
-| Access | 50 m pool daily · OW rare · gym · treadmill · road bike · trainer incoming · no power meter · no bike fit | Matt |
-| Injury risk profile | male · ≤20 km/week runner · ~1 year consistent running · previous injury · cutting sports → still a higher-risk group than his volume suggests | M7 |
-| Race experience | 1 sprint triathlon, 1 aquathlon, HM, 10K | COROS |
-| Fixed | Outpace Sat or Sun · Monday rest · 25–26 Dec + 1 Jan 2027 no training · Sat 9 Jan 2027 100 km easy ride · weeks Mon–Sun · sessions 05:15–06:20 · consultant with deadline stress · not only triathlon (basketball, bouldering, padel) | Matt |
+| Weeks 23 Nov → 27 Dec | 3.2 / 4.8 / 6.6 / 3.3 / ~2.0 h | Intervals |
+| Run | longest since 4 Dec: 5.1 km; 10.3 km on 22 Nov · cadence ~155–162 spm | Intervals |
+| Swim | CSS 2:22/100 m (2 Dec, provisional) | Intervals |
+| Bike | longest ride 107 min (19 Dec, 45 km, avg HR 156); FTP 196 W (COROS estimate; no power meter) | Intervals, COROS |
+| Strength | nothing recorded since 15 Dec | Intervals |
+| Fuel / sweat | no sweat-rate, sodium or GI data yet | – |
+| Recent marks | 10K 58:13 (HR 190) · HM 2:11:49 · Jakarta Tri sprint: swim 16:44 (750 m listed), bike 17.8 km @ 30.8 km/h (HR 171), run 4.66 km @ 5:35/km (HR 180) | COROS |
+| Access | 50 m pool daily · OW rare · gym · treadmill · road bike · indoor trainer (type not recorded, saddle not checked) · no power meter | Matt |
+| Injury risk profile | male · ≤20 km/week runner · ~1 year consistent running · previous injury · cutting sports → higher-risk than his volume suggests | M7 |
+| Fixed | Outpace Sat or Sun · Monday rest · gym most likely after work · doubles possible Tue/Wed/Thu · no training 31 Dec and 1 Jan · not only triathlon (basketball, bouldering, padel) | Matt |
 
-**Hour band now: loading weeks ~5.5–6.5 h, deload ~4–4.5 h (R-VOL-08, January block).** Everything counts.
-**Biggest gaps:** (1) Consistency: planned sessions often missed (14–20 Dec 3.3 of 5.9 h). (2) Easy isn't easy on run and long ride. (3) Sleep (frequent nights ≤5.5 h). (4) Run volume low (longest 5.6 km in 30 days). (5) Swim frequency. (6) No fuel, sweat or heat data. (7) Little race experience; no B-race chosen.
+**Biggest gaps:** (1) Consistency: gym and swim are missed first. (2) Easy isn't easy on run and long ride. (3) Sleep. (4) Run distance far from 10 km. (5) No fuel, sweat or heat data.
 
 ---
 
 ## 2. Season map
-A-race dates are placeholders. Re-run `strategy:` once registered. Blocks are planned and pushed one month at a time (R-MON-02).
+2027 race dates are not announced; placeholders come from 2026 (Belitung 25–26 Apr, Bintan 3–4 Oct). Re-run `strategy:` once registered. Blocks are planned one month at a time (R-MON-02).
 
 | Phase | Dates | Purpose | Hours/wk | Tests / marks |
 |---|---|---|---|---|
-| Bridge | 26 Nov – 6 Dec 2026 | Restart swim, easy-HR habit, logging, fixed strength days | 4.5–5 | CSS test done Wed 2 Dec (2:22/100 m) · Sun 6 Dec full rest |
-| Base 1 | 7 Dec – 3 Jan | Consistency, all easy + strides; long ride builds toward 9 Jan (R-EVT-07); fuel products tested | 4.5–6 | **Deload 21–27 Dec (holiday, 25–26 Dec off)** · 28 Dec–3 Jan normal (1 Jan off), 2 h ride Sat 2 Jan |
-| Base 2 | 4 Jan – 31 Jan | 100 km ride Sat 9 Jan; tests; SWM-C and SWM-OW start; first brick; uphill-treadmill easy runs; strength rotation A/B/C | 5.5–6.5 loading (7.2 event week) | 9 Jan ride · **CSS Thu 14 Jan · run TT Tue 19 Jan** · deload 25–31 Jan · monthly recap 1 Feb |
-| Build 1 | 1 Feb – 28 Feb | 1 quality/week chosen by data (R-INT-11: RUN-UTQ, SWM-C+, BIK-Q when trainer + BIK-T), weekly easy brick, 3rd swim if gate passes; gut training; monthly T1/T2 practice | per R-VOL-08 (~6–7) | 1500 m pool by 28 Feb · CSS · brick check |
-| Build 2 | 1 Mar – 28 Mar | Race-pace work, long ride → 2 h+, long run 75–90 min, OW when safe; heat block starts ~15 Mar; steady-after-intervals allowed (R-INT-10); B-race registered if one exists | per R-VOL-08 | Lebaran 2027 flex · run TT + CSS + BIK-T · HEAT-C #1 |
-| Specific | 29 Mar – 14 Apr | 2–3 BRK-R with full race fuel, timed T1/T2 and PRE-R; B-race if one exists; set race targets and time budget | hold | BRK-R ~3–4 Apr · SWEAT-T repeat · HEAT-C #2 · re-estimate time budget |
-| Taper | ~15 – 24 Apr (7–10 days) | Shed fatigue, ≥3 short race-time exposures/week, lock kit, fuel, pacing, routine; carb load the day before; race-week checks | ~70% → ~45%, same session count | Nothing new (G7) |
-| **A1** | **~24–25 Apr 2027** | Belitung Olympic (~3:00–3:15 for Matt), 1.5 / 40 / 10 km, start 07:00 (2026); expect non-wetsuit, hot | – | TBC: date, wetsuit, water temp, cutoffs, aid stations, transition layout |
-| Recovery | 26 Apr – 9 May | Easy, review, re-plan | 2–4 | `review:` + `strategy:` |
-| Base 3 → A2 | 10 May – Oct 2027 | Bigger base → Olympic #2 + 1–2 sprints for experience | per R-VOL-08 | tests in deloads |
-| Transition | Nov 2027 | Off-season, decide on a 70.3 | 2–4 | 70.3 gate (Section 10) |
+| Base 1 | to 3 Jan 2027 | Consistency, all easy | ~4.7 (31 Dec + 1 Jan off) | 2 h ride Sat 2 Jan |
+| Base 2 | 4–31 Jan | 100 km ride, tests, first brick | 5–6.5 loading, 7.3 event week, 4.4 deload | **9 Jan ride · CSS Thu 14 Jan · run TT Tue 19 Jan** · recap 1 Feb |
+| Build 1 | 1–28 Feb | Run to 12 km, swim 1500 m continuous, one hard run/week | per R-VOL-08 (~5.5–6.2, deload 4.2) | 1500 m pool · CSS (other day) · 8-min bike check |
+| Build 2 | 1–28 Mar | Race pace, bricks, open-water skills; heat block from ~15 Mar | per R-VOL-08 (~6–6.5) | run TT · CSS · BIK-T, max 2 in one week · Lebaran flex |
+| Specific | 29 Mar – 14 Apr | 2 × BRK-R with full race fuel; race targets set | hold | last BRK-R ≥10 days before the race |
+| Taper | ~15–24 Apr (7–10 days) | Shed fatigue, lock kit, fuel, pacing | ~70% → ~45%, same session count | Nothing new (G7) |
+| **A1 Belitung** | **~24–25 Apr 2027** | First Olympic: finish strong, learn. Target <3:20, stretch 3:15 | – | non-wetsuit expected, hot, rolling bike |
+| Recovery | 2 weeks after | Easy, review | 2–4 | write the 6 race notes the same night (below) |
+| Base 3 | mid-May – June | Swim and bike base; long run 12 → 14 km | 5–6 | tests in deloads |
+| Build 3 | July – mid-Aug | Quality on the weakest leg + **uphill bike work** | 6–7 if gates pass | BIK-GEAR and BIK-Q in turn, hilly route monthly if possible |
+| Specific 2 | late Aug – mid-Sep | Race pace, race rehearsal on a hilly route | hold | 2 × BRK-R |
+| **A2 Bintan** | **~early Oct 2027** | **Main goal (Matt, 28 Dec)** | – | target set from Belitung data |
 
-### Long ride build to 9 Jan (R-EVT-07)
-| Weekend | Long ride (HR ≤145) | Fuel |
+- **Six notes after Belitung:** split per leg, T1 and T2, carbs per hour, fluid, stomach 0–10, when it got hard. The leg furthest off plan becomes the July focus.
+- **Maybank Marathon (~Aug, date estimated), if Matt gets a slot:** 10K, counted as hard. A half costs ~2 weeks of the key Bintan phase; no full. **BTS 35K:** after Bintan, date not checked. Advice, Matt decides when he has a slot.
+- The uphill bike block, the 12 km hold and the A1-to-A2 steps are practitioner / own planning (M12 §4, M14 §7).
+
+### Long-run ladder (Matt, 28 Dec; R-VOL-06)
+| Date | Distance | ≈ time |
 |---|---|---|
-| 28–29 Nov | 60–75 min | water; snack before if >75 min |
-| 5 Dec | 75 min (done 4 Dec: 97 min) | 30 g carbs in the ride |
-| 12–13 Dec | 90 min (done 10 Dec: 106 min, 12 Dec: 84 min) | 30–60 g/h |
-| 19–20 Dec | 105 min (done 19 Dec: 107 min, avg HR 156 → too hard) | 30–60 g/h + SWEAT-T |
-| 21–27 Dec (deload, holiday) | none | – |
+| Sun 3 Jan | 7 km | ~52 min |
+| Sun 10 Jan | off or ≤5 km (day after 100 km) | ≤35 min |
+| Sun 17 Jan | 8.5 km | ~64 min |
+| Sun 24 Jan | 10 km | ~75 min |
+| Sun 31 Jan (deload) | ≤8.2 km | ~50–60 min |
+| February | 10 · 11 · 12 · 10 km (proposal, final after the 1 Feb recap) | 70–95 min |
+| March | 12 · 12 · 12 · 9 km (8–9 km in weeks with a hard Saturday brick) | 65–95 min |
+| April before Belitung | 10–12 km, then down | – |
+| May → Bintan | 12 → 14 km if the two months before went well | – |
+
+### Long ride to 9 Jan (R-EVT-07)
+| Date | Ride | Fuel |
+|---|---|---|
 | **Sat 2 Jan** | **2 h, HR ≤145** | 40–60 g/h, sodium, same products as 9 Jan |
-| **Sat 9 Jan** | **100 km easy (~3:40–4:00)** | 40–60 g/h from the first hour, sodium 300–600 mg/h, weigh before/after |
-
-### Long-run ladder (R-VOL-06; longest of last 30 days +10%)
-| Date | Cap | ≈ time at easy pace |
-|---|---|---|
-| Sun 27 Dec | 6.2 km | ~42 min |
-| Sun 3 Jan | 6.8 km | ~46 min |
-| Sun 10 Jan | ≤5 km, optional (day after 100 km) | ~35 min |
-| Sun 17 Jan | 7.5 km | ~50 min |
-| Sun 24 Jan | 8.2 km | ~55 min |
-| Sun 31 Jan (deload) | 8.2 km, no increase | ~50 min |
-- If an Outpace run was done but not recorded, upload it; the cap then resets from the real longest run.
-
-### Longer ladder (R-PER-04, R-PER-05)
-| Period | Target | Weekly hours | Gate to move on |
-|---|---|---|---|
-| Nov 2026 – Apr 2027 | Olympic A1 (Belitung) | 4.5–6.5 (R-VOL-08) | finish healthy |
-| May – Oct 2027 | Olympic A2 + 1–2 sprints | 5–7 | ≥12 weeks at ≥6 h with gates passing |
-| Nov 2027 – early 2028 | off-season → base | 4–7 | 70.3 gate items 3–7 |
-| ~2028 (20–24-week build) | first 70.3, finish-focused | avg ~7–9, peak ~10–11 | finish healthy |
-| 2029 | 70.3 #2 or racing it; decide on Ironman | 8–10 | Matt's call + data |
-| 2030+ (earliest) | Ironman | not researched | ≥1 healthy 70.3 season |
+| **Sat 9 Jan** | **100 km easy (calendar 3:45, plan for 4 h+)** | 40–60 g/h from the first hour, sodium 300–600 mg/h, weigh before/after |
 
 ---
 
@@ -124,10 +134,10 @@ Research "3-zone" model: Z1 below VT1, Z2 between thresholds, Z3 above the secon
 |---|---|---|
 | Easy cap | ≤155 bpm (Matt, 28 Dec 2026) → retest: last "comfortable" stage HR, max 160 bpm | R-INT-01 |
 | Self-check | can say a full sentence comfortably | R-RUN-02 |
-| Uphill treadmill Z2 | incline 4–6% (max ~10%), speed so HR ≤ cap (~6–7.5 km/h); raise grade before speed | R-RUN-10 |
+| Uphill treadmill Z2 | incline 4–6% (max 8%), speed so HR ≤ cap (~6–7.5 km/h); add minutes before grade | R-RUN-10 |
 | Intervals zones | Z1 <161 · Z2 161–170 · Z3 170–180 · Z4 180–190 · Z5 190+ | LTHR 191 / max 210 unverified (highest recorded 201) |
 | Threshold intro | 175–185 bpm (~5:50–6:15/km in heat); on the uphill treadmill by RPE 7, HR starts lower and drifts up | estimate; RUN-T sets it |
-| Olympic race run | km 1–2 ≥~5:55/km at RPE 6, then RPE 7; HR = early ceiling only | R-RACE-03 |
+| Olympic race run | plan ~6:10–6:30/km (R-RACE-07); km 1–2 at RPE 6 and never faster than ~5:55/km, then RPE 7; HR = early ceiling only. Update after the 19 Jan TT | R-RACE-03 |
 - Off the bike expect ~7–12% slower than fresh; first ~0.5–1 km feels uncoordinated (M5).
 
 ### Swim (R-SWM-03)
@@ -137,7 +147,7 @@ Research "3-zone" model: Z1 below VT1, Z2 between thresholds, Z3 above the secon
 | Easy / technique | RPE 3–4 |
 | Aerobic continuous | CSS + 5–10 s/100 m = 2:27–2:32/100 m · RPE 4–5 |
 | Endurance intervals | CSS + 4–6 s/100 m = 2:26–2:28/100 m |
-| CSS intervals | CSS ±2 s/100 m = 2:20–2:24/100 m, 10–20 s rest, never continuous |
+| CSS intervals | CSS ±2 s/100 m = 2:20–2:24/100 m, 10–25 s rest, never continuous |
 | 1500 m race pace | slower than CSS; even after a controlled first 100–200 m |
 - Test notes (2 Dec): 400 m at 2:10/100 m average but a negative split (~2:13 → 2:05 per 100 m, from the pool stream, approximate); 200 m at 1:58/100 m, even; rest between them 6:27 (protocol ≥8–10 min). Cross-check 0.92 × 400 m speed = 2:21/100 m. Wrist HR 127–131 bpm average, not used (R-SWM-11). Set Intervals swim threshold pace to 0.704 m/s.
 
@@ -146,11 +156,9 @@ Research "3-zone" model: Z1 below VT1, Z2 between thresholds, Z3 above the secon
 |---|---|
 | Easy / endurance | HR ≤145 bpm · RPE 3–4 |
 | Race effort (Olympic) | RPE 6–7, steady, no surges in the last 5 km; HR as early ceiling (drifts late) |
-| BIK-Q | bike-threshold HR range · RPE 7–8 |
-| Bike threshold HR | TBD: BIK-T avg HR last 20 min |
-| FTP | 196 W (COROS, set in Intervals); power targets only once a power source exists and BIK-T confirms |
+| Hard sets (BIK-Q, BIK-SS, BIK-3015) | by feel: hardest effort that stays even to the last rep; HR is written down, not chased |
+| Bike threshold HR | TBD: BIK-T avg HR last 20 min. FTP 196 W is a COROS estimate; power targets only with a power source |
 | Saddle height | ~25–30° knee flexion at bottom dead centre (R-INJ-05) |
-| Future 70.3 (with power) | practitioner IF 0.83–0.87, VI ≤1.05 |
 
 ### Race intensity (R-RACE-08)
 | Leg | Expected for an age-group Olympic |
@@ -165,12 +173,12 @@ Research "3-zone" model: Z1 below VT1, Z2 between thresholds, Z3 above the secon
 ### Fuel & heat numbers (R-NUT, R-HYD, own arithmetic at 75 kg)
 | Item | Value |
 |---|---|
-| Daily carbs, normal day (4–6 h band) | 3–5 g/kg ≈ 225–375 g |
+| Daily carbs, normal day (4–6.5 h band) | 3–5 g/kg ≈ 225–375 g |
 | Daily carbs, long ride / brick / 2-session day | 5–7 g/kg ≈ 375–525 g |
 | Protein | ~1.6 g/kg ≈ 120 g/day; 4 × 20–25 g |
 | Race breakfast | ~1–2 g/kg carbs ≈ 75–150 g, 2–3 h before |
 | Day-before carb load | ~8–10 g/kg ≈ 600–750 g, low fibre (tested first) |
-| Race bike carbs | ~60 g/h (~80 g total) |
+| Race bike carbs | ~60 g/h (~85–90 g total) |
 | Caffeine (optional) | 3 mg/kg ≈ 225 mg, 45–60 min before |
 | Likely sweat rate | ~1.9 L/h (1.4–2.4) until SWEAT-T measures it |
 | Allowed loss in long sessions/races | ≤~2–3% BM ≈ ≤1.5–2.25 kg |
@@ -181,111 +189,79 @@ Research "3-zone" model: Z1 below VT1, Z2 between thresholds, Z3 above the secon
 | Test | When | G1? |
 |---|---|---|
 | RUN-VT1 | test 1 done 9 Dec (comfortable to ~155–160, recalled); test 2 when a normal week allows; retest after Build 2 | no |
-| CSS | Wed 2 Dec (done: 2:22/100 m) · **Thu 14 Jan** · 22–28 Feb · 22–28 Mar | yes |
+| CSS | **Thu 14 Jan** · 22–28 Feb · 22–28 Mar | yes |
 | Run 30-min TT | **Tue 19 Jan** · 22–28 Mar · week of 10 May | yes |
-| BIK-T | within 2 weeks of trainer, then every 6–8 weeks | yes |
+| BIK-T | after the saddle check, then every 6–8 weeks | yes |
 | SWEAT-T | 2 Jan and 9 Jan rides, 1× more before Build 1 ends, 1× in Specific | no |
+| BIK-CHK (8 min by feel) | monthly, deload week, same trainer setup | no |
+| SWM-V (video) | every 4 weeks, deload week | no |
 | HEAT-C | every 2 weeks in the heat block | no |
 | Brick check (R-MON-07) | every 4 weeks from the first brick (23 Jan) | no |
-| Timed T1/T2 | ≥2 BRK-R in Specific | inside BRK-R |
-| 1500 m continuous swim | pool by 28 Feb · OW in Specific | – |
-- No strength the day before any G1 test (R-STR-02). No test in the 3 days after the 9 Jan ride.
+| Timed T1/T2 | monthly at home (TRN-R) · both BRK-R | no |
+| 1500 m continuous swim | pool by 28 Feb, not on the CSS day · OW in Specific | – |
+- No strength the day before any G1 test (R-STR-02). No test in the 3 days after the 9 Jan ride. Max 2 tests in one week (G1); spread the March ones.
 
 ---
 
 ## 4. Monthly framework
-Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 deload, R-VOL-03) and pushed to Intervals in one go (G10). Weeks still run Monday–Sunday. Missed sessions stay missed (G6). Recap on the 1st of each month (R-MON-02).
+Plans are built per month (3 loading weeks + 1 deload, R-VOL-03) and pushed to Intervals in one go (G10). Weeks run Monday–Sunday. Missed sessions stay missed (G6). Recap on the 1st (R-MON-02).
 
-### Week template (loading week)
-| Day | Session | Time | Hard? | Rules |
+### Default week (sizes in "Baca ini aja", R-VOL-07)
+| Day | Session | Rules |
+|---|---|---|
+| Mon | Rest (weekly weigh-in) | R-REC-01, R-NUT-08 |
+| Tue | AM run: quality or RUN-UTZ / RUN-ES · PM gym, full | R-RUN-05, R-STR-10 |
+| Wed | ★ Swim, technique | R-SWM-02 |
+| Thu | AM bike 45 min on the trainer · PM gym, short | R-BIK-03, R-STR-06 |
+| Fri | Swim, long | R-SWM-04 |
+| Sat | ★ BIK-L + 10 min run (BRK-1) | R-BIK-04, R-BRK-01 |
+| Sun | ★ RUN-OP Outpace long run; organiser day = full rest | G3, R-VOL-06 |
+- ★ = protected. The flex sport (basketball, bouldering, padel) replaces an optional easy session (R-VOL-09).
+- Gym after work: finish ≥2 h before bed (M14-F07, moderate).
+- Strength and sessions >75 min: small carb snack first (R-NUT-04). RPE after every session (R-MON-03).
+
+### Hard-session budget, all sports together (max 2/week, ≥48 h apart; R-INT-05)
+| Block | Hard 1 | Hard 2 | Thursday bike | Swim |
 |---|---|---|---|---|
-| Mon | Rest (weekly weigh-in, R-NUT-08) | – | – | R-REC-01 |
-| Tue | ★ RUN-UTZ / RUN-ES (or week's quality/test) → STR (A/B/C rotation) | 30–50 + 25–35 min | test/quality only | R-RUN-10, R-STR-10 |
-| Wed | ★ Swim (SWM-A/B; SWM-C from Base 2) (→ STR if Tue was a test) | 35–40 min | no | R-SWM-02, R-SWM-08 |
-| Thu | Swim or BIK-E (+ MOB-10) | 35–50 min | no | R-SWM-01, R-STR-11 |
-| Fri | ★ Swim (SWM-B/OW) → STR, or BIK-E → STR | 35–50 + 25–35 min | no | R-STR-10 |
-| Sat | ★ BIK-L (+ BRK-1 from Base 2) or RUN-OP if Outpace is Saturday · flex sport (optional) | 60–120 min | no | R-BIK-04, R-VOL-09 |
-| Sun | ★ RUN-OP (or BIK-L); organiser day = full rest | 40–60 min | only if it turns into racing | G3, R-RUN-03, R-VOL-06 |
-- ★ = core session (R-VOL-09): if the week falls apart, do these first.
-- Strength 2×/week, rotating A/B/C so each template comes back every 1–2 weeks (R-STR-10). MOB-10 2–3×/week after an easy session (R-STR-11).
-- Strength days and any session >75 min: small carb snack first (R-NUT-04). Long ride >75 min: 30–60 g/h carbs (R-NUT-02).
-- G5 red flags only: illness/chest/fever → no training; sleep <5 h or 2 nights <6 h → that day's hard session becomes easy. Otherwise the plan runs as written.
-- RPE after every session (R-MON-03).
-- Test weeks: no strength the day before the test.
+| January | CSS test 14 Jan / run TT 19 Jan | spare | easy | technique + continuity, SWM-C from 20 Jan |
+| February | Tue RUN-UTQ (from week 2) | spare, for an Outpace run that turns hard | BIK-E / BIK-CAD / BIK-GEAR | technique + 1500 m ladder |
+| March, odd weeks | Tue RUN-Q1 | spare | BRK-S | SWM-C + SWM-OW |
+| March, even weeks | Thu BIK-Q or BIK-SS (Tue run easy) | Sat BRK-2, Sunday 8–9 km easy | that is hard 1 | technique + SWM-OW |
+| 1–14 April | Tue short threshold | Sat BRK-R | easy | short race pace + SWM-OW |
+| Taper | 2–3 short race-pace touches | – | easy | short, same frequency |
+- February quality goes to the run first (Matt); check again after the 14 and 19 January tests (R-INT-11). Rough arithmetic says transitions and swim are the cheapest minutes (M14 §3).
+- SWM-C (≤10 min at CSS) is not a hard session. Tests and races are.
+- A test uses one of the two slots, so that week drops one other hard session.
 
 ### Deload week
-- ~65–75% of the block's loading-week hours, same session count where possible, no tests unless planned, long run held (no +10%), strength 2× with one STR-L (R-VOL-03). A week with forced days off (holiday, travel) can be the deload.
+- ~65–75% of loading hours (~4h15): "Berantakan" size, but keep two swims and shorten the bike. No hard sessions except planned tests. Long run not longer than the last one. Strength 2×, one STR-L (R-VOL-03).
 
-### January 2027 block (pushed 21 Dec)
+### January 2027 block (in the calendar, unchanged)
 | Week | Type | Planned h | Key sessions |
 |---|---|---|---|
-| 22–27 Dec | deload / holiday | ~3.7 | 25–26 Dec off · Outpace ≤6.2 km |
-| 28 Dec – 3 Jan | normal | ~5.7 | 1 Jan off · 2 h ride Sat 2 Jan · Outpace ≤6.8 km |
-| 4–10 Jan | event | ~7.2 | 100 km ride Sat 9 Jan · Outpace optional ≤5 km |
-| 11–17 Jan | tests | ~4.8 (+ flex) | CSS Thu 14 Jan · Outpace ≤7.5 km |
-| 18–24 Jan | loading peak | ~6.3 | run TT Tue 19 Jan · SWM-C · first brick · Outpace ≤8.2 km |
-| 25–31 Jan | deload | ~4.4 | Outpace ≤8.2 km held |
-- January loading-week average ~6.1 h vs December completed average 4.5 h; without the event-week extra ~+15–25%. CTL target 22.8 → ~26–27 by 24 Jan (own arithmetic, R-VOL-08).
+| 28 Dec – 3 Jan | normal, 31 Dec + 1 Jan off | ~4.7 | 2 h ride Sat 2 Jan · Outpace 7 km |
+| 4–10 Jan | event | ~7.3 | 100 km ride Sat 9 Jan · Outpace off or ≤5 km |
+| 11–17 Jan | tests | ~5.0 (+ flex) | CSS Thu 14 Jan · Outpace 8.5 km |
+| 18–24 Jan | loading peak | ~6.6 | run TT Tue 19 Jan · SWM-C · first brick Sat 23 · Outpace 10 km |
+| 25–31 Jan | deload | ~4.4 | Outpace ≤8.2 km |
 
-### Phase changes
-- Base 2: SWM-C (≤10 min at CSS) + SWM-OW; first BRK-1 23 Jan; cue phrases in key sessions (R-MEN-01).
-- Build: one quality/week chosen by data (R-INT-11): RUN-UTQ, BIK-Q (trainer + BIK-T), or a bigger SWM-C; race-effort brick every 1–2 weeks; Fri STR-L before a hard brick; gut training; monthly T1/T2 practice (R-BRK-02).
-- Build 2+: steady 10–20 min after interval sessions allowed (R-INT-10).
-- Heat block (~15 Mar → taper): 2–3 easy sessions/week moved to ~08:00–09:30 (R-HYD-06), no extra volume.
-- Specific: BRK-R with timed transitions and the full pre-race routine (R-MEN-02); B-race 4–8 weeks out if one exists (R-EVT-06).
-
-### Runs by phase (R-RUN-01, R-RUN-03, R-BRK-01)
-| Phase | Tue | Long run | Brick run | Run h/week |
+### Volume by phase
+| Phase | Run | Swim | Bike | Strength |
 |---|---|---|---|---|
-| Base 1–2 | RUN-UTZ / RUN-ES (+ tests) | ladder 6.2 → 8.2 km (Section 2) | 10 min from 23 Jan | ~1.2–1.8 |
-| Build 1–2 | quality by data or RUN-UTZ | 60–90 min (ladder +10%) | weekly; race-effort every 1–2 wks | ~2–2.5 |
-| Specific | race-pace off the bike | 75–90 min | 2–3 × BRK-R | ~2–2.5 |
-| Taper | short + race-pace touches | shorter | 1 short | ~1–1.3 |
-
-### Swims by phase
-| Phase | Swim 1 | Swim 2 | 3rd swim |
-|---|---|---|---|
-| Base 1 | SWM-A | SWM-B | – |
-| Base 2 | SWM-A / SWM-C | SWM-B / SWM-OW | – |
-| Build 1–2 | SWM-C | SWM-OW → 1500 m non-stop | SWM-A (first add) |
-| Specific | SWM-C | SWM-OW / SWM-OWS (swim-start plan, R-MEN-05) | SWM-A |
-- All volume freestyle; breaststroke only in short bursts (R-INJ-03).
-
-### Rides by phase
-| Phase | Weekday | Weekend long ride | Bike h/week |
-|---|---|---|---|
-| Base 1 | BIK-E 45 min | BIK-L 60 → 120 min (R-EVT-07 build) | ~1.5–2.5 |
-| Base 2 | BIK-E (BIK-T when trainer arrives) | 9 Jan 100 km, then BIK-L 75–90 min + BRK-1 | ~2–2.5 (event week ~4) |
-| Build 1–2 | BIK-Q / BIK-E alternate | BIK-L 90–120 min + brick, race fuel | ~2–2.5 |
-| Specific | BIK-Q or BIK-SS | BIK-L ~2 h or BRK-R | ~2.5 |
-
-### Strength by phase (R-STR-05, R-STR-10)
-| Phase | Sessions | Main lifts | Plyo (G2b) |
-|---|---|---|---|
-| Base 1–2 | 2 of STR-A/B/C (rotating) | 2–3 × 8–12 @ RPE 6–7 | his current stage, low volume; +1 new type per 2 weeks |
-| Build 1 (gate: heavy strength) | 2 of A/B/C, A and B go heavy | 3–4 × 4–6 @ RPE 7–8 on 1–2 lifts | +1 new type per 2 weeks |
-| Build 2 | heavy A or B + STR-L or C | 2–3 × 4–6 | maintain |
-| Specific | STR-A + STR-L | 2 × 3–5 | low volume |
-| Taper | last heavy ≥7 days out · race week 2 × STR-L, last ≥72 h out | 1–2 sets | pogo/A-skip only |
-
-### Race week (A1, R-TAP-01, R-TAP-04, R-RACE-02, R-REC-06, R-MEN-02–04)
-| When | Do |
-|---|---|
-| −7 days | Read the athlete guide: check-in, briefing, transition hours, course maps, cutoffs, wetsuit rule; finalise TRN-R checklist and PRE-R; tiered goals written |
-| −7 to −1 | Taper sessions, same count, short race-pace touches; 2 × STR-L (last ≥72 h out); hygiene, avoid sick contacts (R-REC-05) |
-| Any day | Unintentional weight loss, unusual fatigue, or feeling slower → G5/G9 check, not "nerves" |
-| −3 and −2 nights | Extra time in bed |
-| −1 day | Carb load ~600–750 g (tested), check in early, rack bike when allowed, walk swim-in → bike → bike-out and bike-in → run-out with landmarks; kit decided; light work only |
-| Last night | Bad sleep is expected; plan doesn't change |
-| Race morning | PRE-R; no laptop, client calls or problem-solving; arrive ≥60 min before transition closes |
+| Base 2 | 2–3 runs, ladder above | SWM-A + SWM-B, SWM-OW | BIK-E + BIK-L | 2×, 2–3 × 8–10 @ RPE 6–7 |
+| Build 1 | hard run 35 min + long run + brick 10 min | technique + ladder → 1500 m | easy Thu + BIK-L 90–100 min | 2×; heavier (4–6 reps, RPE 7–8) only after the gate |
+| Build 2 | as budget table, brick 10–20 min | SWM-C + SWM-OW; 3rd swim optional | BIK-Q/SS every 2nd week + BIK-L → 2 h with 2 × 10 min RPE 6 | 2×, maintain |
+| Specific | race pace off the bike | race pace + SWM-OW / SWM-OWS | BRK-R or BIK-L | STR-A + STR-L, 2 × 3–5 on the main lift |
+| Taper | short + race-pace touches | same frequency | short | last heavy ≥7 days out; 2 × STR-L, last ≥72 h out |
+- Heat block (~15 Mar → taper): 2–3 easy sessions/week moved to ~08:00–09:30, no extra volume (R-HYD-06).
+- Cue phrases in key sessions from Base 2 (R-MEN-01); gut training from Build 1 (R-NUT-05).
 
 ---
 
 ## 5. Rules by area
 
 ### INT — intensity
-**[G1] LOCKED.** Max 2 hard sessions per week (default; number TODO in guardrails). Races, TTs, tests, hard Outpace efforts and high-HR team sports count.
-
+**[G1] LOCKED.** Max 2 hard sessions per week (Matt confirmed 2 on 28 Dec; the guardrails file still shows the default). Races, TTs, tests, hard Outpace efforts and high-HR team sports count.
 **[R-INT-01]** Easy caps: run ≤155 bpm (one talk test on 9 Dec, Matt could still talk at ~160; was 150). A second talk test may move it, max 160 bpm until a lab test. Bike ≤145 until BIK-T. Swim RPE 3–4. Walk breaks fine; uphill treadmill makes the cap easier to hold (R-RUN-10).
 - Why: VT1 for him is likely ~155–175 bpm (population ranges, unverified inputs); talk test approximates VT1.
 - Grade: moderate (ranges) · weak (talk test) · Evidence: M5-F12, F40, F41; M1-F01, F03 · Status: ACTIVE
@@ -293,16 +269,15 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 
 **[R-INT-02]** ≥75–80% of weekly time easy (below VT1). Pyramidal or polarized both fine. "Mostly easy, some moderate, a little hard." · moderate · M1-F01, F03, F04, F05, M4-F32; M9-F01, F06 · ACTIVE
 **[R-INT-03]** After a hard session/race → no hard for 48 h, never back-to-back, none after a G5 sleep flag. · practitioner · DEFAULT
-**[R-INT-04]** Hard (G1) = run ≥10 min at HR ≥180 · any race/TT/test (RUN-VT1, SWEAT-T, HEAT-C excluded) · bike ≥15 min at RPE ≥7 or BIK-Q/BIK-SS · swim >10 min at CSS or faster · RUN-UTQ · BRK-2/BRK-R · Outpace turned into racing · team sport RPE ≥7 or max HR >185. Strength isn't G1. An easy long group ride isn't G1 unless it turns into racing. · practitioner · M1-F13, F44; M5-F15 · DEFAULT
-**[R-INT-05]** Base (to 31 Jan): max 1 planned hard/week; 2nd G1 slot kept for Outpace, team sports or tests. · practitioner · DEFAULT
+**[R-INT-04]** Hard (G1) = run ≥10 min at HR ≥180 · any race/TT/test (RUN-VT1, SWEAT-T, HEAT-C excluded) · bike ≥15 min at RPE ≥7 or BIK-Q/BIK-SS/BIK-3015/BIK-SIM · swim >10 min at CSS or faster · RUN-UTQ/RUN-Q1/RUN-HILL/RUN-123 · BRK-2/BRK-R · Outpace turned into racing · team sport RPE ≥7 or max HR >185. Strength isn't G1. An easy long group ride isn't G1 unless it turns into racing. · practitioner · M1-F13, F44; M5-F15 · DEFAULT
+**[R-INT-05]** One hard budget for all sports together: max 2/week, ≥48 h apart, spread per block in the Section 4 table. Usually one is planned and the second stays free for Outpace, team sports or a test. Recreational Olympic triathletes with more high-intensity time improved less. · weak (7 athletes, correlation) · practitioner (table) · M14-F01 · ACTIVE
 **[R-INT-06]** Classify sessions by goal as well as HR time-in-zone. · weak · M1-F09, M4-F22 · ACTIVE
 **[R-INT-07]** Add one hard session type at a time; total within G1. · weak · M1-F06, F33 · ACTIVE
 **[R-INT-08]** Bike zones from BIK-T, never from run LTHR. · weak · M1-F12, M4-F04 · ACTIVE
 
-**[R-INT-09]** Threshold design: 20–40 min total work per session; intervals ≤5–6 min with work:rest ~3:1 to 1.5:1 (e.g. 4–5 × 5 min, 1–2 min easy); controlled (RPE 7, "Z3 into Z4"), paced by effort, not HR; optional 4–6 × 20–30 s fast after flat threshold sessions, none after uphill-treadmill threshold.
-- Why: long intervals run too hard break athletes down without extra benefit; shorter controlled reps keep the stimulus aerobic.
-- Grade: practitioner · weak (elite correlation) · Evidence: M9-F03, F04, F06 · Status: DEFAULT (researched, no trial)
-
+**[R-INT-09]** Hard-run design: 15–40 min of hard work per session, starting at 3 × 5 min; threshold intervals ≤5–8 min with work:rest ~3:1 to 1.5:1; controlled (RPE 7), paced by effort, not HR; never all-out. RUN-HILL and RUN-123 are shorter by design.
+- Why: in recreational runners shorter, controlled hard sessions matched longer ones; holding back slightly gave the same 5 km gain as all-out.
+- Grade: moderate (short sessions) · weak (holding back) · practitioner (exact format) · Evidence: M12-F01–F05; M9-F03, F04, F06 · Status: ACTIVE
 **[R-INT-10]** Steady 10–20 min at low–mid Z3 (RPE 5–6) after an interval session with 10–20 min of hard work, then very easy cool-down. Build 2 onward only; bonus, skipped when tired, niggly or after a G5 flag.
 - Grade: practitioner · Evidence: M9-F08 · Status: DEFAULT (not before Build 2)
 
@@ -312,30 +287,28 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 ### VOL — volume & progression
 **[G4] LOCKED.** Start ~4–6 h/week. One change per week (volume OR intensity, not both in the same week). Load rises month to month through R-VOL-08 when Matt says go AND the monthly recap agrees.
 
-**[R-VOL-01]** Band follows R-VOL-08. January block: loading weeks ~5.5–6.5 h, event week ≤~7.5 h, deload ~4–4.5 h, all sports included. · practitioner · DEFAULT
+**[R-VOL-01]** Hours follow R-VOL-08. January: 5–6.5 h loading, 7.3 h event week, 4.4 h deload, all sports included. Never above "Penuh" (6h25) without a passed gate. · practitioner · DEFAULT
 **[R-VOL-02]** Within a block: one variable per week (G4); no 10%-per-week rule. · moderate · M1-F24, F25, F26; M7-F12; M9-F12 · ACTIVE
 **[R-VOL-03]** 3 loading weeks + 1 deload (~65–75%, tests here when possible); movable; a week with forced days off can be the deload; illness or 2–3 bad days in a row → unplanned easy week. · practitioner · M1-F22, F23, F29; M9-F15, F16 (no trial exists) · DEFAULT
 **[R-VOL-04]** Load ratio >1.3 → read in the recap; if paired with illness or sleep G5 flag → easy/rest that day. · moderate · M1-F26, F27, F29; M7-F13 · ACTIVE
 **[R-VOL-05]** Base time split ≈ swim 25% · bike 35% · run 28% · strength 12%. · practitioner · M1-F11, F16, M3-F20, M5-F02, F03, M8-F01, F02 · DEFAULT
-**[R-VOL-06]** No run >10% longer (distance) than the longest of the last 30 days. · moderate · M1-F25, F26, M5-F09, M7-F12; M9-F13 · ACTIVE · Fit: ladder 6.2 → 6.8 → 7.5 → 8.2 km (Section 2).
-**[R-VOL-07]** Squeezed week → core sessions only (R-VOL-09), never zero; never stack. · weak · M1-F30, F35 · ACTIVE
-
-**[R-VOL-08]** Monthly progression. Next block's loading-week hours = this block's *completed* loading-week average +10–15% (max +0.75 h/week), if the monthly gate passes: ≥80% of core sessions done · ≤3 sick days · monthly sleep average ≥6.5 h. Sleep average 6.0–6.5 h → half step (+5–7%). ≥2 gate items failed → repeat the same level. CTL target +3–5 per month. Event weeks (e.g. 9 Jan) are allowed above the band once per block. The recap on the 1st gives the verdict (NAIK / NAIK SETENGAH / ULANG).
+**[R-VOL-06]** No run >10% longer (distance) than the longest of the last 30 days. · moderate · M1-F25, F26, M5-F09, M7-F12; M9-F13 · ACTIVE
+- Exception, Matt's call (28 Dec): 3 Jan 7 km, 17 Jan 8.5 km, 24 Jan 10 km, i.e. about +37%, +21%, +18%. If one is missed, repeat the last completed distance; don't jump. Hold at 12 km until Belitung (practitioner, M12-F12–F14).
+**[R-VOL-07]** Four week sizes: Penuh 6h25, Normal 5h30, Berantakan 4h20, Darurat 2h35 (table in "Baca ini aja"). Choose on Monday, shrink any time.
+- Drop order: Thu easy bike → extras (strides, mobility, accessories) → gym to 20 min → shorten Sat and Sun → second swim → Tue hard run. Protected: Saturday, Sunday, one swim.
+- Strength stays 2× in every size (G2(c)); Darurat = 2 × STR-H at home, on top of the 2h35.
+- Short on time: shorten a hard session, don't soften it. Never stack. After two Berantakan weeks in a row go to Normal, not Penuh. Never 7 days empty.
+- Grade: moderate (sessions can move or be split; ≥7-day gaps cost 5–8% in marathoners) · practitioner (sizes and drop order) · Evidence: M14-F02, F03, F04, F08; M12-F23; M1-F30, F35 · Status: ACTIVE
+**[R-VOL-08]** Monthly progression. Next block's loading-week hours = this block's *completed* loading-week average +10–15% (max +0.75 h/week), if the monthly gate passes: ≥80% of protected (★) sessions done · ≤3 sick days · monthly sleep average ≥6.5 h. Sleep average 6.0–6.5 h → half step (+5–7%). ≥2 gate items failed → repeat the same level. CTL target +3–5 per month. Event weeks (e.g. 9 Jan) are allowed above the band once per block. The recap on the 1st gives the verdict (NAIK / NAIK SETENGAH / ULANG).
 - Why: no trial supports a specific weekly % (10%/week vs ~24%/week gave the same injury rate; >30% in 2 weeks raised some injury types); triathlon coaches ramp ~10–20 CTL per 4-week block for trained athletes, so +3–5/month is the conservative end for CTL ~23; Matt wants visible monthly progress.
 - Grade: moderate (no-protection of 10% rule) · practitioner (the % and the gate) · Evidence: M9-F12, F13, F15, F16; M1-F24–F26 · Status: DEFAULT
-
-**[R-VOL-09]** Core vs optional. Each week marks core sessions (★: Outpace long run, long ride, 1–2 swims, 1 run + strength day); optional sessions fill the rest. One weekly flex slot (basketball, bouldering, padel, ≤60 min) can replace an optional easy session; it counts as load (RPE × min) and as G1 if RPE ≥7 or HR >185.
-- Grade: weak (other sports as load) · practitioner · Evidence: M1-F13, F44; M9-F20 · Status: DEFAULT
+**[R-VOL-09]** Protected sessions (★): Saturday bike + run, Sunday Outpace, one swim. One weekly flex slot (basketball, bouldering, padel, ≤60 min) can replace an optional easy session; it counts as load (RPE × min) and as G1 if RPE ≥7 or HR >185. · weak (other sports as load) · practitioner · M1-F13, F44; M9-F20; M14-F08 · DEFAULT
 
 ### PER — periodization
 **[R-PER-01]** Base → Build → Specific → Taper, 3 + 1 blocks, planned one month at a time. · weak · M1-F17–F21 · ACTIVE
 **[R-PER-02]** Dates are placeholders until registration; re-run `strategy:` then. · practitioner · DEFAULT
-**[R-PER-03]** After A1: 2 weeks recovery → Base for A2; no 70.3 prep before A2. · practitioner · DEFAULT
-
-**[R-PER-04]** 70.3 timing: earliest first 70.3 ≈ 2028, only after the 70.3 gate (Section 10). Build 20–24 weeks averaging ~7–9 h/week (peak ~10–11 h), long ride as the cornerstone session, finish-focused first. Ironman not before a healthy 70.3 season (earliest ~2030).
-- Why: first-time 70.3 age-groupers with 1–4 years of sport finished after 24 weeks at ~6.8 h/week; recreational prep in a review was 20–24 weeks at 6.5–11.5 h/week; bike fitness is the strongest 70.3 predictor; no study sets years between distances.
-- Grade: weak · practitioner (years) · Evidence: M8-F13, F14, F16, F18 · Status: ACTIVE
-
+**[R-PER-03]** After Belitung: 2 easy weeks → base → quality on the weakest leg → Bintan, the main goal of 2027 (Matt). From July: uphill bike work, because user-made maps suggest Bintan climbs more (~368 m vs ~272 m over 40 km; not official). · practitioner · weak (route) · M14-F14, §7 · DEFAULT
+**[R-PER-04]** No 70.3 before ~2028 and not before Bintan; no Ironman before a healthy 70.3 season. Details in research M8. · weak · practitioner (years) · M8-F13, F14, F16, F18 · ACTIVE
 **[R-PER-05]** Hours aren't the goal: never raise the band above what life allows to "earn" a long race. Consistency and race experience come first.
 - Grade: weak · Evidence: M8-F13, F16, F17; M9-F17 · Status: ACTIVE
 
@@ -344,14 +317,13 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 - Grade: strong (general) · weak (tri) · practitioner (strength/heat timing) · Evidence: M1-F31, F32, F33, F36; M2 §8.3; M6-F28, F37; M8 §4.5 · Status: ACTIVE
 
 **[R-TAP-02]** B/C event → 1–2 easy days before, 2–3 after; counts G1; no heavy legs 48 h before. Rehearse race breakfast, fuel, caffeine, transitions, routine and cue phrases (G7). · practitioner · DEFAULT
-**[R-TAP-03]** Future 70.3: taper ~10–14 days. · weak · M1-F31, F32, F34 · ACTIVE
 **[R-TAP-04]** Final-week red flags: unintentional weight loss, unusual fatigue, or a sense of declining performance in race week → treat as G5/G9 flags, not as nerves. · weak · M8-F16 · ACTIVE
 
 ### SWM — swim
-**[R-SWM-01]** ≥2 swims/week every phase (holiday weeks may drop to 1); 3rd swim = first add; 70.3: 3. · weak · M3-F12, F20–F22, M1-F11, F32 · ACTIVE
-**[R-SWM-02]** Technique inside aerobic swimming; stroke count per 50 m; continuity before speed; +~200 m/session/block. · weak · M3-F01–F04, F12 · ACTIVE
+**[R-SWM-01]** ≥2 swims/week every phase (holiday weeks may drop to 1); 3rd swim = first add. · weak · M3-F12, F20–F22, M1-F11, F32 · ACTIVE
+**[R-SWM-02]** Technique inside aerobic swimming. Drill the first 10–15 m, then swim to the wall: always full 50s. One focus per 4 weeks, picked with the SWM-V checklist (breath → body → arm entry → pull). Track per 50 m: time and stroke count together. Continuity before speed; +~200 m/session/block. · practitioner (drills, order; no drill trial found) · weak–moderate (self-video helps technique, speed not shown) · M11-F01, F02, F06–F10; M3-F01–F04, F12 · ACTIVE
 **[R-SWM-03]** CSS test 400 → 8–10 min easy → 200; CSS for intervals with rest; aerobic at CSS + 5–10 s; judge the 400 m trend. · weak/moderate · M3-F12–F18 · ACTIVE · Fit: CSS 2:22/100 m (2 Dec 2026), provisional; 6:27 rest was short of the 8–10 min protocol, next test (14 Jan) keeps full rest and an even-paced 400.
-**[R-SWM-04]** 1500 m pool by 28 Feb, OW in Specific; weekly SWM-OW from Base 2 (sight with the breath, no push-offs, drafting). · weak · M3-F04, F19, F25, F27, F28 · ACTIVE
+**[R-SWM-04]** 1500 m in the pool by 28 Feb through the five-step ladder in SWM-B: move up when done without stopping at RPE ≤5, otherwise repeat; then OW in Specific. SWM-OW every 1–2 weeks: sight with the breath, touch the wall but don't push off, start from floating, drafting. · weak · practitioner (ladder, pool skills) · M3-F04, F19, F25, F27, F28; M11-F14, F15 · ACTIVE
 **[R-SWM-05]** OW only when safe; any swim: chest pain, breathlessness, dizziness, panic → stop, float, signal, get out; G9. · moderate · M3-F40 · ACTIVE
 **[R-SWM-06]** Non-wetsuit prep: pull buoy ≤20%; confirm Belitung water temp (wetsuit forbidden ≥22.0 °C, ≤1500 m). · rule/weak · M3-F34–F36 · ACTIVE
 **[R-SWM-07]** Swim fitness only from swimming; keep frequency; missed swim → swap within the week if a day is free, never add. · weak · M1-F11, F32, M2-F16, F17 · ACTIVE
@@ -359,83 +331,82 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 **[R-SWM-09]** Race swim (all distances): firm-but-controlled first 100–200 m, never all-out, then even pace; long course deliberately conservative; feet when safe; first 2–3 min of bike easy. · weak · M3-F27, F28, F30–F33; M8-F04, F06, F07 · ACTIVE
 **[R-SWM-10]** Warm water: key swims early/pool; race morning hydrated, shade, cold drink; water ~30 °C+ → swim conservatively. · weak · M3-F37–F39 · ACTIVE
 **[R-SWM-11]** Swim load = RPE × min; wrist HR in water unvalidated; trust pool distance, not SWOLF/OW GPS. · weak · M3-F42, M1-F29, F44 · ACTIVE
-**[R-SWM-12]** Volume 2 × 1.2–1.6 km → 2 × 2.0–2.5 km (+ optional 3rd) by Specific; 70.3: 3 × 2.0–3.0 km. · practitioner · M8-F18 · DEFAULT
+**[R-SWM-12]** Volume 2 × 1.2–1.6 km → 2 × 2.0–2.5 km (+ optional 3rd) by Specific. · practitioner · M8-F18 · DEFAULT
 
 ### BIK — bike
-**[R-BIK-01]** 2 rides/week, ~1.5–2.5 h → ~2.5 h by Specific; 70.3: 3 rides, long ride 3+ h. · practitioner · M8-F18 · DEFAULT
-**[R-BIK-02]** Outdoor: helmet, front + rear lights day and night, ~05:15 start, quiet roads, no intervals in traffic; group rides: ride your own HR. · strong (helmet) · M4-F43, F62–F67 · ACTIVE
-**[R-BIK-03]** Intensity only on the trainer, always with a fan, towel, fluids; prescribe indoor by HR + RPE. · weak · M4-F23–F29 · ACTIVE
+**[R-BIK-01]** 2 rides/week, ~1.5–2.5 h → ~2.5 h by Specific. · practitioner · M8-F18 · DEFAULT
+**[R-BIK-02]** Outdoor: helmet, front + rear lights day and night, ~05:15 start, quiet roads, no intervals in traffic. Group rides, own HR plus five rules: (1) never overlap a wheel, (2) at least one bike length behind, (3) look 3–4 riders ahead, (4) slow by soft-pedalling or sitting up, brake gently, (5) stay together and never force it at roundabouts. Tired or HR >145 → move to the back and let go. · strong (helmet) · moderate (group = more crashes) · practitioner (the five rules) · M4-F43, F62–F67; M13-F16–F18 · ACTIVE
+**[R-BIK-03]** Intensity only on the trainer, always with a fan, towel, fluids. Easy by HR, hard by feel. Compare only with the same tyre pressure, roller turns, gear and level. · weak · practitioner (setup) · M4-F23–F29; M13-F01, F12 · ACTIVE
 **[R-BIK-04]** Long ride 60 min → ~2 h by Specific (faster build in Dec for the 9 Jan event, R-EVT-07), whole ride under the easy cap, slow down when HR drifts, race-effort blocks from Build, fuel per R-NUT-02. · weak · M4-F21, F53, F57 · ACTIVE · Fit: 19 Dec avg HR 156 → hold 145 on 2 and 9 Jan.
 **[R-BIK-05]** DIY saddle check by knee angle (R-INJ-05); pro fit on triggers (pain on 2+ rides, before clip-ons, >3 h/week or >2 h long ride, equipment change). · moderate · M4-F36–F42, F44, F45; M7-F16, F17 · ACTIVE
 **[R-BIK-06]** FTP 196 W (COROS, set in Intervals 27 Nov 2026). No power meter: zones stay HR/RPE; power targets only once a power source exists and BIK-T confirms; same protocol each retest, <~10 W = noise. · moderate/weak · M4-F01–F15 · ACTIVE
 **[R-BIK-07]** Bike HR zones from BIK-T; easy keeps cap in heat, hard intervals hold RPE. · moderate/weak · M4-F04, F16–F21 · ACTIVE
-**[R-BIK-08]** BIK-Q 3–4 × 8 min at RPE 7–8 (trainer, Build+), BIK-SS lighter; chosen per R-INT-11. · weak · M4-F30–F35 · ACTIVE
+**[R-BIK-08]** Hard bike fits 45 min: BIK-Q 3 × 8 min at RPE 7–8 or BIK-SS 2 × 12 min at RPE 6, from Build 2 per the hard budget; BIK-3015 or BIK-SIM for variety. Pace = hardest effort that stays even; the format may change, the total matters more. BIK-CAD and BIK-GEAR are optional easy-day variety (low-cadence evidence conflicts). · weak–moderate · M4-F30–F35; M13-F01–F06, F09–F11 · ACTIVE
 **[R-BIK-09]** Road position through Build 1; clip-ons optional after fit, ≥8 weeks before race. · weak · M4-F47–F52 · ACTIVE
-**[R-BIK-10]** Race bike: draft rules (12 m zone, 25 s to pass); first 2–3 min easy, steady RPE 6–7, no surges, especially in the last 5 km; fuel per R-RACE-05. · weak · M4-F52–F56, M5-F27, M8-F07 · ACTIVE
+**[R-BIK-10]** Race bike: draft rule per race, re-check in the athlete guide a week before.
+- **Bintan (2026 rules):** non-draft, 7 m zone, max 15 s to pass, stop-and-go penalty without warning, wetsuits banned, cutoff 4 h 30. Official site; 7 m and 15 s re-checked 28 Dec 2026.
+- **Belitung:** World Triathlon rules: 12 m zone, 25 s to pass.
+- First 2–3 min easy, steady RPE 6–7, hold back on climbs, no surges, especially in the last 5 km; fuel per R-RACE-05.
+- Grade: official (Bintan) · rules, secondary source (Belitung) · weak (pacing) · Evidence: M14-F12, F13; M4-F52–F56; M5-F27; M8-F07 · Status: ACTIVE
 **[R-BIK-11]** Bike load = RPE × moving minutes. · weak · M4-F22 · ACTIVE
+**[R-BIK-12]** Monthly BIK-CHK: 2 min each at RPE 3, 5, 7 with the screen covered; wheel speed ÷ HR per step, same setup. Below ~8% change = noise. Not a replacement for BIK-T. · weak (tested with power) · practitioner (wheel-speed version) · M13-F07, F08 · DEFAULT
 
 ### RUN — run
 **[G3] LOCKED.** The weekly Outpace long run (Sunday, sometimes Saturday) is the fixed anchor. Social/lead pace = easy; if it turns hard, it counts toward G1. Organiser days with no training (e.g. 6 Dec 2026) = full rest, long run dropped, not stacked (G6).
 **[G12] LOCKED.** Raise cadence gradually: max +5 spm per 4-week block, metronome + strides. No big jumps.
 
-**[R-RUN-01]** 2–3 runs/week (Outpace long + easy/uphill-treadmill/quality + short brick from Base 2); brick replaces run volume; ~1.2–2.5 h by phase. · practitioner · no study exists · DEFAULT
+**[R-RUN-01]** 2–3 runs/week (Outpace long + easy/uphill-treadmill/quality + short brick from Base 2); brick replaces run volume; ~1.5–2.5 h by phase. · practitioner · no study exists · DEFAULT
 **[R-RUN-02]** Easy runs at the cap; can't talk in full sentences → slow down, walk, or add incline and slow the belt. · weak · M5-F40–F42 · ACTIVE
 **[R-RUN-03]** Outpace: own effort; racing → G1, no other hard that week; long run follows the R-VOL-06 ladder; RPE logged privately. · weak/moderate · M5-F09, F10, F15 · ACTIVE
 **[R-RUN-04]** Strides 4–6 × 20 s once a week, year-round (flat or hill strides), to keep top-end speed and economy. · practitioner · M9-F02 · DEFAULT
-**[R-RUN-05]** 1 run quality/week from Build 1 when R-INT-11 picks the run (default form: RUN-UTQ). · practitioner · M9-F03, F04 · DEFAULT
+**[R-RUN-05]** One hard run a week when the hard budget gives the slot to the run: ~35 min including warm-up. One type per block: RUN-UTQ (February), RUN-Q1 (March), or RUN-HILL / RUN-123 for variety; no type is clearly best. · weak–moderate (types similar) · practitioner (order) · M12-F01–F07; M9-F03, F04 · ACTIVE
 **[R-RUN-06]** Run ≤~25 km/week; grows via long run and brick, last thing to increase. · weak · M5-F02–F05, F09; M7-F07, F10 · ACTIVE
 **[R-RUN-08]** Cadence optional: +~5% over ≥8 weeks under G12; no 180 target; stop if awkward or calves sore. · moderate (biomech) · M5-F30–F34, F37; M7-F21, F22 · ACTIVE
 **[R-RUN-09]** No form or footstrike overhaul without a clinical reason. · moderate · M5-F26, F35, F36, F38; M7-F24 · ACTIVE
 
-**[R-RUN-10]** Uphill treadmill. **Easy (RUN-UTZ):** incline 4–6% (max ~10%), belt speed so HR stays at the easy cap (~6–7.5 km/h); raise grade before speed; HR drift late is fine; good the day after a hard session and in heat (indoors with a fan). **Threshold (RUN-UTQ, Build+):** 4–6% incline, 4–5 × 5 min at RPE 7 with 2 min easy, progress by +1 rep per 2 weeks to ≤8 reps; no strides after. Counts G1. Use it for fuel/gut practice in longer easy sessions.
-- Why: lower impact than flat or outdoor running for the same aerobic stimulus; makes the easy cap holdable.
-- Grade: practitioner (coach experience; no trial) · Evidence: M9-F04, F05 · Status: DEFAULT
+**[R-RUN-10]** Uphill treadmill: 4–6% incline (max 8%), ≤2×/week. Easy (RUN-UTZ): ~6–7.5 km/h so HR stays at the easy cap; add minutes before grade. Threshold (RUN-UTQ, Build+): 3 × 5 min at RPE 7, +1 rep per 2 weeks to 5; no strides after. Counts G1. Choose flat if the next day has heavy calf work.
+- Why: impact goes down, but calves, Achilles and shin work more. It is not "load-free".
+- Grade: weak–moderate (load) · practitioner (sessions, limits) · Evidence: M12-F08–F10; M9-F04, F05 · Status: ACTIVE
 
 ### BRK — bricks & transitions
-**[R-BRK-01]** From Base 2 weekly 10–15 min easy run off the long ride (first 23 Jan); Build race-effort brick every 1–2 weeks (G1); Specific 2–3 BRK-R. · weak · M5-F16–F25, F29 · ACTIVE
-
-**[R-BRK-02]** Transitions: TRN-R checklist (kit decided the day before, order of use, bright towel, goggles up, race belt, shoes on in transition, no flying mount/dismount, helmet buckled before touching the bike until racked). Practise monthly from Build 1; time T1/T2 in ≥2 BRK-R; target Olympic T1+T2 ≤~5 min (adjust to the Belitung layout).
-- Why: amateurs lose minutes in transition, mostly from clutter and getting lost; bricks improved the transition itself in one RCT; no trial tested rehearsal in amateurs.
-- Grade: practitioner · weak (brick RCT) · Evidence: M8-F11, F12; M5-F24 · Status: DEFAULT (researched, no study exists)
-
+**[R-BRK-01]** 10 min easy run off the Saturday ride (first 23 Jan), growing to 15–20; race-effort BRK-2 every 2nd week in March (G1); 2 × BRK-R in April, the last ≥10 days before the race. · weak · M5-F16–F25, F29 · ACTIVE
+**[R-BRK-02]** Transitions: TRN-R at home, 15 min once a month from February; BRK-T in March if there is room; time T1/T2 in both BRK-R. Few items, fixed order, helmet buckled before touching the bike until racked, no flying mount. Target T1+T2: Belitung ≤7 min first (run-up through the hotel lobby), adjust to the layout; others ≤5 min.
+- Why: tidy and automatic could save 1–3 min without extra fitness (own estimate); no study shows lasting gains from transition training.
+- Grade: practitioner · moderate (review: no proof) · Evidence: M14-F09, F11, F13; M8-F11, F12 · Status: DEFAULT
 **[R-BRK-03]** Ride steady before the run, usual cadence, ease the last 1–2 km, fuel on the bike. · weak · M5-F16, F22, F23, F27, F28, M4-F53, M8-F07 · ACTIVE
 
 ### STR — strength
 **[G2(c)] LOCKED.** Strength 2×/week, kept even in high-volume weeks.
 **[G2(b)] LOCKED.** Single-leg test passed → full plyo progression open (pogo → A-skip → low box step → bounds/hops → single-leg hops → low depth jumps). One new plyo type at a time, low volume, heavy strength first.
 
-**[R-STR-01]** 25–35 min, 3–5 multi-joint lifts + calves + pull; Base 8–12 reps RPE 6–7; Build (gate) 1–2 lifts 4–6 reps RPE 7–8; never to failure. · moderate · M2-F01, F05–F11 · ACTIVE
+**[R-STR-01]** 20–40 min, max 3 superset pairs: one squat/split squat, one hinge, calves in every leg session (standing, single leg), push and pull; Base 8–12 reps RPE 6–7; Build (gate) 1–2 lifts 4–6 reps RPE 7–8; never to failure. · moderate · M2-F01, F05–F11; M10-F01–F03 (calves, weak), F06–F10, F15, F16 (supersets) · ACTIVE
 **[R-STR-02]** Easy then strength same day fine; no heavy legs 24–48 h before quality/hard brick/race/test or ≥72 h before a big event ride; none the day before a test; never Monday. · weak/moderate · M2-F18–F23 · ACTIVE
-**[R-STR-03]** Plyos within G2(b): ≤~60–80 contacts per session, at the end of a strength session after heavy work or on its own, never the day before quality/test/long ride; add one new type per 2 weeks. · moderate · M2-F06–F08, M5-F26 · ACTIVE
+**[R-STR-03]** Plyos within G2(b): start with 3 × 10 s pogo, build to 6 × 10 s, 1–2 min total, at the start or end of a strength session, never the day before quality/test/long ride; add one new type per 2 weeks. · moderate · M2-F06–F08, M5-F26; M10-F04, F05 · ACTIVE
 **[R-STR-05]** Phase dose (Section 4); race week 2 × STR-L, last ≥72 h out. · weak/practitioner · M2-F12–F14, F34 · ACTIVE
-**[R-STR-06]** Crunch/travel → 2 × STR-M. · weak · M2-F34, M1-F35 · ACTIVE
+**[R-STR-06]** Short on time → STR-M (the 20-min version of A/B/C/D). No gym → STR-H at home. Two 20-min sessions beat one perfect missed one. · weak · practitioner (contents) · M2-F34, M1-F35; M10-F15, F16 · ACTIVE
 **[R-STR-07]** No dry-land "swim strength" at the cost of pool time. · weak · M2-F16, F17 · ACTIVE
 **[R-STR-08]** Logged loads; missed = dropped; 2 misses in 2 weeks → STR-M. · weak · M2-F24, F26–F29, F33 · ACTIVE
 **[R-STR-09]** Strength counts as load, not G1; heavy leg day = "leg-heavy". · weak · M2-F22, M1-F13 · ACTIVE
 
-**[R-STR-10]** Three rotating templates, 2 sessions/week, each template back every 1–2 weeks: **STR-A** lower + push · **STR-B** single-leg + pull · **STR-C** power + overhead + core (Section 6). Keep the same main lift within a template for ≥4 weeks so loads can progress; swap accessory exercises per block for variety. Before a big event ride: STR-C upper/core only. Bouldering can stand in for the pull/upper part of STR-C, not for leg work.
-- Why: strength benefit needs repeated main patterns (squat, hinge, single-leg, push, pull, calf, trunk); exercise rotation is fine on top. Matt asked for more variety (21 Dec).
-- Grade: moderate (strength benefit) · practitioner (rotation) · Evidence: M2-F01, F05–F11; M9-F09, F18 · Status: DEFAULT
-
-**[R-STR-11]** MOB-10 mobility 2–3×/week after easy sessions or on its own (hip, thoracic, ankle). For range and comfort; not injury prevention (R-INJ-07).
-- Grade: moderate–strong (no prevention effect) · practitioner (dose) · Evidence: M7-F14; M9-F19 · Status: DEFAULT
+**[R-STR-10]** Two templates per 4-week block, then change: block 1 A + B, block 2 C + B, block 3 A + C. Tuesday full, Thursday 20 min. Main lifts stay for the whole block; only accessories and finishers change weekly. STR-D (upper + core) before a big ride or when legs are heavy. Bouldering can replace the pull part, not leg work. First week after a gym break: 20-min version, 2 light sets.
+- Why: too much rotation can cost strength; some variety keeps motivation up at equal results.
+- Grade: moderate (rotation limits) · practitioner (contents, order) · Evidence: M10-F17, F18; M2-F01, F05–F11 · Status: ACTIVE
+**[R-STR-11]** MOB-10 is optional when gym is done with full range of motion: strength training improved flexibility as much as stretching. Use it for comfort; not injury prevention (R-INJ-07). · moderate · M10-F19; M7-F14 · ACTIVE
 
 ### NUT — nutrition
 **[R-NUT-01]** Daily carbs follow the day's load. 4–6 h band: normal days ~3–5 g/kg (~225–375 g); long ride/brick or 2-session days ~5–7 g/kg (~375–525 g), most of it in the meals before and after. 8–10 h band: ~5–7 g/kg baseline. No tracking unless weight drops or sessions feel flat; then log 3 days and review.
 - Grade: moderate (consensus) · Evidence: M6-F01 · Status: ACTIVE
 
-**[R-NUT-02]** In-session carbs: <60 min none; ~60–90 min hard: optional small amount or mouth rinse; >75–90 min: 30–60 g/h; rides >2 h (incl. 9 Jan): 40–60 g/h, building to 60–90 g/h with glucose+fructose later. From Build 1, every long ride and brick uses the race product at race rate (G7).
-- Grade: moderate · Evidence: M6-F07, F08, F09, F14 · Status: ACTIVE
-
+**[R-NUT-02]** In-session carbs: <60 min none; ~60–90 min hard: optional small amount or mouth rinse; >75–90 min: 30–60 g/h; rides >2 h (incl. 9 Jan): 40–60 g/h. Watch alarm every 15–20 min: drink at every beep, eat at every second one, from minute 20. At RPE ≥6 use gel or drink, not bars; gel always with water. From Build 1, every long ride and brick uses the race product at race rate (G7).
+- Grade: moderate (amounts) · weak (gel vs bar) · practitioner (alarm) · Evidence: M6-F07, F08, F09, F14; M13-F13, F14 · Status: ACTIVE
 **[R-NUT-03]** Protein ~1.6 g/kg/day (~120 g; range 1.2–2.0) in ~4 portions of 20–25 g, one within ~2 h after strength and key sessions. Above ~2.0 g/kg: no extra benefit.
 - Grade: moderate · Evidence: M6-F02, F03, F04 · Status: ACTIVE
 
 **[R-NUT-04]** Early sessions: easy ≤60–75 min may be fasted. Key sessions (G1), any session >75 min, and strength → carb snack 20–45 min before (practitioner dose), plus carbs during if >75 min.
 - Grade: moderate (fed vs fasted) · practitioner (snack) · Evidence: M6-F05, F06, F07 · Status: ACTIVE
 
-**[R-NUT-05]** Gut training from Build 1: ≥1 session/week at race rate with the race product (long ride, brick, or a long RUN-UTZ); log GI 0–10. GI ≥4/10 twice → −15 g/h for 2 weeks, then rebuild. Before a 70.3: ≥2 weeks of race-rate practice.
+**[R-NUT-05]** Gut training from Build 1: ≥1 session/week at race rate with the race product (long ride, brick, or a long RUN-UTZ); log GI 0–10. GI ≥4/10 twice → −15 g/h for 2 weeks, then rebuild.
 - Grade: moderate (direction) · practitioner (steps) · Evidence: M6-F12, F15, F16; M9-F05 · Status: ACTIVE
-
 **[R-NUT-06]** Caffeine (optional): ~3 mg/kg (~225 mg) 45–60 min before race/key session; tested ≥2× first; not within ~6 h of bedtime.
 - Grade: moderate–strong (general) · weak (tri) · Evidence: M6-F17, F18, F19 · Status: ACTIVE
 
@@ -456,13 +427,12 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 ### INJ — injury
 **[G9] LOCKED.** No medical advice. Injury, illness, chest pain, fainting, low energy availability, persistent fatigue, iron/ferritin → doctor, physio or sports dietitian.
 
-
 **[R-INJ-02]** Run volume stays the last thing to increase (R-RUN-06), single-run spikes are capped (R-VOL-06), one run-related change at a time (shoes, cadence, terrain, speed), race shoes tested before race day (G7).
 - Grade: moderate · Evidence: M7-F07, F10, F11, F12 · Status: ACTIVE
 
 **[R-INJ-03]** Swim kick: freestyle for volume; breaststroke only as short bursts (sighting, recovery, OW practice, panic "safety stroke"), never as sets or kick drills. · weak · M7-F15 · ACTIVE
 **[R-INJ-05]** Saddle height by dynamic knee-angle check (phone video side-on or a fitter), ~25–30° knee flexion at bottom dead centre; avoid a low saddle. One setting at a time, then 2–3 rides before judging. · moderate (method) · weak (injury) · M7-F16–F19 · ACTIVE
-**[R-INJ-06]** Return to run (after ≥7 days off running for an injury, and after physio clearance; physio's plan wins): gate = pain-free brisk walk 30–45 min + 3 × 10 pain-free single-leg squats each side; then RUN-RTR steps on alternate days, continuous easy 20 → 30 → 40 min, distance before speed; no strides/intervals until 3 pain-free continuous 30-min runs; Outpace long run after that at ≤ longest pain-free run + 10%. Pain >3/10 in RTR → wait 48 h, back one step. · practitioner (level IV) · M7-F12, F26, F28, F29 · DEFAULT (researched, no knee/triathlon protocol exists)
+**[R-INJ-06]** Return to run (after ≥7 days off running for an injury, and after physio clearance; physio's plan wins): gate = pain-free brisk walk 30–45 min + 3 × 10 pain-free single-leg squats each side; then RUN-RTR steps on alternate days, continuous easy 20 → 30 → 40 min, distance before speed; no strides/intervals until 3 pain-free continuous 30-min runs; Outpace long run after that at ≤ longest pain-free run + 10%. Pain >3/10 in RTR → wait 48 h, back one step. · practitioner (level IV) · M7-F12, F26, F28, F29 · DEFAULT (no triathlon protocol exists)
 **[R-INJ-07]** Prevention = strength, not stretching: strength 2×/week stays (G2(c)). Stretching/mobility (MOB-10) only for comfort or range. · moderate–strong · M7-F14, F25 · ACTIVE
 **[R-INJ-09]** Team sports count toward load and G1. · practitioner · M7-F13 · DEFAULT
 
@@ -505,13 +475,12 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 
 **[R-EVT-01]** Outpace Saturday → Sunday long ride; Sunday → Saturday. Organiser day with no training → full rest, long run dropped that week. · DEFAULT
 **[R-EVT-02]** Team sport replaces the day (flex slot, R-VOL-09); hard → G1, drop that week's quality. · DEFAULT
-**[R-EVT-03]** Work crunch → core week (2 swims + Outpace + long ride if possible + 2 × STR-M). · weak · M1-F11, F30, F35, M2-F34 · ACTIVE
-**[R-EVT-04]** Travel → easy runs + hotel pool + 2 × STR-M. · DEFAULT
+**[R-EVT-04]** Travel → easy runs + hotel pool + 2 × STR-H. · DEFAULT
 **[R-EVT-05]** Team sports → RPE × min; RPE ≥7 → G1. · weak · M1-F13, F44 · ACTIVE
 **[R-EVT-06]** Experience: race ≥1 Sprint or aquathlon B-race 4–8 weeks before A1 to rehearse routine, transitions, fuel, cue phrases and pacing (counts toward G1 that week; R-TAP-02 around it). No B-race available → a full BRK-R in race kit stands in. · weak · M8-F15, F16, F17 · ACTIVE
 
 **[R-EVT-07]** Long easy group ride (Sat 9 Jan 2027, 100 km): build the long ride first (Section 2 table, last step 2 h on Sat 2 Jan), ride your own HR (≤145; let the group go on climbs and surges), 40–60 g/h carbs from the first hour, sodium 300–600 mg/h, fluids to keep loss ≤~2–3% BM, weigh before/after (SWEAT-T). Bail-out at ~60–70 km if any G8 sign, or HR won't drop on the flats. No heavy legs ≥72 h before; easy days 2–3 days after; no tests in the 3 days after. That week's long session = the ride; other bike volume drops. Not G1 unless it turns into racing.
-- Why: a ~3:40–4:00 ride is about twice his longest ride (1:48); load spikes raise injury and illness risk, so the build, fuel and bail-out rules make it an easy event, not a stress test.
+- Why: a 4 h+ ride is about twice his longest ride (1:47); load spikes raise injury and illness risk, so the build, fuel and bail-out rules make it an easy event, not a stress test.
 - Grade: practitioner · Evidence: M1-F26, F27; M6-F07, F20, F25; M7-F13 (load principle) · Status: DEFAULT (event rule, no study exists)
 
 ### RACE — race execution
@@ -519,178 +488,270 @@ Plans are built per month (calendar block of ~4–6 weeks: 3 loading weeks + 1 d
 
 **[R-RACE-01]** Olympic plan = swim R-SWM-09 + R-MEN-05 → T1 R-BRK-02 → bike R-BIK-10 + R-BRK-03 → T2 → run R-RACE-03, fuel R-RACE-05, drink/sodium R-HYD-04/05, cooling R-HYD-07, intensity R-RACE-08, routine R-MEN-02. Targets set in Specific, never changed on race day. · weak · M3-F30–F33, M4-F52–F54, M5-F27, F43, M6-F07, F10, M8-F05–F07 · ACTIVE
 **[R-RACE-02]** Logistics: confirm wetsuit rule, water temp, cut-offs, course, aid-station products and transition layout from the athlete guide a week before; check in early; walk the transition flow with landmarks; arrive ≥60 min before transition closes. One B-event 4–8 weeks before A1 (R-EVT-06). · practitioner · M8-F12, F18, F29 · DEFAULT (researched, no study exists)
-**[R-RACE-03]** Olympic run: km 1–2 ~5% slower than solo 10-km pace (≥~5:55/km) at RPE 6; km 3–7 RPE 7; last 3 km build; pace + RPE, HR only as early ceiling. Fading is the norm, so limit it. · weak · M5-F12, F13, F23, F42–F45; M8-F06 · ACTIVE
-**[R-RACE-04]** Future 70.3 run: first ~3 km RPE 5–6, then hold; lower targets on >25 °C / >70% RH days. · weak · M5-F45, F46 · ACTIVE
+**[R-RACE-03]** Olympic run: km 1–2 held back at RPE 6, never faster than ~5:55/km (plan ~6:10–6:30, R-RACE-07); km 3–7 RPE 7; last 3 km build; pace + RPE, HR only as early ceiling. Fading is the norm, so limit it. · weak · M5-F12, F13, F23, F42–F45; M8-F06 · ACTIVE
 **[R-RACE-05]** Olympic fuelling (~3 h race): tested breakfast ~75–150 g carbs 2–3 h before (+~450 mL fluid on a hot day); swim nothing; bike ~60 g/h from the first 10 min + fluid/sodium per SWEAT-T; run water + 0–30 g if tolerated, ice/sponges; caffeine ~225 mg if tested; day before ~600–750 g carbs low fibre (tested before a B-race); every product tested ≥3× (G7). · moderate (doses) · weak (tri) · practitioner (adjustments) · M6-F07, F08, F10, F11, F12, F37 · ACTIVE
-**[R-RACE-06]** Future 70.3: 60–90 g/h mostly on the bike, glucose+fructose; sodium per R-HYD-05; full rehearsal in ≥3 long bricks. · moderate · weak · M6-F07, F12, F13, F14, F26 · ACTIVE
-**[R-RACE-07]** Olympic time budget: plan for ~3:00–3:15 (swim 34–39 min, bike 80–86, run 60–63, T1+T2 4–8). Re-estimate after the Specific BRK-R bricks and the last CSS test; set race targets from those, not from watch predictions. · practitioner (own arithmetic) · M8-F02, F05; M4; M5 · DEFAULT
+**[R-RACE-07]** Olympic time budget for Belitung: 3:12–3:23. Swim 39–41 min (2:35–2:45/100 m), bike 86–89 (27–28 km/h), run 62–65 (6:10–6:30/km), T1+T2 5–8. Target <3:20, stretch 3:15; 3:20 is the realistic one, since 3:15 needs nearly every leg to go well and T1+T2 near 7 min. Update after 14 and 19 January, then after the BRK-R sessions. Bintan target comes from the Belitung data.
+- Grade: practitioner (own arithmetic) · Evidence: M14 §3; M8-F02, F05 · Status: DEFAULT
 **[R-RACE-08]** Olympic race intensity: expect ~87–91% HRmax in every leg. Bike steady (no surges, especially in the last 5 km; VI ≤1.05 once he has power), paced by RPE/power with HR as an early ceiling; run start per R-RACE-03. · weak · practitioner (VI) · M8-F05, F06, F07, F09; M5-F43 · ACTIVE
 
 ---
 
 ## 6. Session library
-Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals calendar → COROS (`push:`, G10). RPE after every session. Sessions >75 min: fuel per R-NUT-02 and log per R-MON-08. Key sessions from Base 2: cue phrases (R-MEN-01).
+Kartu lengkap (cara naik, salah umum, tanda berhasil) ada di riset M10–M14. RPE dicatat habis tiap sesi. **BERAT** = makan jatah maksimal 2 per minggu. Push lewat Intervals → COROS, cuma sesudah Matt ok (G10).
 
-### Swim
-**SWM-A · Technique + aerobic** · 35–40 min · ~1200–1400 m · RPE 3–4 · [R-SWM-02]
-- WU 200 m · 4 × (25 m drill + 25 m swim) · 6–8 × 100 m @ RPE 4 (CSS + 5–10 s = 2:27–2:32/100 m), 15–20 s rest · CD 100 m
+### Renang (kelipatan 50 m, istirahat pakai `intensity=rest`)
+Drill = 10–15 m pertama, lalu langsung renang sampai dinding. Pace dari CSS 2:22, diganti sesudah tes 14 Januari.
 
-**SWM-B · Aerobic continuity** · 35–40 min · RPE 4–5 · [R-SWM-08]
-- WU 300 m + 4 × 50 m drill → swim · 3–4 × 300 m @ 2:27–2:32/100 m, 30 s rest → 2 × 500 → 1 × 800–1000 m · CD 100 m
+**SWM-V · Cek video** · 40 menit · tiap 4 minggu, minggu ringan · [R-SWM-02]
+- Izin kolam dulu, jangan ada orang lain di gambar. Rekam samping dan depan. Ceklis dari atas, berhenti di "iya" pertama: gak ada gelembung → kepala naik ke depan pas napas → pinggul tenggelam → tangan nyilang → kaki gunting → siku jatuh → kelamaan meluncur. Itu satu-satunya fokus 4 minggu.
+```
+Warmup
+- 200mtr easy intensity=warmup
 
-**SWM-C · Short CSS set (Base 2+)** · 40 min · RPE 6–7 · [R-SWM-08]
-- WU 300 m + drills + 4 × 25 m build · 8–10 × 50 m @ CSS (2:22/100 m, 50 m ≈ 1:11; update after 14 Jan), 20–30 s rest (≤10 min at CSS) · 300–400 m aerobic · CD 100 m
+Rekam santai 4x
+- 50mtr RPE 3-4
+- 20s intensity=rest
 
-**SWM-T · CSS test** · ~45 min · G1 · [R-SWM-03]
-- WU 300 m + 4 × 50 m build · 400 m TT (even pace, not a negative split) → 8–10 min easy → 200 m TT · CD 200 m
+Rekam CSS 2x
+- 50mtr RPE 6-7
+- 5m intensity=rest
 
-**SWM-OW · OW sim (pool, Base 2+)** · 35–45 min · RPE 4–5 · [R-SWM-04][R-INJ-03]
-- WU 300 m + sighting drill · 2 × 500 m continuous, sight every 6–8 strokes, no push-offs → 1 × 1000–1500 m · CD 100 m · breaststroke only a few strokes to sight
+Fokus 4x
+- 100mtr satu fokus
+- 20s intensity=rest
 
-**SWM-OWS · Open water** · 20–40 min · RPE 3–5 · [R-SWM-05][R-MEN-05]
-- Buddy/supervised, tow float, no jet skis · sight with the breath · side/back start, firm 100 m then settle, safety stroke if needed · problem → stop, float, signal, out
+Cooldown
+- 100mtr easy intensity=cooldown
+```
 
-### Bike
-**BIK-E** · 45–60 min · HR ≤145 · RPE 3–4 · [R-BIK-02][R-BIK-03]
-**BIK-L · Long ride** · 60–120 min · HR ≤145 · [R-BIK-04][R-NUT-02] — >75 min: 30–60 g/h + fluids; Build+: race product at race rate; Base 2+: ends with BRK-1
-**BIK-EV · Long easy group ride (event)** · 3–4 h · HR ≤145 · RPE 3–4 · [R-EVT-07]
-- Night before: carb-rich dinner · breakfast 2–3 h before (~75–150 g carbs) · weigh before (SWEAT-T)
-- Ride own HR, let the group go on surges · 40–60 g/h from the first hour (tested products) · sodium 300–600 mg/h · drink to plan, not just thirst
-- Bail-out ~60–70 km: any G8 sign, or HR won't drop on the flats
-- After: weigh, 1.25–1.5 L per kg lost with salty food, carbs + ~25 g protein · next 2–3 days easy
-**BIK-Q · Long intervals (trainer, Build+)** · 60–65 min · RPE 7–8 · G1 · [R-BIK-08][R-NUT-04]
-- Carb snack before · WU 15 min + 2 × 1 min RPE 7 · 3–4 × 8 min @ bike-threshold HR / RPE 7–8, 3 min easy · CD 10 min
-**BIK-SS · Sweet spot (trainer)** · 60 min · RPE 6–7 · G1 · [R-BIK-08] — WU 15 min · 3 × 8–12 min @ RPE 6–7, 4 min easy · CD 10 min
-**BIK-T · Bike HR test (trainer, fan)** · 60 min · G1 · [R-BIK-06][R-BIK-07] — WU 15 min + 3 × 1 min RPE 7 · 30 min steady max · CD 9 min
-**BIK-FIT · DIY saddle check (once)** · 15 min · [R-BIK-05][R-INJ-05]
-- Trainer or wall support, bike shorts + cycling shoes · phone side-on at hip height · pedal easy 2 min, film 30 s · pause at the bottom of the stroke: knee bend ~25–30° → good; clearly more bend → raise saddle ~5 mm at a time, re-film · one change, then 2–3 rides before judging
+**SWM-A · Teknik** · 37 menit · 1.300 m · RPE 4 · [R-SWM-02]
+- Napas dan badan: torpedo kick, side kick, 6-1-6. Pegang air (kalau napas dan badan udah beres): scull depan, doggy paddle. Versi 20 menit: 100, 4x50 drill, 3x100, 50.
+```
+Warmup
+- 200mtr easy intensity=warmup
 
-### Run
-**RUN-E** · 30–45 min · easy cap · [R-RUN-02]
-**RUN-ES** · 30–40 min · easy + 4–6 × 20 s strides (+ optional cadence block) · [R-RUN-04][R-RUN-08]
-**RUN-UTZ · Uphill treadmill easy** · 30–60 min · incline 4–6% (≤10%), belt ~6–7.5 km/h so HR ≤ cap · RPE 3 · [R-RUN-10]
-- Raise grade before speed; HR drift late is fine; fan + fluids; optional 4 × 20 s flat strides at the end; long versions double as gut practice
-**RUN-UTQ · Uphill treadmill threshold (Build+)** · 50–60 min · RPE 7 · G1 · [R-RUN-10][R-INT-09][R-NUT-04]
-- Carb snack before · WU 10–15 min easy at 1–2% · 4–5 × 5 min @ 4–6% incline, RPE 7 (controlled, can still speak a few words), 2 min easy jog/walk · CD 10 min · +1 rep per 2 weeks to ≤8 · no strides after
-**RUN-VT1 · Talk test** · ~45 min · not G1 · [R-INT-01]
-- Normal day, early, flat, armband · 10 min easy → 4-min stages from ~140 bpm, +~5 bpm each; last 30 s say a ~30-word passage aloud → comfortable / not sure / not comfortable; stop at first "not comfortable" · cap = avg HR of last "comfortable" stage; lower of 2 tests; max 160
-**RUN-OP · Outpace** · 35–90 min · easy cap · [G3][R-RUN-03][R-VOL-06] — own effort; racing → G1; distance per ladder (Section 2); >75 min: snack before, fluids during
-**RUN-Q1 · Threshold intro (flat alternative)** · 50 min · RPE 7 · G1 · [R-RUN-05][R-INT-09][R-NUT-04]
-- Carb snack before · WU 15 min + 3 strides · 4 × 5 min @ HR 175–185 / RPE 7, 2 min jog · CD 9 min · optional 4 × 20–30 s fast after
-**RUN-T · 30-min TT** · 50 min · G1 · [R-MON-04] — WU 15 min + 3 strides · 30 min solo even max · CD 5 min
-**RUN-RTR · Return-to-run steps (only after R-INJ-06 gate)** · 20–40 min · alternate days · flat/treadmill · RPE 2–3 · [R-INJ-06]
-- Step 1: 5 min walk · 6–8 × (1 min easy run / 1 min walk) · 5 min walk
-- Step 2: 5 × (3 min run / 1 min walk)
-- Step 3: 3 × (5 min run / 1 min walk)
-- Step 4: continuous 20 → 30 → 40 min easy
-- Move up after 2 sessions at a step with pain ≤3/10 during, after and next morning; >3/10 → wait 48 h, back one step
+Drill 6x
+- 50mtr drill lalu swim
+- 20s intensity=rest
 
-### Brick
-**BRK-1 · Easy brick (Base 2+, weekly)** · 70–90 min · RPE 3–4 · [R-BRK-01][R-BRK-03] — BIK-L steady, ease last 5 min → 10–15 min run at easy cap, first km easy · R-MON-07 check every 4 weeks
-**BRK-2 · Race-effort brick (Build)** · 90–120 min · G1 · [R-BRK-01][R-BIK-10][R-NUT-05] — bike 75–90 min incl. 2 × 10 min @ RPE 6–7 (steady), race product at race rate → run 15–20 min, last 10–15 min @ Olympic effort, km 1 at race start pace
-**BRK-R · Race rehearsal (Specific, 2–3×)** · ~2.5–3 h · G1 · [R-RACE-01][R-RACE-05][R-BRK-02][R-MEN-02]
-- Full PRE-R; race breakfast; caffeine if planned · swim 1500 m → timed T1 (TRN-R) → bike 60–75 min, 30 min race effort, ~60 g/h + fluid/sodium plan → timed T2 → run 30 min, km 1–2 race start pace · full race kit · cue phrases · log GI, weight pre/post, bike HR, run pace, T1/T2 times → re-estimate time budget (R-RACE-07)
+Main 6x
+- 100mtr RPE 4
+- 15s intensity=rest
 
-### Strength (R-STR-10 rotation)
-**STR-A · Lower + push** · 25–35 min · [R-STR-01][R-STR-10] — back or goblet squat · RDL · DB bench press · straight-leg calf raise · Pallof press · plyo block (G2b stage, R-STR-03)
-**STR-B · Single-leg + pull** · 25–35 min · [R-STR-01][R-STR-10] — Bulgarian split squat · step-up (knee height) · single-leg RDL · pull-up or lat pulldown · seated row · side plank · low box step / A-skip / bounds (G2b stage)
-**STR-C · Power + overhead + core** · 25–30 min · [R-STR-10] — KB swing · DB overhead press · reverse lunge · face pull · Copenhagen plank · farmer carry · before an event ride: upper/core only (overhead press, face pull, DB row, Copenhagen plank, Pallof press, carry)
-**STR-L · Light** · 15–20 min · RPE ≤6 · [R-STR-05] — goblet squat · single-leg RDL · DB row · calf raise · dead bug, 1–2 sets
-**STR-M · Minimum** · ~20 min · usual load · [R-STR-06]
-**MOB-10 · Mobility** · 10 min · [R-STR-11][R-INJ-07] — 90/90 hip switches · couch stretch · thoracic open-book · ankle knee-to-wall · world's greatest stretch · cat-cow
-- Base: 2–3 × 8–12 @ RPE 6–7 · Build (gate): 3–4 × 4–6 @ RPE 7–8 on the A/B main lift. Carb snack before; ~20–25 g protein within ~2 h after. No ice bath after (R-REC-04).
+Hitung kayuhan 2x
+- 50mtr easy
 
-### Fuel & heat sessions
-**SWEAT-T · Sweat-rate test** · any normal ≥60-min ride or run · not G1 · [R-HYD-02]
-- ~07:00–09:00 outdoors · pee → weigh in minimal clothing ×2 → drink only from a weighed bottle, no spitting/pouring → towel off, weigh ×2, note any pee · sweat rate (L/h) = (pre − post + fluid − urine) / h · log °C, humidity, effort
-**HEAT-C · Heat check** · 45–60 min · easy · not G1 · [R-HYD-06] — same route, same easy pace, ~08:30 · compare avg HR (falling = adapting)
+Cooldown
+- 100mtr easy intensity=cooldown
+```
 
-### Race skills
-**TRN-R · Transition checklist & rehearsal** · 15–20 min in a brick or on its own · [R-BRK-02]
-- Day before: kit decided; bag packed in order of use
-- Set-up: bright towel as marker · bike in an easy gear · helmet upside down on the aero bar/saddle, straps open, sunglasses inside · race belt with bib · bike shoes (or run shoes if no clip-in) · run shoes, laces elastic, cap · gel/bottles on the bike
-- T1: goggles up on the head → helmet on and buckled → sunglasses → shoes → race belt (bib at back) → push bike to the mount line → mount after the line
-- T2: dismount before the line → rack bike → helmet off only after racking → run shoes → cap → bib to the front → go
-- Walk swim-in → bike → bike-out and bike-in → run-out with landmarks; time T1 and T2; target T1+T2 ≤~5 min
+**SWM-B · Renang panjang, tangga ke 1.500** · 35–40 menit · RPE 4–5, 2:27–2:35/100 m · [R-SWM-04]
+- Tangga 0: 3x300 (30 detik) · 1: 2x500 (60 detik) · 2: 800 + 400 (60 detik) · 3: 1.000 + 200 (45 detik) · 4: 1.200 nyambung · 5: SWM-1500. Naik kalau selesai tanpa berhenti dan RPE ≤5, kalau enggak ulang. Versi 20 menit: 100, 500 nyambung, 50.
+```
+Warmup
+- 200mtr easy intensity=warmup
 
-**PRE-R · Pre-race routine (template, fill in Specific)** · [R-MEN-02][R-MEN-03][R-MEN-04]
-- Gun −3 h: wake, toilet, tested breakfast ~75–150 g carbs (+~450 mL fluid if hot)
-- −2 h: no laptop or client calls; check bag against TRN-R list
-- −90 to −60 min: arrive, rack, set up transition, walk the flow
-- −60 to −45 min: caffeine if tested (~225 mg)
-- −30 min: 10 min easy jog or mobility + 2–3 short swim pick-ups if allowed; shade, cold drink
-- −5 min: 3–5 slow breaths, read tiered goals, first cue phrase
-- Gun: side/back start, controlled first 100–200 m (R-MEN-05)
+Main 2x
+- 500mtr RPE 4-5
+- 60s intensity=rest
+
+Cooldown
+- 100mtr easy intensity=cooldown
+```
+
+**SWM-C · CSS pendek** · 38 menit · RPE 6–7, 50 m di 1:10–1:12 · bukan berat (≤10 menit di CSS) · [R-SWM-08]
+- Naik: istirahat 25 → 20 → 15 detik, jumlah tetap. Variasi "ganti gigi": 3 putaran 200 m RPE 4 + 2x50 m CSS.
+```
+Warmup
+- 300mtr easy intensity=warmup
+
+Build 4x
+- 50mtr makin cepat
+- 20s intensity=rest
+
+Main 8x
+- 50mtr RPE 6-7
+- 25s intensity=rest
+
+Aerobic
+- 300mtr RPE 4
+
+Cooldown
+- 100mtr easy intensity=cooldown
+```
+
+**SWM-OW · Laut di kolam** · 39 menit · RPE 4–5 · [R-SWM-04][R-INJ-03]
+- Liat depan tiap 6–8 kayuhan. Sentuh dinding, jangan dorong. Mulai dari ngambang: setengah pertama tegas, sisanya tenang. Naik: 2x350 → 2x500 → 1.000 m.
+```
+Warmup
+- 200mtr easy intensity=warmup
+
+Liat depan 4x
+- 50mtr liat depan 2x
+- 20s intensity=rest
+
+Main 2x
+- 350mtr RPE 4-5
+- 45s intensity=rest
+
+Mulai ngambang 4x
+- 50mtr tegas lalu tenang
+- 30s intensity=rest
+
+Cooldown
+- 100mtr easy intensity=cooldown
+```
+
+**SWM-1500 · Bukti jarak** · ~42 menit · 500 m pertama RPE 4, sisanya ≤6 · akhir Februari, bukan hari tes · [R-SWM-04]
+```
+Warmup
+- 100mtr easy intensity=warmup
+
+Main
+- 1500mtr RPE 4-6
+
+Cooldown
+- 50mtr easy intensity=cooldown
+```
+
+**SWM-T · Tes CSS** · ~45 menit · **BERAT** · 400 m rata dari awal, istirahat penuh, 200 m · [R-SWM-03]
+```
+Warmup
+- 300mtr easy intensity=warmup
+
+Build 4x
+- 50mtr makin cepat
+
+Tes 1
+- 400mtr RPE 9
+- 9m intensity=rest
+
+Tes 2
+- 200mtr RPE 9
+
+Cooldown
+- 200mtr easy intensity=cooldown
+```
+
+**SWM-OWS · Laut** · 20–40 menit · RPE 3–5 · ada pengawas atau teman, pelampung, gak ada jet ski · mulai samping atau belakang, 100 m tegas lalu tenang · masalah → stop, ngambang, kasih tanda, keluar · [R-SWM-05][R-MEN-05]
+
+### Sepeda
+Trainer: kipas, handuk, 1 botol per 45 menit. Santai pakai HR, berat pakai rasa: RPE 5–6 kalimat pendek, 7 beberapa kata, 8 satu-dua kata. Buat bandingin: tekanan ban, putaran roller, gigi, dan level sama, sesudah 10 menit gowes.
+
+| Kode | Isi (45 menit kecuali ditulis) | Target | Versi 20 menit | Naik |
+|---|---|---|---|---|
+| **BIK-E** Santai | 45 menit santai | HR ≤145 | 20 santai | kecepatan roda di HR sama |
+| **BIK-CAD** Tangga cadence | 10 santai · 3x (2 di 80, 2 di 90, 2 di 100, 1 di 110, 2 bebas) · 8 santai | HR ≤145, gigi makin ringan | 1,5 putaran | tahan 100 jadi 3 menit |
+| **BIK-GEAR** Gigi berat | 12 santai · 5x4 di cadence 55–65, 2 ringan · 5 santai | RPE 6, maks 1x/minggu, bukan hari gym kaki | 2x4 | 6x4, lalu 5x5 |
+| **BIK-SS** Tempo · **BERAT** | 10 santai · 2x12 RPE 6, 4 santai · 7 santai | ulangan 2 = ulangan 1 | 1x12 | 2x15, lalu 3x12 (60 menit) |
+| **BIK-Q** Tiga kali delapan · **BERAT** | 12 santai (2x1 RPE 7) · 3x8 RPE 7–8, 3 santai · 3 santai | paling kencang yang masih rata, selisih ≤2% | 2x5 | 4x8 (60 menit) |
+| **BIK-3015** · **BERAT** | 12 santai · 3 set 8x (30 detik RPE 8 / 15 detik pelan), 4 santai · 7 santai | 30 detik terakhir masih rapi | 1 set + 5x | 10x, lalu 13x per set |
+| **BIK-SIM** Simulasi lomba · **BERAT** | 60 menit: 10 santai · 2x18 RPE 6–7 (3 menit awal pelan), 4 santai · 7 santai | posisi dan makan lomba | 1x14 | 1x40 |
+| **BIK-CHK** Cek bulanan | 30 menit: 12 santai · 2 RPE 3, 2 RPE 5, 2 RPE 7 · 2 pelan · 6 detik sprint · 10 santai | layar ditutup, catat kecepatan dan HR tiap 2 menit | – | berubah kalau rasio kecepatan/HR lewat ~8% |
+| **BIK-T** Tes 30 menit · **BERAT** | 60 menit: 15 + 3x1 RPE 7 · 30 paling kencang yang rata · 9 santai | HR ambang = rata-rata 20 menit terakhir | – | tiap 6–8 minggu |
+- Rules: BIK-E R-BIK-03 · BIK-CAD, BIK-GEAR, BIK-SS, BIK-Q, BIK-3015, BIK-SIM R-BIK-08 · BIK-CHK R-BIK-12 · BIK-T R-BIK-07.
+
+**BIK-L · Long ride** · 90–120 menit · HR ≤145 · [R-BIK-04][R-NUT-02] — 15 menit awal paling pelan, alarm makan tiap 15–20 menit, 10 menit akhir ringan lalu BRK-1. Hujan: 60–75 menit di trainer.
+**BIK-EV · 100 km rombongan** · ~4 jam+ · HR ≤145 · [R-EVT-07][R-BIK-02]
+- Makan malam banyak karbo, sarapan 2–3 jam sebelumnya (75–150 g), timbang · HR sendiri, biarin rombongan pergi · 40–60 g/jam dari jam pertama, sodium 300–600 mg/jam
+- Pulang di km 60–70 kalau ada tanda G8 atau HR gak turun di jalan datar · sesudahnya timbang, 1,25–1,5 L per kg yang hilang, makan asin, 2–3 hari santai
+**BIK-FIT · Cek sadel (sekali, sebelum nambah jam)** · 15 menit · [R-BIK-05][R-INJ-05] — HP dari samping setinggi pinggul, gowes 2 menit, rekam 30 detik, stop di titik paling bawah: tekukan ~25–30° = pas; lebih nekuk → naikin sadel ~5 mm, rekam ulang.
+
+### Lari
+Pemanasan 10 menit sebelum yang berat. Santai = HR ≤155 dan masih bisa ngobrol.
+
+| Kode | Isi | Target | Versi 20 menit | Naik |
+|---|---|---|---|---|
+| **RUN-E** Santai | 30–45 menit | HR ≤155 | 20 santai | menit dulu |
+| **RUN-ES** Santai + cepat | 28 santai · 5x20 detik cepat rileks, 60 detik jalan (atau 6x10 detik nanjak 5–8%, 90 detik jalan) | HR ≤155, cepatnya RPE 7 | 15 + 4x20 detik | ke 45 menit |
+| **RUN-UTZ** Nanjak santai | 35 menit: 5 di 1% · 25 di 4–6% · 5 di 1%, 6–7,5 km/jam, kipas | HR ≤155 | 3 + 15 + 2 | menit dulu, mentok 8%, maks 2x/minggu |
+| **RUN-UTQ** Threshold nanjak · **BERAT** | 35 menit: 10 santai · 3x5 di 4–6% RPE 7, 2 pelan · 6 santai | rata, HR nyusul | 2x5 | +1 per 2 minggu ke 5x5 |
+| **RUN-Q1** Threshold datar · **BERAT** | 35 menit: 10 santai · 3x5 RPE 7 (HR 175–185), 2 joging · 6 santai | koreksi habis 19 Jan | 2x5 | 4x5, lalu 3x8 |
+| **RUN-HILL** Tanjakan 1 menit · **BERAT** | 38 menit: 12 santai · 8x1 nanjak 5–6% RPE 8, 90 detik turun · 6 santai | semua sampai titik sama | 5x1 | 10x1, lalu 6x90 detik |
+| **RUN-123** 10-20-30 · **BERAT** | 34 menit: 10 santai · 3 blok x 5 menit (30 pelan, 20 sedang, 10 cepat ~90%), 2 jalan · 5 santai | 10 detiknya tetap rapi | 2 blok | maks 4 blok |
+| **RUN-T** Tes 30 menit · **BERAT** | 15 santai + 3 lari cepat · 30 paling kencang yang rata · 5 santai | jarak + HR 20 menit terakhir | – | Section 3 |
+- Rules: RUN-E, RUN-ES R-RUN-02, R-RUN-04 · RUN-UTZ R-RUN-10 · RUN-UTQ, RUN-Q1, RUN-HILL, RUN-123 R-RUN-05, R-INT-09 · RUN-T R-MON-04.
+
+**RUN-OP · Long run Outpace** · 65–95 menit · HR ≤155 · [G3][R-RUN-03][R-VOL-06] — 10 menit pertama sengaja pelan, jarak ikut tangga Section 2, jadi balapan = berat. Waktu mepet: 45 menit lebih baik dari batal.
+**RUN-VT1 · Tes ngobrol** · ~45 menit · [R-INT-01] — 10 menit santai, lalu tahap 4 menit dari ~140 bpm naik ~5 bpm; ngomong ~30 kata di 30 detik terakhir; stop di "gak nyaman" pertama; batas = HR tahap nyaman terakhir, maks 160.
+**RUN-RTR · Balik lari habis cedera (sesudah gate R-INJ-06)** · 20–40 menit, selang sehari · RPE 2–3 · [R-INJ-06]
+- 1: 6–8x (1 lari / 1 jalan) → 2: 5x (3/1) → 3: 3x (5/1) → 4: nyambung 20 → 30 → 40 menit. Naik sesudah 2 sesi dengan nyeri ≤3/10; >3/10 → tunggu 48 jam, mundur satu langkah.
+
+### Gabungan sepeda-lari
+**BRK-1 · Lari habis sepeda** · 10 → 15 → 20 menit habis BIK-L, mulai 23 Januari · HR ≤155, km pertama pelan · [R-BRK-01][R-BRK-03]
+**BRK-S · Gabungan pendek Kamis** · 45 menit · 5 ringan, 23 santai, 2 RPE 5 · ganti ≤2 menit · 13 lari santai · [R-BRK-01]
+**BRK-T · Putaran ganti (Maret, opsional)** · 60 menit · 8 ringan · 4x (6 sepeda RPE 5, ganti, 5 lari RPE 5) · 4 jalan · [R-BRK-02]
+**BRK-2 · Pace lomba · BERAT** · 60 menit sepeda, 2x10 menit terakhir RPE 6–7 → lari 5 pelan, 15 pace lomba, 5 santai · naik ke 20–25 pace lomba · makan rencana lomba · [R-BRK-01][R-NUT-05]
+**BRK-R · Gladi resik · BERAT (2x, April)** · ~2,5 jam · [R-RACE-01][R-RACE-05][R-MEN-02]
+- Sarapan dan baju lomba · renang 1.000–1.500 m → T1 → sepeda 60–75 menit (30 di RPE 6–7, ~60 g/jam) → T2 → lari 30 menit, 2 km pertama ditahan · catat perut, berat badan, HR, pace, T1/T2 → hitung ulang target (R-RACE-07)
+
+### Gym
+Pemanasan 4 menit. `+` = superset, istirahat 60–90 detik habis pasangannya. RPE 6–7, sisa ~3 repetisi. Semua set 10 repetisi rapi → tambah beban, balik ke 8. Habis libur gym: minggu pertama versi 20 menit, 2 set, ringan. Betis ada di tiap sesi kaki. [R-STR-01][R-STR-10]
+
+| Kode | Penuh, 30–40 menit | Versi 20 menit (STR-M) |
+|---|---|---|
+| **STR-A** Fondasi | Pogo 3x10 detik · squat 3x8 + pulldown/pull-up 3x8 · calf raise satu kaki 3x10 + bench 3x8 · RDL 2x10 + Pallof 2x10 | squat 2x8 + pulldown 2x8 · calf raise 2x10 + bench 2x8 |
+| **STR-B** Satu kaki | A-march/A-skip 3x15 m · Bulgarian split squat 3x8 + row 3x10 · RDL satu kaki 2x8 + overhead press 2x8 · tahan jinjit satu kaki 3x30 detik + side plank 3x25 detik | split squat 2x8 + row 2x10 · tahan jinjit 2x30 detik + side plank 2x25 detik |
+| **STR-C** Pinggul dan tenaga | Pogo, atau boks rendah 3x4 kalau tahapnya udah · RDL 3x8 + overhead press 3x8 · hip thrust satu kaki 3x8 + pulldown 3x10 · KB swing 4x12 + calf raise satu kaki 3x12 | RDL 2x8 + press 2x8 · swing 3x12 + calf raise 3x10 |
+| **STR-D** Badan atas dan core | pulldown 3x8 + bench 3x8 · row 3x10 + press 3x8 · face pull 3x15 + dead bug 3x8 | pulldown 2x8 + bench 2x8 · face pull 2x15 + side plank 2x30 detik |
+
+**STR-L · Ringan** · 15–20 menit · RPE ≤6 · goblet squat, RDL satu kaki, row, calf raise, dead bug, 1–2 set · [R-STR-05]
+**STR-M · Minimum** = kolom 20 menit di atas · [R-STR-06]
+**STR-H · Tanpa gym** · 20 menit · RPE 7 · 3–4 putaran: split squat 10, push-up 8–15, RDL satu kaki pakai ransel 10, calf raise di tangga 15, side plank 25 detik · [R-STR-06]
+**MOB-10 · Opsional** · 10 menit · couch stretch, open book, 90/90, ankle ke dinding · [R-STR-11]
+- Mepet: buang pasangan ketiga, jangan squat atau betis. STR-D: 1–3 hari sebelum sepeda besar, bukan sehari sebelum tes. Copenhagen dan farmer carry: penutup pilihan.
+
+### Panas dan keringat
+**SWEAT-T · Tes keringat** · sesi biasa ≥60 menit · [R-HYD-02] — pipis, timbang 2x, minum dari botol yang ditimbang, lap, timbang 2x. L/jam = (sebelum − sesudah + minum − urine) / jam. Catat suhu dan kelembapan.
+**HEAT-C · Cek panas** · 45–60 menit santai · [R-HYD-06] — rute dan pace sama, ~08:30, bandingin HR.
+
+### Transisi dan sebelum start
+**TRN-R · Transisi di rumah** · 15 menit, malam, sebulan sekali mulai Februari · [R-BRK-02]
+- Handuk terang, barang urut sesuai pakai: sepeda di gigi ringan, helm terbuka + kacamata, nomor di belt, sepatu, topi, gel di sepeda
+- 4x T1: lari 20 m → kacamata renang lepas → helm **dikunci** → kacamata → sepatu → nomor → dorong sepeda, naik sesudah garis
+- 4x T2: turun sebelum garis → sepeda ditaruh → **baru** helm lepas → sepatu lari → topi → nomor ke depan → jalan
+- Catat waktu. Berhasil kalau selisih <5 detik. Naik: badan basah, lalu napas ngos-ngosan.
+
+**PRE-R · Rutinitas lomba (diisi di fase Specific)** · [R-MEN-02][R-MEN-03][R-MEN-04]
+- −3 jam: bangun, sarapan teruji 75–150 g karbo, ~450 mL kalau panas · −2 jam: gak ada laptop · −90 sampai −60 menit: datang, taruh sepeda, jalanin rute transisi · −60 sampai −45: kafein kalau teruji · −30: 10 menit gerak ringan, teduh, minum dingin · −5: napas pelan, baca target · start: samping atau belakang, 100–200 m pertama ditahan
 
 ---
 
 ## 7. Adaptation playbook
 | Situation | Do this | Rules |
 |---|---|---|
-| Week falls apart (work, life) | Do the ★ core sessions; drop the rest, don't stack | R-VOL-09, R-VOL-07, G6 |
-| Want to play basketball / boulder / padel | Use the flex slot instead of an optional easy session; RPE ≥7 → G1 | R-VOL-09, R-EVT-02 |
-| Bored of the same gym session | Rotate A/B/C; swap accessories each block, keep main lift ≥4 weeks | R-STR-10 |
+| Week falls apart (work, life) | Go one size down (Penuh → Normal → Berantakan → Darurat); drop in the fixed order, don't stack | R-VOL-07, G6 |
+| Bored of the same session | Gym: change accessories, keep main lifts for the block. Run/bike: another type from the library | R-STR-10, R-RUN-05, R-BIK-08 |
 | Can't hold the easy cap outdoors | Uphill treadmill easy (RUN-UTZ) or walk breaks | R-RUN-10, R-RUN-02 |
 | Outpace run turns into a race | Let them go; if you joined → G1, no other hard that week | R-RUN-03 |
-| Outpace on Saturday | Sunday = long ride | R-EVT-01 |
-| Organiser day, can't train (e.g. 6 Dec) | Full rest; long run dropped that week, not stacked | G3, G6, R-EVT-01 |
-| Next run would be the longest in 30 days | ≤10% longer (ladder in Section 2) | R-VOL-06 |
-| 100 km group ride (9 Jan) | BIK-EV: own HR, 40–60 g/h, sodium, bail-out rules, easy days after | R-EVT-07 |
-| Group pace pulls HR above 145 | Let them go; ride your own HR | R-EVT-07, R-BIK-02 |
+| Missed a long run | Repeat the last completed distance, don't jump | R-VOL-06 |
 | Heavy legs off the bike | Normal; first km easy, judge after km 2 | R-BRK-01 |
-| Test week | No strength the day before; no test in the 3 days after a big ride | R-STR-02 |
-| Weekend has a hard brick | Fri = STR-L | R-STR-02 |
-| A-race week | Race-week table (Section 4) | R-TAP-01, R-RACE-02, R-REC-06, G7 |
+| Weekend has a hard brick | Thursday gym = STR-D or STR-L, no heavy legs | R-STR-02 |
 | Weight dropping, unusual fatigue, or feeling slower in race week | G5/G9 check, not nerves | R-TAP-04 |
 | Bad sleep the night before the race | Expected; plan doesn't change | R-REC-06 |
-| Nervous before the race | Check goal difficulty and readiness evidence; slow breaths; cue phrase | R-MEN-03, R-MEN-02 |
 | Anxiety affecting sleep, work or life for days | Sport psychologist or doctor | R-MEN-06, G9 |
 | Panic at the swim start | Safety stroke or float on the back, signal if needed, restart controlled | R-MEN-05, R-SWM-05 |
-| Client work on race morning | Not today; the day before stays light where possible | R-MEN-04 |
 | Tempted to race faster than the time budget | Targets come from the Specific bricks, not the watch | R-RACE-07 |
-| Want a 70.3 in 2027 | Not before the gate; earliest ~2028 | R-PER-04 |
+| Got a Maybank slot | 10K, counted as hard; no full before Bintan (advice) | Section 2, G1 |
 | No B-race available | Full BRK-R in race kit stands in | R-EVT-06 |
-| B/C event | Easy days around it; rehearse everything | R-TAP-02 |
 | Team sport invite | Replaces that day; hard → G1 | R-EVT-02 |
 | Missed session | Drop it; missed swim → swap within the week if a day is free | G6, R-SWM-07 |
-| Missed strength | Drop it; 2 in 2 weeks → STR-M | R-STR-08 |
-| Adding a new plyo drill | One new type per 2 weeks, after heavy work | G2(b), R-STR-03 |
+| Missed strength | Drop it; 2 in 2 weeks → STR-M; no gym → STR-H | R-STR-08, R-STR-06 |
 | Back after ≥7 days off running | Gate test → RUN-RTR steps; physio's plan first | R-INJ-06 |
-| Stomach upset in a long ride/brick (GI ≥4/10 twice) | −15 g/h for 2 weeks, then rebuild; try another product | R-NUT-05 |
-| Finished a session heavier than you started | Drinking too much; drink less next time | R-HYD-04 |
-| Lost >3% body mass in a session (>2.25 kg) | Drink more next time per SWEAT-T; replace 1.25–1.5 L/kg after | R-HYD-04 |
 | Confusion, vomiting, headache, dizziness in heat | Stop, cool down, get medical help; no mantra overrides this | G8, G9, R-MEN-01 |
-| Weight dropping without trying, low libido/energy, frequent illness | ≥2 signs for 2–3 weeks or a bone stress injury → doctor / sports dietitian | R-NUT-08, G9 |
 | Slept <5 h, or 2nd night in a row <6 h | That day's hard session → easy or rest; easy sessions go ahead | G5, R-REC-02 |
-| One short night (5–6 h), no other flag | Plan as written | G5 |
-| Party / late night before a session (e.g. 31 Dec) | Plan already has the next day off; if not, G5 sleep rule decides | G5, G6 |
-| Monthly sleep average <6.5 h | Next block: half step or repeat (R-VOL-08) | R-REC-02, R-VOL-08 |
 | Mild cold, no fever, feeling OK | Easy ≤45 min, no hard, no team sports | R-REC-03 |
 | Fever, body aches, chest symptoms, palpitations, vomiting/diarrhoea, generally unwell | No training; fever/chest → doctor; back ≥24 h symptom- and fever-free, 1–2 easy sessions first | R-REC-03, G5, G9 |
-| Sick in race or event week | R-REC-03 decides, not event pressure | R-REC-05 |
-| Ice bath after the gym? | No; fine after races or hot long sessions | R-REC-04 |
-| Work crunch | Core week | R-EVT-03 |
-| Travel | Easy runs + hotel pool + STR-M | R-EVT-04 |
+| Travel | Easy runs + hotel pool + 2 × STR-H | R-EVT-04 |
 | Problem in the water | Stop, float, signal, out | R-SWM-05 |
-| HR drifting on a long/hot session | Keep the cap, slow down | R-BIK-07, R-RUN-02 |
-| Hot trainer/treadmill room | Fan, towel, fluids | R-BIK-03 |
 | Very hot day (outside heat block) | Keep caps, cut 20–30%, or pool/indoors | R-HYD-03 |
-| Very hot day in the heat block | Heat sessions stay easy and ≤75 min; stop on any G8 sign | R-HYD-06, G8 |
-| Race water ~30 °C+ | Swim conservatively | R-SWM-10 |
 | Pool closed | Easy ride or rest | R-EVT-04 |
-| Load ratio >1.3 | Read in the recap; acts only with another red flag | R-VOL-04 |
 | "Is this week OK?" | Type `review:` | R-MON-02 |
 
 ---
 
 ## 8. Fuelling & heat protocol (75 kg)
-### Daily (R-NUT-01, R-NUT-03, R-NUT-04)
-| Day type | Carbs | Protein | Notes |
-|---|---|---|---|
-| Rest / easy day (<60 min) | ~3–5 g/kg (~225–375 g) | ~1.6 g/kg (~120 g), 4 × 20–25 g | easy ≤60–75 min may be fasted |
-| Strength / key session day | ~4–5 g/kg (~300–375 g) | same, one portion within ~2 h after | carb snack 20–45 min before |
-| Long ride / brick / 2-session day | ~5–7 g/kg (~375–525 g) | same | carb meals before and after; 30–60 g/h during |
-| 8–10 h band (future) | ~5–7 g/kg baseline | same | every session >75 min fuelled |
+Daily carbs and protein: Section 3 table. Heat: R-HYD-01, 03, 06, 07.
 
 ### In training (R-NUT-02, R-NUT-05, R-HYD-04, R-HYD-05)
 | Session | Before | During | After |
@@ -699,9 +760,9 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 | Key session / strength | carb snack 20–45 min before | water; mouth rinse optional | carbs + ~20–25 g protein |
 | 60–90 min | carb snack | water to thirst (+ electrolyte if hot) | carbs + protein |
 | >75–90 min long ride / brick / long RUN-UTZ | carb snack or meal | 30–60 g/h; fluid from SWEAT-T; sodium if >2 h or >1.2 L/h; Build+: race product at race rate | 1.25–1.5 L per kg lost, salty food, carbs + protein |
-| 3–4 h group ride (9 Jan) | carb-rich dinner + breakfast ~75–150 g | 40–60 g/h, sodium 300–600 mg/h, planned fluid | as above |
+| 100 km group ride (9 Jan) | carb-rich dinner + breakfast ~75–150 g | 40–60 g/h, sodium 300–600 mg/h, planned fluid | as above |
 
-### Race (Olympic, R-RACE-05; ~3:00–3:15 for Matt)
+### Race (Olympic, R-RACE-05; 3:12–3:23 for Belitung)
 | When | What |
 |---|---|
 | Day before | ~8–10 g/kg carbs (~600–750 g), low fibre, tested before a B-race |
@@ -710,16 +771,9 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 | Caffeine (optional) | ~225 mg (3 mg/kg) 45–60 min before, tested ≥2× |
 | Before the start | shade, cold drink |
 | Swim | nothing |
-| Bike | ~60 g/h (~80 g) from the first 10 min · fluid per SWEAT-T to stay ≤~2–3% loss · sodium 300–600 mg/h if indicated |
+| Bike | ~60 g/h (~85–90 g total) as gel or drink, alarm every 15–20 min · fluid per SWEAT-T to stay ≤~2–3% loss · sodium 300–600 mg/h if indicated |
 | Run | water + 0–30 g (gel/cola) if tolerated · ice/sponges on head and neck |
 | After | replace fluid 1.25–1.5 L/kg lost, salty food, carbs + protein |
-| 70.3 (future) | 60–90 g/h mostly on the bike, glucose+fructose, sodium plan (R-RACE-06) |
-
-### Heat (G8, R-HYD-03, R-HYD-06, R-HYD-07)
-- Normal weeks: key sessions early, pool or trainer/treadmill with a fan; hot day → keep caps, cut 20–30%.
-- Heat block (~15 Mar → taper): 2–3 easy sessions/week at ~08:00–09:30, 45–75 min; HEAT-C every 2 weeks; taper keeps ≥3 short race-time exposures.
-- Race day: shade + cold drinks before, ice/sponges during.
-- Heat illness or low blood sodium signs → stop, cool, get help (G8, G9). Self-talk helps tolerate heat, so the stop signs matter more, not less.
 
 ---
 
@@ -733,44 +787,32 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 - Everything else (RHR, HRV, wellness prompt, load ratio) is collected, not acted on daily.
 
 ### After every session
-- RPE (Intervals prompt); strength kg × reps; plyo type + contacts; swim stroke count; bike moving time.
+- RPE (Intervals prompt); strength kg × reps; plyo type + seconds; swim stroke count; bike moving time.
 - Long sessions/bricks: carbs g/h, fluid mL/h, sodium mg/h, GI 0–10 (R-MON-08); BRK-R: T1/T2 times.
 - Monday: morning weight, same scale, after toilet (R-NUT-08; baseline 75 kg).
 
 ### Weekly (optional) · `review:`
-- 3–5 lines: done vs planned this week, core sessions hit, hard count vs G1, anything to change next week. Mid-block changes only if the data calls for it.
+- 3–5 lines: done vs planned this week, protected sessions hit, hard count vs G1, anything to change next week. Mid-block changes only if the data calls for it.
 
 ### Monthly recap (1st of the month, scheduled task) · R-MON-02
-- Planned vs done per week and per sport, % core sessions done · hours per sport · hard count · CTL start → end · sleep average + nights <6 h · RHR/HRV trend vs normal range · longest run and ride · illness days · weight trend + LEA signs (R-NUT-08) · R-VOL-08 verdict (NAIK / NAIK SETENGAH / ULANG) and next block's loading-week hours.
+- Planned vs done per week and per sport, % protected (★) sessions done · hours per sport · hard count · CTL start → end · sleep average + nights <6 h · RHR/HRV trend vs normal range · longest run and ride · illness days · weight trend + LEA signs (R-NUT-08) · R-VOL-08 verdict (NAIK / NAIK SETENGAH / ULANG) and next block's loading-week hours.
 - Also at block end: tests due · stroke-count trend · bike HR at fixed effort · brick check · cadence step · plyo stage · SWEAT-T results · HEAT-C trend · cue-phrase use · bible update if anything changed.
 
 ---
 
 ## 10. Progression gates
 ### Monthly progression (R-VOL-08)
-1. Matt says "go" (standing yes from 21 Dec; he can pause it any month). 2. ≥80% of core sessions done in the block. 3. ≤3 sick days. 4. Monthly sleep average ≥6.5 h (6.0–6.5 h → half step). 5. No R-VOL-06 breach. 6. Weight stable and no R-NUT-08 signs.
+1. Matt says "go" (standing yes from 21 Dec; he can pause it any month). 2. ≥80% of protected (★) sessions done in the block. 3. ≤3 sick days. 4. Monthly sleep average ≥6.5 h (6.0–6.5 h → half step). 5. No R-VOL-06 breach (Matt's own January distances don't count as one). 6. Weight stable and no R-NUT-08 signs.
 - All pass → +10–15% loading-week hours (max +0.75 h/week). One fails (other than sleep half-step) → half step. ≥2 fail → repeat. Two repeats in a row → −0.5 h/week and look at what's blocking. Never raise hours just to "earn" a longer race (R-PER-05).
 
-### Raise the run easy cap
-- RUN-VT1 ×2 on normal days → lower value, max 160.
-
-### Increase cadence
-- Previous step natural, no calf soreness → +≤5 spm next block (G12).
-
-### Add a new plyo type (G2(b), R-STR-03)
-- Previous type feels easy · not in a test, event or race week.
-
 ### Long ride build for 9 Jan (R-EVT-07)
-- 2 h on 2 Jan only if the 19 Dec ride ended with GI ≤3/10. 2 h ride not done by 3 Jan → treat 9 Jan as a shorter ride (bail-out at ~60–70 km planned in).
+- 2 h on 2 Jan is on (Matt). 2 h ride not done by 3 Jan → treat 9 Jan as a shorter ride (bail-out at ~60–70 km planned in).
 
-### Start bike quality (BIK-Q)
-- Trainer + fan, BIK-T done, ≥80% of rides done in the block, G1 room, picked by R-INT-11.
+### Start bike quality (BIK-Q, BIK-SS)
+- Saddle checked, trainer + fan, ≥80% of rides done in the block, G1 room, slot in the hard budget (R-INT-05).
 
 ### Start run quality (RUN-UTQ)
-- Build 1 · run TT done · picked by R-INT-11.
-
-### Professional bike fit
-- Pain on 2+ rides · before clip-ons · >3 h/week bike or >2 h ride · equipment change.
+- Build 1, from week 2 · run TT done · January gate passed.
 
 ### Start SWM-C
 - CSS tested · ≥80% of swims done in the block · 3 × 300 m ≤30 s rest at RPE ≤5.
@@ -784,14 +826,8 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 ### Race-ready for A1 (end of Specific)
 - 1500 m continuous in open water done · ≥2 BRK-R with full fuel, timed transitions and PRE-R · cue phrases used ≥2 weeks · tiered goals and time budget set from the bricks.
 
-### Return to normal running after an injury break (R-INJ-06)
-- Physio clearance · gate test passed · RUN-RTR steps done · 3 pain-free continuous 30-min runs → strides, intervals and Outpace long run (≤ longest pain-free run + 10%).
-
 ### Add a new hard session type
 - Monthly gate passed + no G5 flag after last block's hard sessions (R-INT-07).
-
-### Start a 70.3 build (R-PER-04; not before A2, earliest ~2028)
-1. An Olympic finished healthy. 2. ≥12 weeks at ≥6 h/week with gates passing. 3. Swim 2000 m · ride 3 h · run 90 min easy. 4. M1–M8 integrated (done). 5. Pro bike fit done. 6. Race fuel plan rehearsed at 60–90 g/h with GI ≤3/10. 7. Matt picks the race and can sustain a 20–24-week build at ~7–9 h/week.
 
 ---
 
@@ -799,53 +835,25 @@ Format: `Sport · duration · target · RPE · [rules]`. Push via Intervals cale
 | Question | Current default | What changes it |
 |---|---|---|
 | B-race before A1 | none yet; full BRK-R stands in | Matt picks one 4–8 weeks out (search on request) |
-| G1 number | 2 | Matt |
-| G2(c) 2×/week always vs 1× maintenance in Specific | 2× kept | Matt |
 | Is the monthly % right for him? | +10–15% loading weeks if gate passes (R-VOL-08) | January recap (1 Feb): CTL change, sleep, completion |
-| Were Outpace runs missing from the data (20 Dec recorded 0.4 km)? | ladder from 5.6 km | Matt uploads/confirms |
-| Power source for the bike | none; HR/RPE zones | trainer with power / power meter |
-| True bike threshold | FTP 196 W (COROS estimate); BIK-T | BIK-T when trainer arrives |
-| Uphill-treadmill transfer to a triathlete | practitioner (SWAP, runners) | his easy HR outdoors + run TT trend |
-| Which leg matters most for an age-group Olympic? | balanced, swim weighted up for him; R-INT-11 picks quality | no age-group Olympic data exists |
-| Olympic bike intensity for a ~3-h amateur | steady RPE 6–7, no surges | his BRK-R bricks + B-race |
-| Do transition rehearsals save time for amateurs? | rehearse anyway (cheap) | his timed bricks |
-| Do mental skills work in real races? | practise them; modest expectations | no age-group triathlon RCTs |
-| Swim-start panic: what works? | R-MEN-05 practitioner plan | no study exists |
+| Trainer type? | none recorded; feel + HR + wheel speed | Matt tells the model; if it gives watts, use them |
+| True bike threshold | FTP 196 W (COROS estimate) | BIK-T after the saddle check |
+| Last 2–3 km of the long run at RPE 5–6 from March? | no: long run stays ≤155 bpm | Matt; it would go above his easy cap (M12 §4) |
+| More than 60 g/h carbs in the race? | no, 60 g/h | gut training passes; one small amateur study favours more (M14-F10) |
 | His sleep need | ≥7 h default; monthly average feeds R-VOL-08 | own sleep vs session quality |
 | Matt's sweat rate and sodium | ~1.9 L/h population estimate | SWEAT-T (2 Jan, 9 Jan) |
-| Race carbs for a ~3-h amateur | ~60 g/h on the bike | gut-training logs + B-race |
+| Race carbs for a ~3:15 amateur | ~60 g/h on the bike | gut-training logs + B-race |
 | Is he heat-acclimatized enough? | heat block 2–4 weeks before taper | HEAT-C trend |
 | Caffeine response | optional ~225 mg, tested | his own trials (G7) |
 | Is the CSS of 2:22/100 m right? | provisional ±3–4 s (own estimate) | CSS retest Thu 14 Jan |
 | Belitung water temp / wetsuit / aid stations / transition layout | expect non-wetsuit, hot | athlete guide |
-| A1 exact date and A2 race identity | placeholders | registration |
+| Exact 2027 dates for Belitung and Bintan | 2026 dates as placeholders | registration |
 
 ---
 
 ## 12. Evidence index
-Modules integrated: `research-M1` … `research-M8` (v1.0, checked 2026-11-26/27) · `research-M9-swap-monthly-progression` (v1.0, 2026-12-21).
+Sources sit next to each rule. **ACTIVE** = backed by research (grade shown) · **DEFAULT** = practitioner habit, Matt's call or own arithmetic · **LOCKED** = guardrail. Mxx-Fyy = finding number in that research file.
 
-| Rule | Status | Finding IDs |
-|---|---|---|
-| R-INT-01, 02, 06, 07, 08 | ACTIVE | M5-F12, F40, F41; M1-F01, F03–F06, F09, F12, F33; M4-F04, F22, F32; M9-F01, F06 |
-| R-VOL-02, 04, 06, 07 | ACTIVE | M1-F24–F27, F29, F30, F35; M5-F09; M7-F12, F13; M9-F12, F13 |
-| R-PER-01, 04, 05 | ACTIVE | M1-F17–F21; M8-F13, F14, F16–F18; M9-F17 |
-| R-TAP-01, 03, 04 | ACTIVE | M1-F31–F34, F36; M2 §8.3; M6-F28, F37; M8-F16 |
-| R-SWM-01 … 11 | ACTIVE | M3-F01–F42; M1-F11, F29, F32, F44; M2-F16, F17; M8-F04, F06, F07 |
-| R-BIK-02 … 11 | ACTIVE | M4-F01–F67; M1-F12, F13; M5-F27; M7-F16, F17; M8-F07 |
-| R-RUN-02, 03, 06, 07, 08, 09 | ACTIVE | M5-F02–F10, F15, F26, F30–F42; M1-F10–F12, F16; M4-F43; M7-F07, F09, F10, F20–F22, F24 |
-| R-BRK-01, 03 | ACTIVE | M5-F16–F29; M4-F53; M8-F07 |
-| R-STR-01 … 09 | ACTIVE | M2-F01–F34; M1-F13, F35; M5-F26; M7-F25 |
-| R-NUT-01 … 06, 08 | ACTIVE | M6-F01–F19, F33–F36; M9-F05 |
-| R-HYD-02 … 07 | ACTIVE | M6-F20–F32; M4-F19; M5-F46; M8-F14 |
-| R-INJ-02, 03, 05, 07 | ACTIVE | M7-F07, F09–F27 |
-| R-REC-02, 03, 04, 06 | ACTIVE | M7-F30–F38, F40; M8-F28 |
-| R-MEN-01 … 04 | ACTIVE | M8-F15, F20–F22, F25–F27 |
-| R-MON-01, 03, 04, 05, 06 | ACTIVE | M1-F13–F15, F23, F29, F38–F45; M4-F14; M9-F07 |
-| R-EVT-03, 05, 06 | ACTIVE | M1-F11, F13, F30, F35, F44; M2-F34; M8-F15–F17 |
-| R-RACE-01, 03, 04, 05, 06, 08 | ACTIVE | M3-F30–F33; M4-F52–F54; M5-F12, F13, F23, F27, F42–F46; M6-F07, F08, F10–F14, F26, F37; M8-F05–F07, F09 |
-| R-VOL-08, R-VOL-09, R-INT-09, R-INT-10, R-INT-11, R-RUN-04, R-RUN-05, R-RUN-10, R-STR-10, R-STR-11 | DEFAULT (new v1.2; practitioner / Matt's call) | M9-F02–F09, F12–F20; M2-F01–F11; M7-F14 |
-| R-VOL-03, R-SWM-12, R-BIK-01, R-RUN-01, R-BRK-02, R-MON-07, R-MON-08, R-REC-01, R-INJ-06, R-MEN-05, R-RACE-02, R-EVT-07 | DEFAULT (researched, no study exists / level IV only) | see rules |
-| R-INT-03, 04, 05, R-VOL-01, 05, R-PER-02, 03, R-TAP-02, R-HYD-01, R-INJ-09, R-REC-05, R-MEN-06, R-MON-02, R-MON-09, R-EVT-01, 02, 04, R-RACE-07 | DEFAULT | see rules |
+Modules: `research-M1` … `research-M9` (Nov–Dec 2026) · `research-m10-strength-moves` · `research-m11-swim-sessions` · `research-m12-run-sessions` · `research-m13-bike-sessions` · `research-m14-efficient-week` (28 Dec 2026; most studies read as abstracts only, numbers not checked against the original tables).
 
-Data behind "Fit to Matt": COROS + Intervals.icu, pulled 2026-11-26/27 and 2026-12-21 (CSS fit: Intervals activity 2 Dec 2026). Full source lists: `research-M1` … `research-M9` §8 / §1.
+"Fit to Matt" data: COROS + Intervals.icu, pulled 26–27 Nov, 21 Dec and 28 Dec 2026.

@@ -31,5 +31,6 @@ tags: [dashboard, training, coach-tirta]
 - Belum dicoba di HP Matt.
 
 ## Log
+- 2026-12-28: jatah waktu Belitung ikut bible v1.4: renang 39-41, sepeda 86-89, lari 62-65, transisi 5-8 menit (was 34-39 / 80-86 / 60-63 / 4-8).
 - 2026-12-28: batas lari santai jadi 155 (was 150).
 - 2026-12-28: dibuat dari [[dashboard-philosophy]]. Hitungan dicek ke data asli, layar dites ukuran HP dan laptop pakai data asli yang disalin.
