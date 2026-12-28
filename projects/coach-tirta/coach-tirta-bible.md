@@ -7,7 +7,7 @@ source: Claude Project "Coach Tirta" → claude/coach-tirta-bible.md (exported 2
 tags: [coach-tirta, triathlon, bible]
 ---
 # Coach Tirta Bible
-Version: v1.3 · 2026-12-28 · Research modules integrated: 9/9 (M1–M9) · Guardrails v1.3 · Profile v1.2
+Version: v1.3 · 2026-12-28 · Research modules integrated: 9/9 (M1–M9) · Guardrails v1.4 · Profile v1.2
 Priority: Guardrails (`02-guardrails.md`) > this bible > research modules > general knowledge. This bible can make a guardrail stricter, never looser.
 
 ---
