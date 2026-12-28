@@ -1,7 +1,7 @@
 ---
 type: plan
 status: active
-updated: 2026-12-22
+updated: 2026-12-28
 block: 2026-12-22 → 2027-01-31
 source: Claude Project "Coach Tirta" chat 21 Dec 2026 (block pushed to Intervals.icu)
 tags: [coach-tirta, training, month-plan]
@@ -26,6 +26,13 @@ Why this shape: CTL flat ~23 since mid-Nov, last week only 3.3 of 5.9 h done, Ma
 - Targets: January loading-week avg ~6.1 h vs Dec completed avg 4.5 h. CTL 22.8 → ~26–27 by 24 Jan.
 - Recap: scheduled task "Coach Tirta rekap bulanan", 1st of each month 06:35 WIB (first 1 Jan). Weekly check = `review:`.
 
+## Actual
+| Week | Planned h | Done h | Notes |
+|---|---|---|---|
+| 22–27 Dec | 3.7 | ~2.0 | Done: Tue uphill run, Thu BIK-E (indoor). Skipped: Wed SWM-B (short sleep). Not recorded: STR-A, STR-C, Outpace. Extra: Thu evening run 5.0 km, avg HR 182 (hard, not planned). ★ core 1 of 3 |
+
 ## Log
+- 2026-12-28: week 1 logged. If Outpace 27 Dec was not run, the 6.8 km cap for 3 Jan breaks the +10% rule (longest run since 4 Dec is 5.1 km → ~5.6 km). Plan not changed, see [[notes-for-rework]].
+- 2026-12-23: SWM-B skipped, tired from short sleep (main sleep 5h28). Dropped, not moved.
 - 2026-12-22: Tue run done: uphill treadmill 36 min, 4.0 km, avg HR 152 (cap 150, 90% of time <161), +202 m, strides done. Gym skipped. Moves this week: STR-A → Thu 24 after BIK-E; SWM-B Wed 23 evening (no morning swim); STR-C → Sat 26 midday/evening (Matt can train on 26 after all). Strength still 2× this week.
 - 2026-12-21: block planned and pushed (45 events). First session Tue 22 Dec.

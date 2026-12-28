@@ -1,7 +1,7 @@
 ---
 type: dashboard
 status: live
-updated: 2026-12-22
+updated: 2026-12-28
 artifact_url: https://claude.ai/artifact/3XAC5NBX5Qg4b5tXPtxt7c
 claude_project: Coach Tirta
 tags: [dashboard, training, coach-tirta]
@@ -30,9 +30,12 @@ tags: [dashboard, training, coach-tirta]
 - Rules change only via `sync dashboard:` in the Coach Tirta project.
 
 ## Known issues
+- Weekly card still says "Band 4.5–5.5 jam/minggu, maks 6" and the progress card "loop mingguan"; bible v1.2 is monthly with 5.5–6.5 h loading weeks.
+- Manual log is barely used: only two entries (30 Nov and 1 Dec). RPE in Intervals: 3 of 29 activities since 23 Nov.
 - Sleep dataset covers 14 nights; the monthly recap does the real monthly average.
 
 ## Log
+- 2026-12-28: checked in the re-export. No rule edits since 22 Dec; two stale texts found (see Known issues), not changed. Matt's dashboard complaints are in [[notes-for-rework]]. His 13 Dec wrong-sleep report was about [[dashboard-vercel]], not this one.
 - 2026-12-22: synced to guardrails v1.3 / bible v1.2 (readiness = G5 red flags only; was RHR/HRV/sleep<6 h/soreness flags with REST verdict). Sleep warning 6.5 h (was 7 h). Loop card weekly → monthly. M9 in modules.
 - 2026-12-13: sync v2 done: knee bands, `full:true`, CT config block, countdowns; made private.
 - 2026-12-01: export filled data sources and sync status (was "to fill from export").

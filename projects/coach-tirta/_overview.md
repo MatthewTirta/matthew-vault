@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-22
+updated: 2026-12-28
 claude_project: Coach Tirta
 tags: [project, training, triathlon]
 ---
@@ -14,11 +14,12 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - **A-races:** Belitung Olympic, Apr 2027 (A1) and Oct 2027. Not registered yet.
 - **Docs:** bible v1.2 (21 Dec, monthly system) · guardrails v1.3 · profile v1.2 · research M1–M9 (M9 = SWAP + monthly progression, 21 Dec).
 - **Now:** [[plans/2026-12-22-block-january]], 22 Dec – 31 Jan, 45 events in Intervals. 100 km ride Sat 9 Jan, CSS Thu 14 Jan, run TT Tue 19 Jan.
-- **Data (21 Dec):** CTL 22.8 (flat since mid-Nov); last 4 weeks 3.2 / 4.8 / 6.6 / 3.3 h; 7-night sleep avg 6.5 h.
+- **Data (28 Dec):** CTL ~22 (flat since mid-Nov); weeks 23 Nov → 27 Dec = 3.2 / 4.8 / 6.6 / 3.3 / ~2.0 h (deload week, 3.7 h planned). No strength recorded since 15 Dec, no swim since 16 Dec. Main sleep 21–28 Dec avg ~7.7 h.
+- **Rework:** feedback, conflicts and open questions are in [[notes-for-rework]].
 - **Recap:** scheduled task "Coach Tirta rekap bulanan", 1st of each month 06:35 WIB. Weekly check = `review:`.
 
 ## Decisions
-- Triathlon only, for Matt first. Start conservative; add volume only when Matt says he can and the data agrees.
+- Triathlon-based, but not only triathlon (21 Dec); for Matt first. Start conservative; add volume only when Matt says he can and the data agrees.
 - Plans are monthly (block of 3 loading weeks + 1 deload), pushed at once; missed sessions stay missed; monthly recap on the 1st (21 Dec). Weeks still Mon–Sun, Monday always rest. Sunday = Outpace long run (or organiser day).
 - Load rises month to month: +10–15% loading-week hours if the monthly gate passes (bible R-VOL-08). Was: weekly band 4.5–5.5 h.
 - G5 = red flags only: illness/chest/fever → no training; sleep <5 h or 2 nights <6 h → hard becomes easy. RHR/HRV read monthly, not daily (21 Dec). Was: RHR ≥53 / HRV below normal / sleep <6 h changed the day.
@@ -31,22 +32,25 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 - No power meter and no plan to buy one. Bike: Camp SR3D.
 - Trainer: leaning Strummer BT-10 over Magene T100/T110. Budget not there yet.
 - 100 km easy ride on 9 Jan 2027. No B-race in Feb.
+- 2027 running: plans to join Maybank Marathon once registration opens, maybe JRF. Not checked against the Belitung dates.
+- Chat replies: explain rule codes in plain language, not bare G/R codes (2 Dec).
 
 ## Open items
 - [ ] Register Belitung A1.
 - [ ] Pick a B-race (sprint/aquathlon 4–8 weeks before A1).
 - [ ] Buy trainer (when budget allows).
 - [ ] Set Intervals swim threshold pace to 2:22/100 m (0.704 m/s); it is still 2:00/100 m.
-- [ ] Dashboard sync v2 waiting for Matt's "ya" (10 diffs vs bible v1.0 / guardrails v1.2; bible is v1.1 now).
 - [ ] G1 number still TODO in guardrails.
 - [ ] Profile TODOs: bedtime, double-session days.
-- [ ] Check whether Outpace runs are missing from Intervals (20 Dec recorded 0.4 km).
-- [ ] RUN-VT1 talk test still not done.
+- [ ] Check whether Outpace runs are missing from Intervals (20 Dec recorded 0.4 km, 27 Dec nothing).
+- [ ] Long-run cap for 3 Jan: 6.8 km in the plan vs ~5.6 km by R-VOL-06 if 27 Dec was not run.
+- [ ] Rewrite the 11 January swims: they parse as 0 steps in Intervals, incl. the CSS test 14 Jan.
+- [ ] Artifact dashboard still says 4.5–5.5 h band and "loop mingguan".
+- [ ] Pick one dashboard (artifact, Vercel app, Pace Lab).
+- [ ] RUN-VT1: session was run 9 Dec, but the "comfortable" stage HR was never reported.
 - [ ] Optional: add `month:` trigger to the project instructions.
 - [ ] BIK-FIT: saddle height check (R-INJ-05).
 - [ ] Belitung athlete guide: wetsuit rule, water temp.
-- [ ] Add the vault block to the project instructions.
-- [ ] Decide if the dashboard artifact should stop being public.
 
 ## Docs (full text)
 - [[project-instructions]] · [[guardrails]] · [[athlete-profile]] · [[coach-tirta-bible]] · [[research-brief]] · [[bible-spec]]
@@ -54,11 +58,13 @@ Matt's AI triathlon coach in the claude.ai Project "Coach Tirta". Evidence-based
 
 ## Pieces
 - [[dashboard-daily]]: daily dashboard artifact
+- [[dashboard-vercel]]: coach-tirta.vercel.app
 - [[pace-lab]]: COROS → Supabase archive + Pace Lab
 - [[intervals-icu-connector]]: custom Intervals.icu MCP
 - Training facts and gear: [[areas/training]]
 
 ## Log
+- 2026-12-28: re-export from the Claude Project. New: [[notes-for-rework]], [[dashboard-vercel]]. Week 22–27 Dec logged (~2.0 of 3.7 h; Wed swim, both strength sessions and Outpace not done or not recorded; unplanned hard run 24 Dec, avg HR 182). Fixed: RUN-VT1 was "not done", but it ran 9 Dec with no result reported. "Triathlon only" → "triathlon-based". Closed: dashboard sync v2 (done 13 Dec), vault block in instructions, public dashboard (private since 13 Dec). Bible, guardrails and M9 match the project; no numbers changed.
 - 2026-12-22: dashboard synced to guardrails v1.3 / bible v1.2: readiness now G5 red flags only (sleep <5 h or 2 nights <6 h → EASY; was RHR ≥53 / HRV low / sleep <6 h / soreness flags with GO-EASY-REST), sleep-average warning at 6.5 h (R-VOL-08, was 7 h), "Loop bulanan" card, M9 added to research progress. Week 1 sessions moved (see block note).
 - 2026-12-21: switched to monthly planning (Matt). Guardrails v1.3 (G4 monthly progression, G5 red flags only), bible v1.2 (R-VOL-08/09, R-INT-09/10/11, R-RUN-10, R-STR-10/11; deload moved to 21–27 Dec holiday week), research M9 (SWAP free posts + 10%-rule evidence + Couzens ramp rates). Block 22 Dec–31 Jan pushed (45 events). Monthly recap scheduled task created.
 - 2026-12-02: CSS test done: T400 8:40, T200 3:56, CSS 2:22/100 m (was TBD). Bible v1.1: swim paces from CSS; knee score only when the knee gives a signal (was `knee X / Y / Z` after every session). Removed the knee line from STR-A, STR-B and BIK-L in Intervals. Lesson: a timed rest written as a plain step counts as training on COROS; SWM-B Fri 4 Dec uses `intensity=rest` as a test.

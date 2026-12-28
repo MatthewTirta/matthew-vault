@@ -1,16 +1,16 @@
 ---
 type: project
 status: live
-updated: 2026-12-01
+updated: 2026-12-28
 tags: [project, data, coros, supabase, coach-tirta]
 ---
 # Pace Lab + COROS snapshot pipeline
 
 ## Pipeline
-- Cloud scheduled task, 06:00 WIB daily, works with laptop off. Never touches local disk, doesn't deploy.
+- Two cloud scheduled tasks, 06:00 and 08:00 WIB daily; the second overwrites the same day so late-synced sleep still lands. Both work with laptop off. Never touch local disk, don't deploy.
 - Pulls COROS data via the COROS connector → one JSON snapshot per day in Supabase.
 - Supabase project `ycwdhccwqcfakrxowmny`, table `public.coros_snapshots` (`snapshot_date`, `snapshot_taken_at`, `payload jsonb`), upsert on `snapshot_date`.
-- Each run pulls the widest window the API allows (28-day HRV via 4×7-day calls, 28d training load, 30d daily health, 90d sport records) so missed runs self-heal.
+- Each run pulls the widest window the API allows (28-day HRV via 4×7-day calls, 28d training load, 30d daily health, 30d sleep overview, 30d resting HR, 90d sport records) so missed runs self-heal.
 
 ## Dashboard
 - Vercel project `pace-lab` → pace-lab-plum.vercel.app. Deployed from local via CLI, no GitHub repo connected.
@@ -20,4 +20,5 @@ tags: [project, data, coros, supabase, coach-tirta]
 - HR zones copied verbatim from the COROS app (6 zones, Recovery → Anaerobic Power), not computed from LTHR. Bounds in one `ZONES` array in `index.html`.
 
 ## Log
+- 2026-12-28: pipeline now runs 06:00 + 08:00 (was 06:00 only) and stores `sleepOverview` and `restingHeartRate`. An extra 05:00 task is switched off. Both runs on 28 Dec succeeded. The Coach Tirta app is a separate dashboard: [[dashboard-vercel]].
 - 2026-12-01: checked in Coach Tirta export, no changes. Dashboard reads Intervals.icu + COROS directly; Pace Lab stays the long-term archive.

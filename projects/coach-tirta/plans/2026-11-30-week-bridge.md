@@ -1,7 +1,7 @@
 ---
 type: plan
-status: active
-updated: 2026-12-02
+status: done
+updated: 2026-12-28
 week: 2026-11-30 → 2026-12-06
 source: Claude Project "Coach Tirta" chats (week plan pushed to Intervals.icu)
 tags: [coach-tirta, training, week-plan]
@@ -25,5 +25,6 @@ Why this shape: last two runs went over the easy cap (avg HR 155 and 165), and l
 | Sun 6 | NOTE: Outpace organiser day | full rest | — | no long run this Sunday |
 
 ## Log
+- 2026-12-28: closed. Week done at ~4.6 h per the coach's review: ride moved to Fri 4 Dec (97 min vs 75 planned), Fri swim at RPE 7 instead of 4–5, STR-B moved to Sat 5 Dec and missed.
 - 2026-12-02: CSS test done (2:22/100 m). SWM-B rewritten so the 4×50 drill and the 30 s rests parse as steps. Knee X/Y/Z lines removed from STR-A, STR-B and BIK-L in Intervals (was: logged after every session).
 - 2026-12-01: exported from Coach Tirta project. Sun 29 Nov was rested after poor sleep.
