@@ -1,15 +1,16 @@
 ---
 type: index
-updated: 2026-12-01
+updated: 2026-12-29
 ---
 # 🏠 Home
 
 ## Projects
-- [[projects/coach-tirta/_overview|Coach Tirta]] · [[projects/coach-tirta/dashboard-daily|Daily Dashboard]]
-- [[projects/selena/_overview|SELENA]]
-- [[projects/creative-os/_overview|CREATIVE OS]] · [[projects/creative-os/reel-kit|reel-kit]] · [[projects/creative-os/dashboard-ig-tiktok|IG & TikTok Dashboard]]
-- [[projects/outpace/_overview|Outpace]] · [[projects/outpace/furthr|FURTHR]] · [[projects/outpace/website|Website]]
-- Side: [[projects/padel-scorer|Padel Scorer]] · [[projects/mirofish|MiroFish]] · [[projects/cuci-sepatu-matt|Cuci Sepatu Matt]]
+- **Outpace:** [[projects/outpace/_overview|Brand]] · [[projects/outpace/apparel/_overview|Baju]] · [[projects/outpace/apparel/furthr|FURTHR]] · [[projects/outpace/web/_overview|Website]]
+- **Edit video:** [[projects/creative-os/_overview|CREATIVE OS]] · [[projects/creative-os/dashboard-ig-tiktok|IG & TikTok Dashboard]] · [[projects/creative-os/reel-kit|reel-kit]]
+- **Coach Tirta:** [[projects/coach-tirta/_overview|Coach Tirta]] · [[projects/coach-tirta/dashboard-daily|Daily Dashboard]]
+- **Cuci sepatu:** [[projects/cuci-sepatu/_overview|Cuci Sepatu Matt]]
+- **SELENA:** [[projects/selena/_overview|SELENA]]
+- **Kecil-kecil:** [[projects/lainnya/padel-scorer|Padel Scorer]] · [[projects/lainnya/mirofish|MiroFish]]
 
 ## Work
 - [[work/progrez/_overview|Progrez]]
@@ -22,4 +23,5 @@ updated: 2026-12-01
 - [[research/_index|Research index]] · [[research/ai/_overview|AI Research]]
 
 ## System
+- [[_system/riset-ai|Nyuruh AI lain riset]]
 - [[_system/migration-status|Migration status]] · [[_system/export-prompt|Export prompt]] · [[CLAUDE|Rules for Claude]]

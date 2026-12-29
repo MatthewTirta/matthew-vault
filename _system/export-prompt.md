@@ -8,7 +8,7 @@ Replace `<FOLDER>` using the table, then paste the whole block as a new chat **i
 | Coach Tirta | `projects/coach-tirta/` |
 | SELENA | `projects/selena/` |
 | CREATIVE OS | `projects/creative-os/` |
-| OUTPACE-APPAREL | `projects/outpace/` |
+| OUTPACE-APPAREL | `projects/outpace/apparel/` |
 | AI Research | `research/ai/` |
 | PROGREZ | `work/progrez/` (client material → `clients/<client>/`) |
 | BRI Life | `clients/bri-life/` |

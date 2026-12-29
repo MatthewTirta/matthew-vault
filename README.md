@@ -3,6 +3,7 @@
 Matt's Obsidian vault. Synced with Git (free), private repo, edited by Matt in Obsidian and by Claude.
 
 - Rules for Claude: [CLAUDE.md](CLAUDE.md)
+- Riset pakai Codex/ChatGPT: [_system/riset-ai.md](_system/riset-ai.md)
 - Migration progress: [_system/migration-status.md](_system/migration-status.md)
 - Export prompt for other Claude Projects: [_system/export-prompt.md](_system/export-prompt.md)
 

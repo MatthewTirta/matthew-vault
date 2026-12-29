@@ -13,7 +13,7 @@ Sub-brand apparel lari di bawah Outpace Run Club, dibaca "further". Matt pegang 
 ## Current status
 - **Logo: belum fix.** 22 Sep semua arah lama (A The Stretch, B KM Marker, C Horizon Cut) dibatalkan, rombak dari nol. Brief baru: simbol abstrak jadi mark utama (wordmark pendamping), vibe quiet premium. Belum ada simbol yang dipilih.
 - **Palet:** apparel Outpace tetap ikut brand kit (`#171716` / Bone `#E4E2DD`, maks 2 warna). Identitas FURTHR sendiri boleh punya palet terpisah (belum ditentukan).
-- Riset kompetitor v2 + sourcing v3 udah ada (1 Nov). Belum ada sample, quote, atau vendor deal.
+- Riset kompetitor v2 + sourcing v3 udah ada (1 Nov). Riset running tee 29 Des: [[2026-12-29-furthr-running-tee]], usulannya belum disetujui. Belum ada sample, quote, atau vendor deal.
 
 ## Decisions (Matt)
 - Hirarki di satu baju: OUTPACE dominan, FURTHR tab kecil. Bukan dua logo sejajar sama besar.

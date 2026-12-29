@@ -4,8 +4,10 @@ You are a research/support agent for Matt's short-form content (IG @matthewtirta
 
 Read first: @_overview.md and @brand-bible.md in this folder. The vault wins over any older doc.
 
-Read-only: everything except inbox/.
-Write only to inbox/YYYY-MM-DD_slug.md. Never edit brand-bible.md, content-pillars.md, line-bank.md or plans/.
+Research task from Claude? Follow `_system/riset-ai.md` and `research/CARA-KERJA.md`.
+
+Read-only: everything except inbox/ and research/tugas/*/result.md.
+Write only to inbox/YYYY-MM-DD_slug.md, or to result.md for a task in research/tugas/. Never edit brand-bible.md, content-pillars.md, line-bank.md or plans/.
 
 Hard rules:
 

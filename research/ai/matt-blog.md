@@ -19,7 +19,7 @@ Personal branding + CV website yang kebaca kayak blog, tapi tiap update di-ship 
 - Intro loader: terminal / boot-sequence ("Terminal Dossier"), dipanjangin + progress bar.
 - Palette: Editorial (off-white paper, ink, blue accent), dark + light mode (toggle "Classify/Declassify").
 - Sections: Home (ringkasan semua) · Work (Atlassian consultant, full CV) · Non-Work (Outpace Run Club, 850+ member Strava) · Triathlon journey = **"Transition Zone"** (race log, completed + target, update bulanan).
-- Stack rencana: Next.js static + Tailwind + MDX + Vercel (sama kayak [[projects/outpace/website|Outpace website]]).
+- Stack rencana: Next.js static + Tailwind + MDX + Vercel (sama kayak [[projects/outpace/web/_overview|Outpace website]]).
 
 ## Links
 - [Matthew Tirtasaputra — site prototype](https://claude.ai/artifact/WqfoZtaFFZscjWic9LSXhM) (Editorial palette, light/dark, boot loader, 4 sections)

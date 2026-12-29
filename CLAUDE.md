@@ -12,13 +12,17 @@ Matthew Tirtasaputra ("Matt" / "Tirta"), West Jakarta, WIB (UTC+7). Atlassian co
 | `00-inbox/` | Quick captures from phone, unsorted | any |
 | `me/` | Profile, how Matt wants Claude to work | MATTHEW OS |
 | `areas/` | Ongoing life areas: training, career, finance, gear | MATTHEW OS |
-| `research/` | Saved research notes `YYYY-MM-DD-<slug>.md` + `_index.md` | MATTHEW OS |
+| `research/` | Research that belongs to no project, `YYYY-MM-DD-<slug>.md`, + `_index.md` | MATTHEW OS |
 | `research/ai/` | AI research notes | AI Research |
 | `projects/coach-tirta/` | Triathlon coaching system, dashboards, data pipelines | Coach Tirta |
 | `projects/selena/` | SELENA offline AI product | SELENA |
 | `projects/creative-os/` | Content system, video editing kit, IG/TikTok | CREATIVE OS |
-| `projects/outpace/` | Outpace Run Club, website, FURTHR apparel | OUTPACE-APPAREL |
-| `projects/*.md` | Small side builds (padel, mirofish, cuci sepatu) | MATTHEW OS |
+| `projects/outpace/` | Outpace Run Club: brand facts in `_overview.md` | OUTPACE-APPAREL |
+| `projects/outpace/apparel/` | Tees, varsity, FURTHR | OUTPACE-APPAREL |
+| `projects/outpace/web/` | Website notes. Code is in its own repo | — |
+| `projects/cuci-sepatu/` | Shoe-cleaning business | MATTHEW OS |
+| `projects/lainnya/` | Small side builds (padel, mirofish) | MATTHEW OS |
+| `projects/<project>/research/` | That project's research + `CARA-KERJA.md` + `tugas/` | same as the project |
 | `work/progrez/` | Progrez role, Atlassian practice, Salesforce track | PROGREZ |
 | `clients/<client>/` | One folder per client, `_overview.md` first | BRI Life, Protelindo, PROGREZ |
 | `people/` | People in Matt's life/work, relationship context only | any |
@@ -41,6 +45,9 @@ Matthew Tirtasaputra ("Matt" / "Tirta"), West Jakarta, WIB (UTC+7). Atlassian co
 - Language: casual Indo-English for Matt's notes. Client-facing drafts stay formal Bahasa Indonesia. Atlassian Cloud terms: work item, work type, space.
 - Facts Matt decided are written plainly. Claude's suggestions he hasn't confirmed go under `## Ideas / not decided`.
 - Keep notes short. Detail (scripts, JQL, Groovy) goes in its own note or a code block, not in `_overview.md`.
+
+## Research with Codex, ChatGPT or another AI
+When Matt says "suruh Codex riset X" or asks for a ChatGPT prompt, follow `_system/riset-ai.md`: write the brief in the project's `research/tugas/`, run or hand over the prompt, check the result, then save it as a note. Website tasks go in `ai-share/` of the website repo.
 
 ## Never commit
 - Passwords, API keys, tokens, session cookies, OAuth secrets, `.env` content. Write "stored in <place>" instead.

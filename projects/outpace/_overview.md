@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-28
+updated: 2026-12-29
 claude_project: OUTPACE-APPAREL
 tags: [project, outpace]
 ---
@@ -35,13 +35,9 @@ tags: [project, outpace]
 - [ ] Announcement event berikutnya: tulis jumlah slot.
 
 ## Notes in this folder
-- [[furthr]] — FURTHR hub: status, keputusan, artifacts
-- [[project-instructions]] — instructions Claude Project OUTPACE-APPAREL (verbatim)
-- [[furthr-brand-decisions]] — doc keputusan brand 22 Sep (logo KM Marker udah dibatalkan, sisanya masih acuan)
-- [[furthr-competitor-research]] — riset kompetitor apparel lari lokal v1+v2
-- [[furthr-sourcing]] — sourcing bahan & konveksi v3
-- [[furthr-riset-bahan-manta-fieldway]] — riset bahan jersey, cap, tights
-- [[website]] — Outpace website
+File ini = brand, dipakai baju dan web.
+- [[projects/outpace/apparel/_overview|apparel/]] — kaos, varsity, FURTHR ([[furthr]]), riset dan sourcing
+- [[projects/outpace/web/_overview|web/]] — website
 
 ## Links
 - Canva referensi desain: https://canva.link/bmh2ji51a7qlpkm (harus "Anyone with link → view" biar Claude bisa baca)
@@ -50,7 +46,8 @@ tags: [project, outpace]
 - FURTHR artifacts: lihat [[furthr]]
 
 ## Log
-- 2026-12-28: Matt konfirmasi tagline "Outpace Yourself" buat semua materi Outpace, termasuk website baru. Tagline lama "Run First, Coffee After" nggak dipakai lagi. Lihat [[website]].
+- 2026-12-29: folder dipisah jadi `apparel/` dan `web/`.
+- 2026-12-28: Matt konfirmasi tagline "Outpace Yourself" buat semua materi Outpace, termasuk website baru. Tagline lama "Run First, Coffee After" nggak dipakai lagi. Lihat [[projects/outpace/web/_overview|web]].
 - 2026-12-01: full export dari Claude Project OUTPACE-APPAREL. Member count: project instructions masih tulis 600+, yang berlaku 850+ (Strava).
 - 2026-11-24: riset kelas merek PDKI (41 + 25 dulu). Tarif umum Rp2,8 jt/kelas sejak 1 Agu 2026; tarif UMK belum dikonfirmasi. Belum daftar.
 - 2026-10-20: 2 pembeli jersey telat dapet slot Pre-Race Party (udah penuh 50). Matt pilih full refund. Pelajaran: announcement harus nyebut kapasitas.
