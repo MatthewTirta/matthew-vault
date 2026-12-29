@@ -22,7 +22,7 @@ Precedence when things disagree: Matt's current brief > `brand-bible.md` (vault)
 
 ## 2. Paths
 - Paths differ per PC. Read `CLAUDE.local.md` in this folder first (gitignored, one per PC): it holds the footage root and the local work folder. If it is missing, ask Matt for both once and create it.
-- Footage root on PC 1: `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS`. Every footage root has `RAW/`, `INSPO&SOUNDEFFECT/`, `FINISH_PRODUCT/`. Start Claude Code with `--add-dir` on it.
+- Footage root on pc-mt: `G:\My Drive\CREATIVE-OS`. Older videos are still in `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS`. Every footage root has `RAW/`, `INSPO&SOUNDEFFECT/`, `FINISH_PRODUCT/`. Start Claude Code with `--add-dir` on it.
 - `RAW/YYYY-MM-DD_slug/` = originals. **Never edit, move or delete anything in RAW.**
 - **Local work folder:** copy the clips to `<work folder>/<slug>/` before rendering. Work files, transcripts, drafts and renders stay there, never in Drive or the vault. Copy only the final files to `FINISH_PRODUCT/`.
 - `INSPO&SOUNDEFFECT/` = SFX, royalty-free music, LUTs, fonts, brand PNGs. Inspo videos there are study only, never used in an edit.

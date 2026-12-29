@@ -8,7 +8,7 @@ tags: [project, outpace]
 # Outpace Run Club
 
 ## What it is
-- Jakarta running community founded by Matt (Dec 2025). 850+ members on Strava. Tagline **"Outpace Yourself"**. IG @outpacerunning.
+- Jakarta running community founded by Matt (Dec 2025). 939 members on Strava (28 Dec 2026, was 850+). Tagline **"Outpace Yourself"**. IG @outpacerunning.
 - Sunday Outpace long run. Matt runs Outpace events.
 - **FURTHR** (dibaca "further") = sub-brand apparel lari di bawah Outpace → [[furthr]].
 - Google account: Outpace Running (Matt admin). Outpace/FURTHR sheets live there.

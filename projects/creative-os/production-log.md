@@ -7,7 +7,7 @@ tags: [creative-os, production-log, video]
 ---
 # Production log (videos made)
 
-Stand-in for the Production Log sheet, which was never created. Built from the Editor 1 chat (14–23 Nov 2026). Files live in `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS\FINISH_PRODUCT\<slug>\`. No performance numbers here.
+Stand-in for the Production Log sheet, which was never created. Built from the Editor 1 chat (14–23 Nov 2026). Files up to 18 Dec live in `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS\FINISH_PRODUCT\<slug>\`, newer ones in `G:\My Drive\CREATIVE-OS\FINISH_PRODUCT\<slug>\`. No performance numbers here.
 
 | # | Slug | What | Final | On-screen line / caption | Notes |
 |---|---|---|---|---|---|

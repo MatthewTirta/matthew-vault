@@ -20,7 +20,7 @@ Matt's own short-form "agency" in the claude.ai Project CREATIVE OS (set up 13 N
 - **Launch:** only Step 0 positioning ticked. Handle/photo, posting time, Production Log sheet, baseline still open. → [[plans/launch-plan]]
 - **Two-week test:** template only, not started. → [[plans/two-week-test-plan]]
 - **Dashboard:** built 13 Nov, baseline from public profiles only. → [[dashboard-ig-tiktok]]
-- **Footage folder:** `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS` (RAW / INSPO&SOUNDEFFECT / FINISH_PRODUCT). Was OneDrive `Desktop\Matt OS\CREATIVE-OS`. Reached via the desktop app (device tools); PC must be on.
+- **Footage folder:** on pc-mt `G:\My Drive\CREATIVE-OS` (RAW / INSPO&SOUNDEFFECT / FINISH_PRODUCT), paths per PC are in `CLAUDE.local.md`. Older videos (Nov to 18 Dec) are still only in `C:\Users\matth\Desktop\Matt OS\CREATIVE-OS`.
 
 ## Decisions
 - Positioning: 9-5 consultant chasing Ironman (Olympic → 70.3 → Ironman), for Jakarta runners already racing. Promise + sign-off "Outpace yourself." Bio: `Outpace yourself. 9-5 consultant chasing Ironman. Jakarta`.

@@ -15,7 +15,7 @@ Website komunitas, bahasa Inggris. Tagline: **"Outpace Yourself"**. Brand: [[pro
 - Udah ada kalender lomba 2027 (23 lomba, dipilah Road / Trail / Ultra / Multisport) dan tombol "I'm in" tanpa akun.
 
 ## Keputusan (Matt)
-- Tanpa login, leaderboard, Strava sync, pendaftaran event, pembayaran, dan admin.
+- Tanpa login, leaderboard, Strava sync, pendaftaran event, pembayaran, dan admin (kecuali `/admin/races`, daftar kru buat kalender lomba).
 - Gak perlu Next.js. Animasi harus halus.
 - Foto asli aja, gak ada orang buatan AI. Referensi rasa: Huruhara.
 
