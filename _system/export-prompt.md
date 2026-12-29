@@ -20,7 +20,7 @@ Replace `<FOLDER>` using the table, then paste the whole block as a new chat **i
 ```
 Export project ini ke Obsidian vault aku.
 
-Vault: GitHub repo MatthewTirta/matthew-vault (private). Target folder: <FOLDER>
+Vault: GitHub repo MatthewTirta/matthew-vault (public). Target folder: <FOLDER>
 
 1. Attach repo itu (push access), clone, baca CLAUDE.md di root dan ikutin aturannya.
 2. Baca isi target folder yang udah ada. Itu draft dari memory, bisa kurang lengkap atau stale.

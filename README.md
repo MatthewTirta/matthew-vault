@@ -1,6 +1,6 @@
 # matthew-vault
 
-Matt's Obsidian vault. Synced with Git (free), private repo, edited by Matt in Obsidian and by Claude.
+Matt's Obsidian vault. Synced with Git (free), public repo, edited by Matt in Obsidian and by Claude.
 
 - Rules for Claude: [CLAUDE.md](CLAUDE.md)
 - Riset pakai Codex/ChatGPT: [_system/riset-ai.md](_system/riset-ai.md)

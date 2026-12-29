@@ -50,6 +50,7 @@ Matthew Tirtasaputra ("Matt" / "Tirta"), West Jakarta, WIB (UTC+7). Atlassian co
 When Matt says "suruh Codex riset X" or asks for a ChatGPT prompt, follow `_system/riset-ai.md`: write the brief in the project's `research/tugas/`, run or hand over the prompt, check the result, then save it as a note. Website tasks go in `ai-share/` of the website repo.
 
 ## Never commit
+This repo is **public** (Matt's choice, 29 Dec 2026). Anyone can read what gets pushed.
 - Passwords, API keys, tokens, session cookies, OAuth secrets, `.env` content. Write "stored in <place>" instead.
 - Client personal data beyond names + roles (no NIK, phone numbers of individuals, salaries, customer records).
 - Raw exports from client Jira sites.
