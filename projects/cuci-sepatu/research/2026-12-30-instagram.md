@@ -16,6 +16,8 @@ Riset Codex 2 putaran. Akun kompetitor dibuka langsung sama Claude. Semua usulan
 2. **Senjata utama: reel lumpur dicungkil dari sol, suara asli.** Before after foto diam cukup buat highlight.
 3. Yang diitung itu **DM berisi foto sepatu**, bukan views.
 
+> **Keputusan Matt 30 Des 2026:** desain "Kartu Cuci" dipakai. Bahasa IG profesional, "kami/kamu". Naskah di tugas 09 masih gw/lu, ganti dulu sebelum direkam.
+
 ## Yang kebukti di akun lain
 | Reel | Views | Like per views | Pelajaran |
 |---|---|---|---|
@@ -42,15 +44,7 @@ Nomor ide ngikut [bank 30 ide + naskah](tugas/09-ig-ide-konten/result.md). Kalen
 **Story:** Selasa dan Minggu 19.30, Sabtu 10.00. Ambil dari ide #11, #12, #13, #15, #19, #20, #22, #24, #26.
 **Minggu 17 Jan 11.00:** Story #22 buat finisher BTN Run (GBK) dan Jakarta One Running Series (Ancol).
 
-**Teks promo buat slide terakhir #02:**
-```
-PROMO PEMBUKAAN
-Cuci 1 pasang: 50rb → 45rb
-Cuci 2 pasang: 100rb → 80rb
-Sepatu lari & sneakers harian. Belum terima suede/nubuck.
-Buat 10 pasang pertama, maksimal 31 Januari. Slot terbatas tiap minggu.
-Tanjung Duren. DM foto sepatu lu buat booking.
-```
+**#02 udah jadi:** 5 slide + caption di `desain/2027-01-04-cara-booking/`.
 Promo habis: ganti jadi 50rb / 90rb, termasuk di highlight.
 
 **Syuting cuma 2 sesi buat 9 post pertama:** sesi A sebelum dan saat cuci, sesi B setelah kering. Pakai satu sepatu lari berlumpur asli dan satu sneakers kantor punya lu. Rekam kondisi kotornya dulu, itu gak bisa diulang.

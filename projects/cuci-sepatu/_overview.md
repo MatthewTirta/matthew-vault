@@ -21,7 +21,6 @@ Promo buat 10 pasang pertama atau sampai 31 Jan 2027, mana yang duluan. Paket 2 
 
 ## Belum diputusin
 - [ ] Jadwal dan isi IG. Usulan riset: mulai 4 Jan 2027, 3 post per minggu
-- [ ] Arah desain IG. Usulan riset: "Kartu Cuci"
 
 ## Riset
 - [[2026-12-30-sop-cuci-sepatu]]: cara cuci, bahan, pengeringan, noda, kapan nolak
@@ -29,12 +28,15 @@ Promo buat 10 pasang pertama atau sampai 31 Jan 2027, mana yang duluan. Paket 2 
 - [[2026-12-30-instagram]]: isi, kalender, profil, desain
 
 ## Desain
-- `desain/2027-01-04-cara-booking/`: carousel cara booking + promo, 5 slide PNG, caption, dan sumbernya. Belum dinilai Matt.
+- **Arah:** "Kartu Cuci" (biru `#134FC6`, navy, kertas, stabilo hijau, font Inter).
+- **Bahasa IG:** profesional tapi ramah, "kami" dan "kamu". Jangan "gw/lu".
+- `desain/2027-01-04-cara-booking/`: carousel cara booking + promo, 5 slide PNG, caption, dan sumbernya. Desain di-ok Matt.
 
 ## Catatan
 - Nyuruh AI riset: [[projects/cuci-sepatu/research/CARA-KERJA|cara kerja]]
 
 ## Log
+- 2026-12-30: desain "Kartu Cuci" di-ok. Bahasa IG diganti ke profesional (was gw/lu).
 - 2026-12-30: promo diputusin. Pembukaan 45 ribu / 80 ribu, sesudahnya 50 ribu / 90 ribu.
 - 2026-12-30: harga normal diputusin Rp50.000 (usulan riset tadinya Rp60.000). Mau ada promo pembukaan dan promo 2 pasang.
 - 2026-12-30: layanan dipastiin cuma bersihin, fokus sepatu lari dan daily. Riset 12 topik lewat Codex selesai.
