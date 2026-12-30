@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-28
+updated: 2026-12-30
 claude_project: CREATIVE OS
 tags: [project, content]
 ---
@@ -66,6 +66,7 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 - CapCut ↔ Claude Code via VectCutAPI: requirement list given in STRATEGY (Nov), not set up.
 
 ## Log
+- 2026-12-30: riset 12 referensi baru selesai (Codex nyari, Claude meriksa), belum dinilai Matt. Usulan rekam duluan: kacamata di mulut, "langsung rebahan", kaus diperas. → [[2026-12-29-riset-referensi]]
 - 2026-12-28: tes selera dijawab, filosofi desain di-ok. Diganti: aksen kuning tetap (jadi gak ada), malam B&W (jadi berwarna), lockup TRI-OUT di depan (jadi hook dulu), ending di semua video (jadi yang serius aja), VO (suara asli boleh di atas footage lain).
 - 2026-12-23: folder `styles/` dibuat (12 style dari riset). Gaya rumah tetap default, efek cuma jalan kalau style disebut di brief. Resep belum dites, koreksi Matt masuk ke tiap file style.
 - 2026-12-22: export jadi 60 fps fixed, atau 30 kalau klip utamanya 30 (was fixed 30 fps). Batas bitrate cutvideo dinaikin ke 60 Mbps biar detail nggak kebuang.

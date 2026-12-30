@@ -1,7 +1,7 @@
 ---
 type: guide
 status: active
-updated: 2026-12-28
+updated: 2026-12-30
 source: Tes selera video (10 tebakan, 24 prototype, 30 pertanyaan), dijawab Matt 2026-12-28
 tags: [creative-os, design-philosophy, editing]
 ---
@@ -61,6 +61,7 @@ Jenis video dari Matt. Isi tabel gabungan jawaban dan tafsir.
 - **[Matt]** Kreator lain tetap dia suka, gak ada yang dibuang.
 - **[Tafsir]** Benang merahnya: menghibur karena ada cerita dan sudut yang gak ketebak, bukan karena efek.
 - Bedahan lengkap: [[2026-12-28-bedah-referensi-video]].
+- 12 kandidat baru, belum dinilai Matt: [[2026-12-29-riset-referensi]].
 
 ## Default kalau Matt cuma bilang "design video"
 Rangkaian ini **[Tafsir]**, disusun dari jawaban dan nilai tes. Belum dites di video beneran.
