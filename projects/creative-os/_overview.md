@@ -54,7 +54,7 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 
 ## Links
 - [[creative-os-system]] · [[project-instructions]] · [[brand-bible]] · [[export-specs]] · [[qa-checklist]] · [[content-pillars]] · [[reference-library]] · [[line-bank]] · [[production-log]]
-- Research: [[2026-12-29-riset-referensi]] · [[2026-12-28-bedah-referensi-video]] · [[2026-12-24-riset-niche-ig-tiktok]] · [[projects/creative-os/research/CARA-KERJA|nyuruh AI riset]]
+- Research: [[2026-12-30-referensi-tiktok-ig]] · [[2026-12-29-riset-referensi]] · [[2026-12-28-bedah-referensi-video]] · [[2026-12-24-riset-niche-ig-tiktok]] · [[projects/creative-os/research/CARA-KERJA|nyuruh AI riset]]
 - [[dashboard-ig-tiktok]] · [[reel-kit]] · [[hermes-brief]] · [[editor-prompter]]
 - Claude skills: `matt-reel-editor`, `matt-ig-growth`, `konten-harian`
 - Chats: STRATEGY https://claude.ai/chat/98af4d7a-da5d-46f1-8fd5-9d5277750c88 · Editor 1 https://claude.ai/chat/4db7e3a1-b7cb-4e60-a9b7-8fa48ca79b46 · Brief https://claude.ai/chat/ac2316ec-1873-4109-9675-f12a25892fbd
@@ -66,6 +66,7 @@ Matt's own corrections while editing. Claude offered to log §5/§6/§8; no "ok 
 - CapCut ↔ Claude Code via VectCutAPI: requirement list given in STRATEGY (Nov), not set up.
 
 ## Log
+- 2026-12-30: 10 referensi TikTok + Instagram, belum dinilai Matt. Usulan rekam duluan jadi: revisi terakhir, start jam pulang, kacamata di mulut. → [[2026-12-30-referensi-tiktok-ig]]
 - 2026-12-30: riset 12 referensi baru selesai (Codex nyari, Claude meriksa), belum dinilai Matt. Usulan rekam duluan: kacamata di mulut, "langsung rebahan", kaus diperas. → [[2026-12-29-riset-referensi]]
 - 2026-12-28: tes selera dijawab, filosofi desain di-ok. Diganti: aksen kuning tetap (jadi gak ada), malam B&W (jadi berwarna), lockup TRI-OUT di depan (jadi hook dulu), ending di semua video (jadi yang serius aja), VO (suara asli boleh di atas footage lain).
 - 2026-12-23: folder `styles/` dibuat (12 style dari riset). Gaya rumah tetap default, efek cuma jalan kalau style disebut di brief. Resep belum dites, koreksi Matt masuk ke tiap file style.
