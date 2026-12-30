@@ -1,0 +1,125 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><title>Carousel cara booking</title>
+<style>
+@font-face{font-family:Inter;font-weight:700;src:local("Inter Bold"),local("Inter-Bold")}
+@font-face{font-family:Inter;font-weight:500;src:local("Inter Medium"),local("Inter-Medium")}
+:root{--paper:#F7F8F4;--navy:#10233C;--blue:#134FC6;--mark:#C8F55D;--mud:#7A5636}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,sans-serif;font-weight:500;background:#889;color:var(--navy)}
+.slide{position:relative;width:1080px;height:1440px;overflow:hidden;background:var(--paper);margin:0 0 40px}
+.only .slide{display:none;margin:0}.only .slide.on{display:block}
+.blue{background:var(--blue);color:#fff}
+h1,h2,b,.big{font-weight:700}
+h1{font-size:128px;line-height:.98;letter-spacing:-.045em}
+h2{font-size:92px;line-height:1.02;letter-spacing:-.042em}
+p{font-size:44px;line-height:1.32;letter-spacing:-.015em}
+.abs{position:absolute}.l{left:72px;right:72px}
+.foot{position:absolute;left:72px;right:72px;bottom:84px;display:flex;justify-content:space-between;font-size:36px;letter-spacing:-.01em}
+.frame{position:absolute;--c:var(--mark);--w:12px;--s:76px}
+.frame i{position:absolute;width:var(--s);height:var(--s);border:0 solid var(--c)}
+.frame i:nth-child(1){left:0;top:0;border-width:var(--w) 0 0 var(--w)}
+.frame i:nth-child(2){right:0;top:0;border-width:var(--w) var(--w) 0 0}
+.frame i:nth-child(3){left:0;bottom:0;border-width:0 0 var(--w) var(--w)}
+.frame i:nth-child(4){right:0;bottom:0;border-width:0 var(--w) var(--w) 0}
+.shot{position:absolute;background:var(--blue);overflow:hidden}
+.shot svg{position:absolute}
+.shot .frame{inset:26px;--s:46px;--w:8px}
+.cap b{display:block;font-size:56px;letter-spacing:-.03em;line-height:1.1;margin-bottom:10px}
+.cap{font-size:40px;line-height:1.28;letter-spacing:-.015em}
+.bub{position:absolute;right:72px;background:#fff;color:var(--navy);border-radius:52px 52px 14px 52px;padding:40px 48px;font-size:50px;line-height:1.28;letter-spacing:-.02em}
+.price{font-size:270px;line-height:.86;letter-spacing:-.07em;font-weight:700}
+.price small{font-size:104px;letter-spacing:-.04em;margin-left:22px}
+s{text-decoration-thickness:6px}
+</style>
+<svg width="0" height="0" style="position:absolute"><defs>
+<pattern id="mesh" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="5" cy="5" r="2.6" fill="#10233C" opacity=".17"/></pattern>
+<g id="mudbits" fill="#7A5636"><circle cx="0" cy="0" r="9"/><circle cx="34" cy="-22" r="5"/><circle cx="58" cy="8" r="12"/><circle cx="92" cy="-14" r="6"/><circle cx="118" cy="12" r="8"/><circle cx="22" cy="22" r="6"/></g>
+<g id="side">
+ <!-- lidah dan bagian dalam -->
+ <path d="M508 146 C520 104 544 82 580 80 C606 82 610 100 616 126 L668 206 L560 200Z" fill="#DDE4EA" stroke="#10233C" stroke-width="9" stroke-linejoin="round"/>
+ <!-- upper -->
+ <path id="up" d="M84 398 C82 342 128 304 212 284 C300 262 392 214 470 160 C502 138 528 128 548 134 C590 214 726 222 806 132 C826 108 856 82 882 88 C904 96 898 128 894 158 C886 232 912 300 920 372 L900 410 L120 418Z" fill="#fff"/>
+ <path d="M84 398 C82 342 128 304 212 284 C300 262 392 214 470 160 C502 138 528 128 548 134 C590 214 726 222 806 132 C826 108 856 82 882 88 C904 96 898 128 894 158 C886 232 912 300 920 372 L900 410 L120 418Z" fill="url(#mesh)"/>
+ <!-- pelindung ujung dan tumit -->
+ <path d="M84 398 C82 342 128 304 206 286 C190 330 214 372 262 410 L120 418Z" fill="#C9D3DC"/>
+ <path d="M806 132 C826 108 856 82 882 88 C904 96 898 128 894 158 C886 232 912 300 920 372 L900 404 L742 404 C800 350 826 236 806 132Z" fill="#C9D3DC"/>
+ <!-- overlay samping -->
+  <path d="M404 412 C470 392 520 330 566 236 C600 268 640 282 690 286 C660 350 620 392 566 410Z" fill="#10233C"/>
+ <path d="M84 398 C82 342 128 304 212 284 C300 262 392 214 470 160 C502 138 528 128 548 134 C590 214 726 222 806 132 C826 108 856 82 882 88 C904 96 898 128 894 158 C886 232 912 300 920 372" fill="none" stroke="#10233C" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+ <!-- tali -->
+ <g stroke="#10233C" stroke-width="27" stroke-linecap="round"><path d="M306 244l44 44M360 218l46 46M414 188l48 48M466 156l50 48"/></g>
+ <g stroke="#fff" stroke-width="13" stroke-linecap="round"><path d="M306 244l44 44M360 218l46 46M414 188l48 48M466 156l50 48"/></g>
+ <!-- midsole tebal melengkung -->
+ <path d="M52 380 C120 412 300 402 470 400 C640 398 800 392 934 352 C962 372 966 420 942 458 C920 490 866 498 800 498 L300 500 C190 500 96 472 58 428 C46 412 44 392 52 380Z" fill="#fff" stroke="#10233C" stroke-width="10" stroke-linejoin="round"/>
+ <path d="M120 446 C300 470 620 462 930 420" fill="none" stroke="#10233C" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+ <!-- outsole -->
+ <path d="M96 462 C150 492 220 503 300 503 L800 501 C860 501 908 494 934 468 L926 494 C904 522 860 528 800 528 L300 530 C210 530 136 508 96 462Z" fill="#10233C"/>
+</g>
+<g id="dirt">
+ <path d="M60 392 C96 408 150 410 196 408 C214 424 190 432 206 448 C178 446 168 470 132 462 C96 454 70 436 58 420Z" fill="#7A5636"/>
+ <path d="M742 404 C800 396 880 380 936 358 C958 380 960 420 940 452 C910 470 894 440 862 452 C836 462 826 432 796 440 C770 444 764 420 742 404Z" fill="#7A5636"/>
+ <use href="#mudbits" transform="translate(130 352)"/><use href="#mudbits" transform="translate(236 372) scale(.7)"/>
+ <use href="#mudbits" transform="translate(778 352) scale(.9)"/><use href="#mudbits" transform="translate(822 290) scale(.55)"/>
+ <use href="#mudbits" transform="translate(400 446) scale(.7)"/>
+</g>
+<g id="top">
+ <path d="M200 20 C300 20 352 110 350 230 C348 330 318 400 322 500 C328 610 322 720 200 724 C78 720 72 610 78 500 C82 400 52 330 50 230 C48 110 100 20 200 20Z" fill="#fff" stroke="#10233C" stroke-width="10"/>
+ <path d="M200 20 C300 20 352 110 350 230 C348 330 318 400 322 500 C328 610 322 720 200 724 C78 720 72 610 78 500 C82 400 52 330 50 230 C48 110 100 20 200 20Z" fill="url(#mesh)"/>
+ <path d="M200 25 C282 25 332 82 343 160 C250 122 150 122 57 160 C68 82 118 25 200 25Z" fill="#C9D3DC"/>
+ <path d="M200 470 C270 470 284 520 280 590 C276 660 250 690 200 690 C150 690 124 660 120 590 C116 520 130 470 200 470Z" fill="#10233C"/>
+ <path d="M148 236 L252 236 L262 520 L138 520Z" fill="#DDE4EA" stroke="#10233C" stroke-width="8" stroke-linejoin="round"/>
+ <g stroke="#10233C" stroke-width="27" stroke-linecap="round"><path d="M136 262L264 262M134 316L266 316M132 370L268 370M130 424L270 424"/></g>
+ <g stroke="#fff" stroke-width="13" stroke-linecap="round"><path d="M136 262L264 262M134 316L266 316M132 370L268 370M130 424L270 424"/></g>
+ <g><use href="#mudbits" transform="translate(110 100) scale(.9)"/><use href="#mudbits" transform="translate(72 208) scale(.5)"/></g>
+</g>
+</defs></svg>
+
+<section class="slide blue">
+ <h1 class="abs l" style="top:112px">Mau cuci sepatu?<br>Foto ini dulu.</h1>
+ <div class="frame" style="left:72px;right:72px;top:560px;height:664px"><i></i><i></i><i></i><i></i></div>
+ <svg class="abs" style="left:104px;top:660px" width="872" height="490" viewBox="20 40 960 510"><use href="#side"/><use href="#dirt"/></svg>
+ <div class="foot"><span>@kliniksepatumatt</span><span>Tanjung Duren, Jakbar</span></div>
+</section>
+
+<section class="slide">
+ <h2 class="abs l" style="top:92px">Tiga foto, biar gw bisa cek kondisinya</h2>
+ <div class="shot" style="left:72px;top:356px;width:450px;height:310px"><svg style="left:36px;top:52px" width="378" height="206" viewBox="20 40 960 510"><use href="#side"/><use href="#dirt"/></svg><div class="frame"><i></i><i></i><i></i><i></i></div></div>
+ <div class="abs cap" style="left:566px;top:404px;width:442px"><b>Dari samping</b>Satu sepatu utuh, ujung sampai tumit.</div>
+ <div class="shot" style="left:72px;top:690px;width:450px;height:310px"><svg style="left:62px;top:62px" width="326" height="186" viewBox="0 0 744 400"><use href="#top" transform="translate(0 400) rotate(-90)"/></svg><div class="frame"><i></i><i></i><i></i><i></i></div></div>
+ <div class="abs cap" style="left:566px;top:738px;width:442px"><b>Dari atas</b>Tali sama bagian depannya kelihatan.</div>
+ <div class="shot" style="left:72px;top:1024px;width:450px;height:310px"><svg style="left:0;top:0" width="450" height="310" viewBox="40 268 330 227"><use href="#side"/><use href="#dirt"/></svg><div class="frame"><i></i><i></i><i></i><i></i></div></div>
+ <div class="abs cap" style="left:566px;top:1072px;width:442px"><b>Nodanya</b>Deketin ke bagian yang paling kotor.</div>
+</section>
+
+<section class="slide blue">
+ <h2 class="abs l" style="top:92px">Terus kirim ke DM, contohnya gini</h2>
+ <div class="abs" style="right:72px;top:372px;display:flex;gap:14px">
+  <div class="shot" style="position:relative;width:236px;height:236px;background:var(--paper);border-radius:36px"><svg style="left:14px;top:62px" width="208" height="112" viewBox="20 40 960 510"><use href="#side"/><use href="#dirt"/></svg></div>
+  <div class="shot" style="position:relative;width:236px;height:236px;background:var(--paper);border-radius:36px"><svg style="left:14px;top:62px" width="208" height="112" viewBox="0 0 744 400"><use href="#top" transform="translate(0 400) rotate(-90)"/></svg></div>
+  <div class="shot" style="position:relative;width:236px;height:236px;background:var(--paper);border-radius:36px"><svg style="left:0;top:0" width="236" height="236" viewBox="46 262 236 236"><use href="#side"/><use href="#dirt"/></svg></div>
+ </div>
+ <div class="bub" style="top:628px;width:736px">Matt, mau cuci sepatu lari gw. Kena lumpur di ujung sama tumit.</div>
+ <div class="bub" style="top:920px;width:736px">Mau dipakai lagi Minggu tanggal 24. Bisa?</div>
+ <p class="abs l" style="top:1190px;font-size:46px">Kasih tahu tanggal lu mau pakai lagi, biar gw cek slotnya masih ada atau gak.</p>
+</section>
+
+<section class="slide">
+ <h2 class="abs l" style="top:92px">Habis itu gw yang urus</h2>
+ <svg class="abs" style="left:72px;top:300px" width="936" height="920" viewBox="0 0 936 920">
+  <path d="M46 60 V700" stroke="#134FC6" stroke-width="10"/>
+  <g fill="#134FC6"><circle cx="46" cy="60" r="46"/><circle cx="46" cy="380" r="46"/><circle cx="46" cy="700" r="46"/></g>
+  <g fill="#fff" font-family="Inter" font-weight="700" font-size="48" text-anchor="middle"><text x="46" y="77">1</text><text x="46" y="397">2</text><text x="46" y="717">3</text></g>
+ </svg>
+ <div class="abs cap" style="left:208px;top:322px;width:800px"><b>Gw cek bahannya</b>Mesh, knit, sama kanvas bisa. Suede dan nubuck belum gw terima.</div>
+ <div class="abs cap" style="left:208px;top:642px;width:800px"><b>Gw kabarin biaya dan tanggal jadinya</b>Lu setuju dulu, baru kita atur titipnya.</div>
+ <div class="abs cap" style="left:208px;top:962px;width:800px"><b>Lu titip, gw cuci sendiri</b>Titip dan ambilnya di Tanjung Duren, Jakbar.</div>
+ <div class="foot"><span>@kliniksepatumatt</span></div>
+</section>
+
+<section class="slide blue">
+ <h2 class="abs l" style="top:92px">Promo pembukaan</h2>
+ <div class="abs" style="left:72px;top:296px"><p style="font-size:48px">1 pasang, <s>50rb</s></p><div class="price" style="margin-top:22px">45<small>rb</small></div></div>
+ <div class="abs" style="left:0;top:636px;width:1080px;height:412px;background:var(--mark);color:var(--navy);padding:44px 72px"><p style="font-size:48px">2 pasang sekaligus, <s>100rb</s></p><div class="price" style="margin-top:22px">80<small>rb</small></div></div>
+ <p class="abs l" style="top:1092px">Buat 10 pasang pertama, maksimal 31 Januari. Slot terbatas tiap minggu.</p>
+ <div class="foot" style="font-size:44px"><b>DM foto sepatu lu buat booking</b></div>
+</section>
+<script>const n=+new URLSearchParams(location.search).get('s');if(n){document.body.classList.add('only');document.querySelectorAll('.slide')[n-1].classList.add('on')}</script></html>

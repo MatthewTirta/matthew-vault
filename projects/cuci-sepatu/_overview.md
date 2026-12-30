@@ -28,6 +28,9 @@ Promo buat 10 pasang pertama atau sampai 31 Jan 2027, mana yang duluan. Paket 2 
 - [[2026-12-30-harga-dan-operasional]]: harga, modal, kapasitas, aturan, customer pertama
 - [[2026-12-30-instagram]]: isi, kalender, profil, desain
 
+## Desain
+- `desain/2027-01-04-cara-booking/`: carousel cara booking + promo, 5 slide PNG, caption, dan sumbernya. Belum dinilai Matt.
+
 ## Catatan
 - Nyuruh AI riset: [[projects/cuci-sepatu/research/CARA-KERJA|cara kerja]]
 
