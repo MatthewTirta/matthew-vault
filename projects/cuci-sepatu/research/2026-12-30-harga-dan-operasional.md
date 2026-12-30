@@ -9,10 +9,10 @@ tags: [research, cuci-sepatu, harga, operasional]
 
 **Question:** Pasang harga berapa, belanja apa, dan sanggup berapa pasang kalau dikerjain sendiri?
 
-Riset Codex, diperiksa Claude. Semua angka usulan, belum diputusin Matt.
+Riset Codex, diperiksa Claude. **Keputusan Matt 30 Des 2026: harga normal Rp50.000**, dibuka pakai promo. Angka lain masih usulan.
 
 ## Verdict
-1. **Usul harga: Rp60.000 per pasang, antar dan ambil sendiri.** Sisa setelah bahan sekitar Rp44.000 per jam kerja.
+1. **Harga normal Rp50.000 per pasang** (usulan riset tadinya Rp60.000). Sisa setelah bahan sekitar Rp36.000 per jam kerja.
 2. **Mulai 4 pasang per minggu, janji 5 sampai 7 hari.**
 3. Saingan terdekat **RAH Shoes Care, sama-sama di Tanjung Duren: Rp70.000 dan antar jemput gratis**. Jangan adu ongkir. Kejar pelari yang udah kenal dan rutin ketemu lu.
 
@@ -33,8 +33,10 @@ Tengahnya sekitar Rp70.000. Harga usaha rumahan satu orang di Jakbar gak ketemu.
 ## Pilihan harga
 | Harga | Sisa per jam* | Catatan |
 |---|---|---|
-| 50.000 | 36.220 | Buat 10 pasang pertama kalau mau promo |
-| **60.000** | **44.220** | Usulan |
+| 40.000 | 28.220 | Sama dengan paket 2 pasang Rp80.000 |
+| 45.000 | 32.220 | Usulan promo 1 pasang. Sama dengan paket 2 pasang Rp90.000 |
+| **50.000** | **36.220** | **Harga normal, dipilih Matt** |
+| 60.000 | 44.220 | Usulan riset awal |
 | 70.000 | 52.220 | Sama kayak RAH, padahal mereka jemput gratis |
 
 *75 menit kerja per pasang termasuk chat dan foto, bahan Rp4.725. Belum kepotong listrik, air, ongkir, cuci ulang.
