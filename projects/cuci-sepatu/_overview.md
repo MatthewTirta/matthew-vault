@@ -10,10 +10,16 @@ Klinik Sepatu Matt, jasa cuci sepatu di Tanjung Duren, Jakarta Barat. IG: @klini
 
 - **Layanan:** cuma bersihin. Belum ada unyellowing, suede, dan lainnya.
 - **Fokus:** sepatu lari dan sepatu daily.
-- **Harga normal:** Rp50.000 per pasang. Pembukaan pakai promo dulu, plus promo khusus kalau cuci 2 pasang sekaligus.
+- **Harga:** antar dan ambil sendiri, ongkir terpisah.
+
+| | 1 pasang | 2 pasang sekaligus |
+|---|---|---|
+| Promo pembukaan | Rp45.000 | Rp80.000 |
+| Normal | Rp50.000 | Rp90.000 |
+
+Promo buat 10 pasang pertama atau sampai 31 Jan 2027, mana yang duluan. Paket 2 pasang: satu orang, dititip dan diambil barengan.
 
 ## Belum diputusin
-- [ ] Angka promo. Usulan Claude: 1 pasang Rp45.000, 2 pasang Rp80.000, buat 10 pasang pertama atau sampai 31 Jan 2027. Sesudahnya 1 pasang Rp50.000, 2 pasang Rp90.000
 - [ ] Jadwal dan isi IG. Usulan riset: mulai 4 Jan 2027, 3 post per minggu
 - [ ] Arah desain IG. Usulan riset: "Kartu Cuci"
 
@@ -26,6 +32,7 @@ Klinik Sepatu Matt, jasa cuci sepatu di Tanjung Duren, Jakarta Barat. IG: @klini
 - Nyuruh AI riset: [[projects/cuci-sepatu/research/CARA-KERJA|cara kerja]]
 
 ## Log
+- 2026-12-30: promo diputusin. Pembukaan 45 ribu / 80 ribu, sesudahnya 50 ribu / 90 ribu.
 - 2026-12-30: harga normal diputusin Rp50.000 (usulan riset tadinya Rp60.000). Mau ada promo pembukaan dan promo 2 pasang.
 - 2026-12-30: layanan dipastiin cuma bersihin, fokus sepatu lari dan daily. Riset 12 topik lewat Codex selesai.
 - 2026-12-29: dapet folder sendiri.

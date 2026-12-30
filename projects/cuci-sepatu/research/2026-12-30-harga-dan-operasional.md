@@ -9,7 +9,7 @@ tags: [research, cuci-sepatu, harga, operasional]
 
 **Question:** Pasang harga berapa, belanja apa, dan sanggup berapa pasang kalau dikerjain sendiri?
 
-Riset Codex, diperiksa Claude. **Keputusan Matt 30 Des 2026: harga normal Rp50.000**, dibuka pakai promo. Angka lain masih usulan.
+Riset Codex, diperiksa Claude. **Harga dan promo udah diputusin Matt 30 Des 2026, lihat [[projects/cuci-sepatu/_overview|overview]].** Angka lain masih usulan.
 
 ## Verdict
 1. **Harga normal Rp50.000 per pasang** (usulan riset tadinya Rp60.000). Sisa setelah bahan sekitar Rp36.000 per jam kerja.
@@ -33,8 +33,8 @@ Tengahnya sekitar Rp70.000. Harga usaha rumahan satu orang di Jakbar gak ketemu.
 ## Pilihan harga
 | Harga | Sisa per jam* | Catatan |
 |---|---|---|
-| 40.000 | 28.220 | Sama dengan paket 2 pasang Rp80.000 |
-| 45.000 | 32.220 | Usulan promo 1 pasang. Sama dengan paket 2 pasang Rp90.000 |
+| 40.000 | 28.220 | Paket promo 2 pasang Rp80.000 |
+| 45.000 | 32.220 | Promo 1 pasang, dan paket normal 2 pasang Rp90.000 |
 | **50.000** | **36.220** | **Harga normal, dipilih Matt** |
 | 60.000 | 44.220 | Usulan riset awal |
 | 70.000 | 52.220 | Sama kayak RAH, padahal mereka jemput gratis |
