@@ -1,0 +1,18 @@
+Round: 1
+[TERBUKTI] **Aloy** adalah kapten **Grim Reaper** (tanpa “s”) di XSeries-3. Bung Towel pelatihnya. Ejaan ini konsisten di media, tapi unggahan resmi belum bisa dibuka langsung.
+[DUGAAN] Rombongan marun yang lari bareng lu 24 Des 2026 kemungkinan Grim Reaper. Buat TRI-OUT EP.03, opsi aman “Makasih, Aloy dan teman-teman!” atau “Makasih, Aloy dan Grim Reaper!” kalau identitas rombongan udah pasti.
+
+| Yang dicek | Temuan dan kutipan singkat | Sumber · semua dicek 31 Des 2026 |
+|---|---|---|
+| Acara | [TERBUKTI] Penyelenggara “XSeries - Games of Society”. Kompetisi “XBall, the next-generation 5v5 game”. Edisi ketiga, XSeries-3 The Unorthodox, dijadwalkan 23–24 Jan 2027 di Indonesia Arena. | [Halaman penyelenggara di GOERS](https://www.goersapp.com/events/xseries-3--xseries3) |
+| Instagram acara | [TERBUKTI] Games of Society mencantumkan “Pro Show: instagram.com/xseries___” (tiga garis bawah). | [Profil GOS](https://id.linkedin.com/company/g-o-s) · [@xseries___](https://www.instagram.com/xseries___/) |
+| TikTok acara | [TERBUKTI] Rival menyebut kanal siaran “TikTok @xseriesfutsal”. Status akun resmi belum bisa dicek langsung. | [Rival](https://www.rival.co.id/21588/the-unorthodox-battle-of-the-capitals-xseries-3-hadir-di-jakarta-januari-2027) · [@xseriesfutsal](https://www.tiktok.com/@xseriesfutsal) |
+| Nama publik | [TERBUKTI] Kreator dan DJ dikenal sebagai “Mister Aloy”. IDN Times mencantumkan “@mister.aloy” untuk [Instagram](https://www.instagram.com/mister.aloy/) dan [TikTok](https://www.tiktok.com/@mister.aloy). Kedua profil belum bisa dibuka langsung. | [Tirto](https://tirto.id/siapa-mister-aloy-ini-profil-singkat-karier-heJ6) · [IDN Times](https://www.idntimes.com/hype/entertainment/profil-aloy-namanya-paling-banyak-dicari-di-google-indonesia-2025-00-syg99-fmpchb) |
+| Grim Reaper · Jakarta | [TERBUKTI] “King Aloy juga yang bermain di tim Grim Reaper”. King berarti kapten. IDN menyebut “Tommy Welly atau Bung Towel bertindak sebagai pelatih” dan “Aloy sebagai kapten”. | [Liputan6](https://sport.liputan6.com/olympic/read/8346171/eks-manchester-united-luis-nani-bakal-main-bareng-king-aloy-di-xseries-3) · [IDN Times](https://www.idntimes.com/sport/soccer/luis-nani-dan-ricardinho-ramaikan-xseries-3-di-indonesia-arena-00-f411s-tfv299/amp) |
+| Nova Titans · Jakarta | [TERBUKTI] “dikapteni Cellos”. | [Bola.com](https://www.bola.com/ragam/read/8346384/xseries-3-hadirkan-konsep-battle-of-the-capitals-pertemukan-luis-nani-hingga-ricardinho) |
+| Fury Squad · Kuala Lumpur | [TERBUKTI] “kapten Jaden Bahtera”. | [Bola.com](https://www.bola.com/ragam/read/8346384/xseries-3-hadirkan-konsep-battle-of-the-capitals-pertemukan-luis-nani-hingga-ricardinho) |
+| Lynx Hunters · Bangkok | [TERBUKTI] “kapten Rodtang”. Ejaan beda antarmedia. Liputan6 menulis “Lynx Hunters”, Bola.com menulis “Lynx Hunter”. | [Liputan6](https://sport.liputan6.com/olympic/read/8346171/eks-manchester-united-luis-nani-bakal-main-bareng-king-aloy-di-xseries-3) · [Bola.com](https://www.bola.com/ragam/read/8346384/xseries-3-hadirkan-konsep-battle-of-the-capitals-pertemukan-luis-nani-hingga-ricardinho) |
+
+## Yang belum bisa dicek
+- [Unggahan roster XSeries](https://www.instagram.com/p/DgCj8F_o-zA/) dan [salinannya](https://imginn.com/p/DgCj8F_o-zA/) gagal dibuka. Cuplikan pencarian salinan memuat “Grim Reaper”, tapi itu belum cukup buat verifikasi langsung dari akun resmi.
+- Akun khusus tim, warna jersey keempat tim, dan bukti yang mengaitkan nomor 8 atau lari 5 km tanggal 24 Des dengan Grim Reaper gak ketemu. Gw cari kombinasi XSeries, Aloy, Grim Reaper, lari, 5K, tanggal, jersey, marun dan maroon di web serta indeks Instagram dan YouTube. Video lari belum dilihat.

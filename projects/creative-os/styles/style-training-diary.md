@@ -1,7 +1,7 @@
 ---
 type: guide
 status: active
-updated: 2026-12-28
+updated: 2026-12-31
 tags: [creative-os, editing, style]
 ---
 # Style: Training diary
@@ -59,4 +59,5 @@ Kata kunci kuning (Matt udah buang kuning), logo Ironman (merek orang, dan TRI-O
 Dua shot berurutan sudutnya sama, gak ada masalah di tengah, suaranya kayak baca, atau dibuka logo.
 
 ## Koreksi Matt
-_Kosong. Belum dites di footage Matt._
+- 2026-12-31 (EP.03 v1 ke v2): pertanyaan harus ditunggu jawaban dan reaksinya. Sebut bareng siapa latihannya.
+- 2026-12-31 (EP.03 v2 ke v3): hook harus cocok sama isi episode, jangan sepeda outdoor di episode indoor. Teks layar cuma omongan asli atau fakta, jangan kalimat karangan. Video setup yang panjang jadi timelapse pendek. Thank you ke tim di atas foto. Penutup OUTPACE / YOURSELF gede di tengah, muncul satu-satu.
