@@ -32,12 +32,13 @@ Promo buat 10 pasang pertama atau sampai 31 Jan 2027, mana yang duluan. Paket 2 
 - **Arah:** "Kartu Cuci" (biru `#134FC6`, navy, kertas, stabilo hijau, font Inter).
 - **Bahasa IG:** profesional tapi ramah, "kami" dan "kamu". Jangan "gw/lu".
 - `desain/2027-01-01-tahun-baru/`: post dan story promo tahun baru, plus caption. Belum dinilai Matt.
-- `desain/2027-01-04-cara-booking/`: carousel cara booking + promo, 5 slide PNG, caption, dan sumbernya. Desain di-ok Matt.
+- `desain/2027-01-04-cara-booking/`: carousel cara booking, 5 slide PNG + caption. Slide 5 pakai harga normal. Versi promo 45/80: `slide-5-promo.png` dan `caption-promo.txt`. Desain di-ok Matt.
 
 ## Catatan
 - Nyuruh AI riset: [[projects/cuci-sepatu/research/CARA-KERJA|cara kerja]]
 
 ## Log
+- 2027-01-01: slide 5 carousel booking ganti ke harga normal dulu (was promo pembukaan).
 - 2027-01-01: promo tahun baru sampai 5 Jan, 40 ribu / 70 ribu.
 - 2026-12-30: desain "Kartu Cuci" di-ok. Bahasa IG diganti ke profesional (was gw/lu).
 - 2026-12-30: promo diputusin. Pembukaan 45 ribu / 80 ribu, sesudahnya 50 ribu / 90 ribu.

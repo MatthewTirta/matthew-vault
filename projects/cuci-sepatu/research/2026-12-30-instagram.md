@@ -45,7 +45,7 @@ Nomor ide ngikut [bank 30 ide + naskah](tugas/09-ig-ide-konten/result.md). Kalen
 **Minggu 17 Jan 11.00:** Story #22 buat finisher BTN Run (GBK) dan Jakarta One Running Series (Ancol).
 
 **#02 udah jadi:** 5 slide + caption di `desain/2027-01-04-cara-booking/`.
-Promo habis: ganti jadi 50rb / 90rb, termasuk di highlight.
+Slide 5 pakai harga normal 50rb / 90rb. Versi promo ada di `slide-5-promo.png`.
 
 **Syuting cuma 2 sesi buat 9 post pertama:** sesi A sebelum dan saat cuci, sesi B setelah kering. Pakai satu sepatu lari berlumpur asli dan satu sneakers kantor punya lu. Rekam kondisi kotornya dulu, itu gak bisa diulang.
 
